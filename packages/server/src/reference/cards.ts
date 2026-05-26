@@ -37,11 +37,10 @@ export function seedReferenceCards(db: Database.Database): void {
     INSERT INTO reference_cards (id, name, description, internal_name, is_starter)
     VALUES (@id, @name, @description, @internal_name, @is_starter)
     ON CONFLICT (id) DO UPDATE
-      SET name          = excluded.name,
-          description   = excluded.description,
-          internal_name = excluded.internal_name,
+      SET name          = CASE WHEN excluded.name != '???' THEN excluded.name          ELSE name          END,
+          description   = CASE WHEN excluded.name != '???' THEN excluded.description   ELSE description   END,
+          internal_name = CASE WHEN excluded.name != '???' THEN excluded.internal_name ELSE internal_name END,
           is_starter    = excluded.is_starter
-      WHERE excluded.name != '???'
   `);
 
   db.transaction((rows: CardEntry[]) => {

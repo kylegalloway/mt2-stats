@@ -1,0 +1,205 @@
+[
+  {
+    "class_id": "5be08e27-c1e6-4b9d-b506-e4781e111dc8",
+    "class_name": "Banished",
+    "champion_index": 0,
+    "name": "Fel",
+    "champion_card_id": "19705414-816d-4549-bcf5-866f338a551f",
+    "starter_card_ids": ["c8b39244-83c1-4eb3-b474-8898226d4280"]
+  },
+  {
+    "class_id": "5be08e27-c1e6-4b9d-b506-e4781e111dc8",
+    "class_name": "Banished",
+    "champion_index": 1,
+    "name": "Talos",
+    "champion_card_id": "27340034-9ee7-4535-bb63-2e0bd8c321fb",
+    "starter_card_ids": ["98276338-b18f-4ffa-83a2-9501c2741f03"]
+  },
+
+  {
+    "class_id": "ab9c9f6f-2543-4ca5-b7e5-e2eb125445b8",
+    "class_name": "Pyreborn",
+    "champion_index": 0,
+    "name": "Lord Fenix",
+    "champion_card_id": "7488b439-316c-4a13-8897-90de239b6250",
+    "starter_card_ids": ["fb0683b1-20ac-4dd2-b580-14b502e182f4"]
+  },
+  {
+    "class_id": "ab9c9f6f-2543-4ca5-b7e5-e2eb125445b8",
+    "class_name": "Pyreborn",
+    "champion_index": 1,
+    "name": "Lady Gilda",
+    "champion_card_id": "31f56ada-fd59-4012-93be-88e69e55ba92",
+    "starter_card_ids": ["32dad9d3-f839-4077-8f73-9837d398df7b"]
+  },
+
+  {
+    "class_id": "0df83271-5359-48df-9365-e73b7b2d0130",
+    "class_name": "Luna Coven",
+    "champion_index": 0,
+    "name": "Ekka",
+    "champion_card_id": "5d2b15ed-e9b4-464a-b029-f337f2ed6cd2",
+    "starter_card_ids": ["8de281af-ab9a-4d3d-ac5f-89cd43ff6c84"]
+  },
+  {
+    "class_id": "0df83271-5359-48df-9365-e73b7b2d0130",
+    "class_name": "Luna Coven",
+    "champion_index": 1,
+    "name": "Arduhn",
+    "champion_card_id": "63eba1e1-3118-44a3-8906-c8bfbe559667",
+    "starter_card_ids": ["b1fe0ba1-fcce-4764-9f4c-54b77d20b665"]
+  },
+
+  {
+    "class_id": "3c98c8eb-fc7c-4b35-925e-6b5ab0f69896",
+    "class_name": "Underlegion",
+    "champion_index": 0,
+    "name": "Bolere the Guillotine",
+    "champion_card_id": "0422f6ca-896c-4676-a01f-71d8d4b232fb",
+    "starter_card_ids": ["0c8ff108-478c-4c1c-9c49-f6a297b4e0d8"]
+  },
+  {
+    "class_id": "3c98c8eb-fc7c-4b35-925e-6b5ab0f69896",
+    "class_name": "Underlegion",
+    "champion_index": 1,
+    "name": "Madame Lionsmane",
+    "champion_card_id": "49b6e610-56a8-4b97-990d-d9a2a093b266",
+    "starter_card_ids": ["e5decf78-0be8-4b05-820a-3e7a94ac1600"]
+  },
+
+  {
+    "class_id": "9aaf1009-3fbe-4ac5-9f99-a3a702ff7f27",
+    "class_name": "Lazarus League",
+    "champion_index": 0,
+    "name": "Orechi",
+    "champion_card_id": "b478b414-8d3f-4007-993f-efdf3640bbfb",
+    "starter_card_ids": ["f4cf7469-4d84-40e9-94f6-6b743973f2ad"]
+  },
+  {
+    "class_id": "9aaf1009-3fbe-4ac5-9f99-a3a702ff7f27",
+    "class_name": "Lazarus League",
+    "champion_index": 1,
+    "name": "Baron Grael",
+    "champion_card_id": "b0def3ad-c519-4ef7-b2d0-4af0467806b9",
+    "starter_card_ids": ["d105aac6-843e-43eb-b1b0-098302e7a09a"]
+  },
+
+  {
+    "class_id": "c595c344-d323-4cf1-9ad6-41edc2aebbd0",
+    "class_name": "Hellhorned",
+    "champion_index": 0,
+    "name": "Hornbreaker Prince",
+    "champion_card_id": "2cbf61fc-f26b-4a57-a738-79589586dba7",
+    "starter_card_ids": ["f1dbd7d5-74fc-4507-aba1-dc1a8ec9393b"]
+  },
+  {
+    "class_id": "c595c344-d323-4cf1-9ad6-41edc2aebbd0",
+    "class_name": "Hellhorned",
+    "champion_index": 1,
+    "name": "Shardtail Queen",
+    "champion_card_id": "7cff7749-0803-402c-8a9a-965222c24b4b",
+    "starter_card_ids": []
+  },
+
+  {
+    "class_id": "fd119fcf-c2cf-469e-8a5a-e9b0f265560d",
+    "class_name": "Awoken",
+    "champion_index": 0,
+    "name": "The Sentient",
+    "champion_card_id": "d14a50f3-728d-43e1-87f0-ef1b013f6697",
+    "starter_card_ids": ["d81f1f43-f20e-4459-9fc4-19e5836a876f"]
+  },
+  {
+    "class_id": "fd119fcf-c2cf-469e-8a5a-e9b0f265560d",
+    "class_name": "Awoken",
+    "champion_index": 1,
+    "name": "Wyldenten",
+    "champion_card_id": "bd2fe27a-e8d9-4f1b-ae3c-549f1428e441",
+    "starter_card_ids": ["f25d8b79-056a-4db3-940d-c6cfc540bc4d"]
+  },
+
+  {
+    "class_id": "9317cf9a-04ec-49da-be29-0e4ed61eb8ba",
+    "class_name": "Stygian Guard",
+    "champion_index": 0,
+    "name": "Tethys Titansbane",
+    "champion_card_id": "35fcb075-2aeb-4a51-92f9-e3d198784906",
+    "starter_card_ids": ["5839cfaa-4784-4ec7-99f0-3dda42b939dc"]
+  },
+  {
+    "class_id": "9317cf9a-04ec-49da-be29-0e4ed61eb8ba",
+    "class_name": "Stygian Guard",
+    "champion_index": 1,
+    "name": "Solgard the Martyr",
+    "champion_card_id": "dfc5f5f4-e328-44cd-b4f3-758cbc1d5fe2",
+    "starter_card_ids": ["6b91f902-deb4-4519-863b-0c8a7f5d871c"]
+  },
+
+  {
+    "class_id": "4fe56363-b1d9-46b7-9a09-bd2df1a5329f",
+    "class_name": "Umbra",
+    "champion_index": 0,
+    "name": "Penumbra",
+    "champion_card_id": "41600212-9122-46e2-a607-545a86830574",
+    "starter_card_ids": ["d96af7f1-0efc-4859-9077-83618b9176dd"]
+  },
+  {
+    "class_id": "4fe56363-b1d9-46b7-9a09-bd2df1a5329f",
+    "class_name": "Umbra",
+    "champion_index": 1,
+    "name": "Primordium",
+    "champion_card_id": "2e1b29f2-fbe8-47b9-8ef8-1bac4c1f1f65",
+    "starter_card_ids": ["379000d5-0658-40f3-be48-3bf5572330b2"]
+  },
+
+  {
+    "class_id": "fda62ada-520e-42f3-aa88-e4a78549c4a2",
+    "class_name": "Melting Remnant",
+    "champion_index": 0,
+    "name": "Rector Flicker",
+    "champion_card_id": "7052d604-bf4b-49cb-a1a9-1a0c47033c50",
+    "starter_card_ids": ["63a48bad-07da-4687-bfef-2f7c6653af5e"]
+  },
+  {
+    "class_id": "fda62ada-520e-42f3-aa88-e4a78549c4a2",
+    "class_name": "Melting Remnant",
+    "champion_index": 1,
+    "name": "Little Fade",
+    "champion_card_id": "d2a5feba-4ecd-4d5d-a206-ec2ebfb96667",
+    "starter_card_ids": ["fa394e19-4279-4e43-b0b3-75da045fc1eb"]
+  },
+
+  {
+    "class_id": "46ae87db-d92e-4fcb-a3bc-67c723d7bebd",
+    "class_name": "Wurmkin",
+    "champion_index": 0,
+    "name": "Spine Chief",
+    "champion_card_id": "8b6c19ce-c8d0-4a77-b33a-e490d0d1b282",
+    "starter_card_ids": ["b197fdec-a77d-49f5-bc05-6233b7ce01c7"]
+  },
+  {
+    "class_id": "46ae87db-d92e-4fcb-a3bc-67c723d7bebd",
+    "class_name": "Wurmkin",
+    "champion_index": 1,
+    "name": "Echowright",
+    "champion_card_id": "15e25a50-5235-4c45-803b-cada23022671",
+    "starter_card_ids": ["6730f232-eba5-4b86-b8fc-fdb673d7824d"]
+  },
+
+  {
+    "class_id": "9d1f0ee1-3e81-4b65-8438-aecd6db91929",
+    "class_name": "Railforged",
+    "champion_index": 0,
+    "name": "Herzal",
+    "champion_card_id": "2e64ddf0-fad1-4bf2-80d2-68fd928ecd28",
+    "starter_card_ids": ["87398615-091c-465e-8225-5de370f5953e"]
+  },
+  {
+    "class_id": "9d1f0ee1-3e81-4b65-8438-aecd6db91929",
+    "class_name": "Railforged",
+    "champion_index": 1,
+    "name": "Heph",
+    "champion_card_id": "0c43beba-20d6-4917-a624-e0c63a21a93a",
+    "starter_card_ids": ["bc4cd099-93df-4771-ae72-4984fc50ab9f"]
+  }
+]

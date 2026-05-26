@@ -34,20 +34,28 @@ export function ingestEntry(entry: RawRunEntry): 'ok' | 'skip' | 'error' {
   try {
     db.transaction(() => {
       db.prepare<{
-        id: string; run_type: string; main_class_id: string | null;
-        sub_class_id: string | null; pyre_character_id: string | null;
+        id: string; run_type: string;
+        main_class_id: string | null; main_champion_index: number | null;
+        sub_class_id: string | null;  sub_champion_index: number | null;
+        pyre_character_id: string | null;
         ascension_level: number; victory: number; score: number;
         num_battles_won: number; num_battles_total: number;
         run_time: number | null; save_date: string;
         is_endless: number; is_modded: number; is_ftue: number; raw_json: string;
       }>(`
         INSERT INTO runs (
-          id, run_type, main_class_id, sub_class_id, pyre_character_id,
+          id, run_type,
+          main_class_id, main_champion_index,
+          sub_class_id,  sub_champion_index,
+          pyre_character_id,
           ascension_level, victory, score,
           num_battles_won, num_battles_total, run_time, save_date,
           is_endless, is_modded, is_ftue, raw_json
         ) VALUES (
-          @id, @run_type, @main_class_id, @sub_class_id, @pyre_character_id,
+          @id, @run_type,
+          @main_class_id, @main_champion_index,
+          @sub_class_id,  @sub_champion_index,
+          @pyre_character_id,
           @ascension_level, @victory, @score,
           @num_battles_won, @num_battles_total, @run_time, @save_date,
           @is_endless, @is_modded, @is_ftue, @raw_json
@@ -56,7 +64,9 @@ export function ingestEntry(entry: RawRunEntry): 'ok' | 'skip' | 'error' {
         id: rd.id,
         run_type: rd.runType,
         main_class_id: sc.mainClassInfo?.classId ?? null,
+        main_champion_index: sc.mainClassInfo?.championIndex ?? null,
         sub_class_id: sc.subclassInfo?.classId ?? null,
+        sub_champion_index: sc.subclassInfo?.championIndex ?? null,
         pyre_character_id: sc.pyreCharacterId ?? null,
         ascension_level: sc.ascensionLevel,
         victory: rd.victory ? 1 : 0,
@@ -71,11 +81,20 @@ export function ingestEntry(entry: RawRunEntry): 'ok' | 'skip' | 'error' {
         raw_json: entry.runDataJson,
       });
 
-      const insertCard = db.prepare<[string, string, number]>(
-        'INSERT INTO run_cards (run_id, card_data_id, purified) VALUES (?, ?, ?)'
+      const insertCard = db.prepare<[string, string, number, string | null]>(
+        'INSERT INTO run_cards (run_id, card_data_id, purified, merged_from) VALUES (?, ?, ?, ?)'
       );
       for (const card of rd.cards ?? []) {
-        insertCard.run(rd.id, card.cardDataID, card.purified ? 1 : 0);
+        let mergedFrom: string | null = null;
+        const mergedIds = card.cardModifiers?.mergedCardStateIDs;
+        if (mergedIds && mergedIds.length >= 2 && rd.mergedCards) {
+          const src1 = rd.mergedCards[mergedIds[0]]?.cardDataID;
+          const src2 = rd.mergedCards[mergedIds[1]]?.cardDataID;
+          if (src1 && src2) {
+            mergedFrom = [src1, src2].sort().join(',');
+          }
+        }
+        insertCard.run(rd.id, card.cardDataID, card.purified ? 1 : 0, mergedFrom);
       }
 
       const insertBlessing = db.prepare<[string, string]>(
@@ -83,6 +102,20 @@ export function ingestEntry(entry: RawRunEntry): 'ok' | 'skip' | 'error' {
       );
       for (const b of rd.blessings ?? []) {
         insertBlessing.run(rd.id, b.relicDataID);
+      }
+
+      const insertCovenant = db.prepare<[string, string]>(
+        'INSERT INTO run_covenants (run_id, relic_data_id) VALUES (?, ?)'
+      );
+      for (const b of rd.covenants ?? []) {
+        insertCovenant.run(rd.id, b.relicDataID);
+      }
+
+      const insertMutator = db.prepare<[string, string]>(
+        'INSERT INTO run_mutators (run_id, relic_data_id) VALUES (?, ?)'
+      );
+      for (const b of rd.mutators ?? []) {
+        insertMutator.run(rd.id, b.relicDataID);
       }
 
       const insertBattle = db.prepare<[string, number, number, number, number, number, number, number]>(`

@@ -49,7 +49,7 @@ export default function Classes() {
     .slice(0, 15);
 
   const combosBarData = topCombos.map((c) => ({
-    label: fmtCombo(c.main_class_name, c.sub_class_name),
+    label: fmtCombo(c.main_class_name, c.main_champion_name, c.sub_class_name, c.sub_champion_name),
     value: Math.round(c.win_rate_pct),
     color: classColor(c.main_class_name),
   }));
@@ -57,15 +57,29 @@ export default function Classes() {
   const cols: Column<ClassStat>[] = [
     {
       key: 'main_class_name', label: 'Main Class',
-      render: (v) => (
+      render: (v, row) => (
         <span style={{ color: classColor(v as string | null), fontWeight: 500 }}>
           {String(v ?? '—')}
+          {row.main_champion_name && (
+            <span className="dim" style={{ fontWeight: 400, marginLeft: '.4rem' }}>
+              {row.main_champion_name}
+            </span>
+          )}
         </span>
       ),
     },
     {
       key: 'sub_class_name', label: 'Sub Class',
-      render: (v) => <span>{String(v ?? '—')}</span>,
+      render: (v, row) => (
+        <span>
+          {String(v ?? '—')}
+          {row.sub_champion_name && (
+            <span className="dim" style={{ marginLeft: '.4rem' }}>
+              {row.sub_champion_name}
+            </span>
+          )}
+        </span>
+      ),
     },
     { key: 'total', label: 'Runs', render: (v) => <span className="num">{String(v)}</span> },
     { key: 'wins',  label: 'Wins', render: (v) => <span className="num win">{String(v)}</span> },

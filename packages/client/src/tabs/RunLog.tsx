@@ -52,7 +52,7 @@ export default function RunLog() {
       key: 'main_class_name', label: 'Main / Sub',
       render: (_v, row) => (
         <span style={{ color: classColor(row.main_class_name) }}>
-          {fmtCombo(row.main_class_name, row.sub_class_name)}
+          {fmtCombo(row.main_class_name, null, row.sub_class_name, null)}
         </span>
       ),
     },

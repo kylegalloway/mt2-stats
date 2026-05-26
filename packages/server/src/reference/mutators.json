@@ -1,0 +1,896 @@
+[
+  {
+    "id": "8bf5c01f-cd2a-46d2-8ba5-c4f594bf2753",
+    "internalName": "ChampionReplacement",
+    "name": "A New Challenger",
+    "description": "Your Champion is randomly replaced by one that is not from your primary or allied clan."
+  },
+  {
+    "id": "799c25e8-65f0-4afa-829a-808422bbca08",
+    "internalName": "ExpensiveUnitsSketches",
+    "name": "A Simple Plan",
+    "description": "Non-Champion units cost +[effect1.power][ember]. Start with <b>Sketches of Salvation</b>."
+  },
+  {
+    "id": "088e5745-7127-4a2f-b041-8d48438d23b1",
+    "internalName": "DamageAllUnitsEndOfTurn",
+    "name": "Acid Rain",
+    "description": "Deal [effect0.power] damage to all units after combat."
+  },
+  {
+    "id": "c8fc6278-153a-4b6f-ba0e-1d7bea7fee1e",
+    "internalName": "Echoes_CorruptPlayerUnits",
+    "name": "Agony",
+    "description": "All your units gain [corruption] [effect0.power] after combat."
+  },
+  {
+    "id": "75052e24-40e4-42e9-9201-63e73525e941",
+    "internalName": "AmplifiedArmaments",
+    "name": "Amplified Armaments",
+    "description": "Attack and health benefits from equipment are doubled."
+  },
+  {
+    "id": "23c5633c-5ac3-4eb1-8261-2d47ab446a64",
+    "internalName": "SoulSavior_Region1Complete_1",
+    "name": "Anxious",
+    "description": "Enemy units gain +[effect0.trigger0.effect0.power][attack] on [shift]."
+  },
+  {
+    "id": "431a7d3d-c003-4954-97e5-876a3cfc41fd",
+    "internalName": "ExpensiveSpells",
+    "name": "Arduous Arcana",
+    "description": "Spells cost +[effect0.power][ember]."
+  },
+  {
+    "id": "ebaa0d1c-7910-414b-9258-54620c22de77",
+    "internalName": "ChampionSapAndHeartless",
+    "name": "Armchair General",
+    "description": "Your Champion enters with [sap] [effect0.status0.power] and [heal_immune]."
+  },
+  {
+    "id": "806077f8-3495-4f36-a27f-a0454229fc57",
+    "internalName": "Echoes_PyreCanUseAbilityMultipleTimes",
+    "name": "Artificial Intelligence",
+    "description": "Pyre Abilities now have a two turn [cooldown]."
+  },
+  {
+    "id": "60eb92cd-7924-4765-b6df-1a02a70607a2",
+    "internalName": "TrainStewardImprovement",
+    "name": "At Your Service",
+    "description": "Upgrading Steward units gives them an additional +[effect0.power][attack] and +[effect0.power][health]."
+  },
+  {
+    "id": "4d5b56f1-65b8-4206-ace7-3629d623e0ec",
+    "internalName": "Echoes_FriendlyUnitHealthPersistsBetweenBattles",
+    "name": "Attrition",
+    "description": "Friendly units' health persists between battles."
+  },
+  {
+    "id": "ac807f96-a15e-48dd-84aa-b897c33cbb24",
+    "internalName": "Echoes_ReplaceBannerRewardsWithBannerSpellRewards",
+    "name": "Banner-ed",
+    "description": "Banners no longer give Banner units."
+  },
+  {
+    "id": "c182f927-ff31-4136-a23f-5483daaea00d",
+    "internalName": "AfterBattleMandatoryDuplicator",
+    "name": "Besties",
+    "description": "You must duplicate a card after every battle."
+  },
+  {
+    "id": "af623737-a208-4b85-bce3-e1066b4f4bcd",
+    "internalName": "BigMonsters",
+    "name": "Big Chungus",
+    "description": "All friendly units get +[effect0.power][capacity]."
+  },
+  {
+    "id": "4c17065c-6391-45ce-a009-39ed89e1ba9c",
+    "internalName": "LoseMoneyOnHit",
+    "name": "Bleeding Cash",
+    "description": "Lose [effect0.power][coin]."
+  },
+  {
+    "id": "9a9f78c4-a6ac-4b93-875c-469a47104f92",
+    "internalName": "Echoes_AllNonBossUnitsFullyHealOnSlay",
+    "name": "Bloodlust",
+    "description": "All non-boss units fully heal on [slay]."
+  },
+  {
+    "id": "2467694d-249b-456d-950c-b02f01a73f1b",
+    "internalName": "Echoes_GainStatsPerDeckSize",
+    "name": "Brains and Brawn",
+    "description": "Your units gain +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] per 10 cards in your deck."
+  },
+  {
+    "id": "b75d5726-62ef-47ce-9378-ac3721594bab",
+    "internalName": "BothSidesUnitsAreStronger",
+    "name": "Brawl",
+    "description": "All units gain +[effect2.power][attack] and +[effect0.power][health]. Your Pyre gains +[effect6.power][attack]."
+  },
+  {
+    "id": "dd390c37-07e3-4bde-9c0d-4ca7c57512d9",
+    "internalName": "ChaosCost",
+    "name": "Broken Valve",
+    "description": "Start with <b>Volatile Gauge</b>."
+  },
+  {
+    "id": "af00fcb9-d921-4d32-8ab1-2c2ff3c2c39a",
+    "internalName": "Echoes_DoubleEnemyUnitHealth",
+    "name": "Bulked Up",
+    "description": "Enemy units have double health."
+  },
+  {
+    "id": "15413d8d-0e7b-44c8-9721-9f8ff53a8063",
+    "internalName": "PurchaseDupes",
+    "name": "Buying Power",
+    "description": "Merchants provide a card duplication service."
+  },
+  {
+    "id": "c6359412-094b-40bf-bd37-82e5bf31960f",
+    "internalName": "SoulSavior_Region2Complete_3",
+    "name": "Callous",
+    "description": "Enemy units gain [titanskin] [effect0.status0.power]."
+  },
+  {
+    "id": "8cddacfd-a328-4644-a544-f8075fc3cb74",
+    "internalName": "Echoes_PurgeUnaffordable",
+    "name": "Cardcuffs",
+    "description": "Purging costs much more gold."
+  },
+  {
+    "id": "3b68f4c7-ad9d-4b59-abef-756a37b058ef",
+    "internalName": "CheapSpells",
+    "name": "Cheap Trick",
+    "description": "Spells cost [effect0.power][ember]."
+  },
+  {
+    "id": "09f4e3f0-542e-401f-b3fc-36675a8c00f3",
+    "internalName": "Echoes_AddCurseOfEntropyEachBattle",
+    "name": "Chronic Pain",
+    "description": "Add <b>Curse of Entropy</b> to your deck at the start of every battle."
+  },
+  {
+    "id": "7ef1dc02-815c-4bcb-bfb8-be19f91971b9",
+    "internalName": "Echoes_FriendlyUnitsGetPropagateOnSlay",
+    "name": "Circle of Life",
+    "description": "Friendly units [propagate] [effect0.power] on [slay]."
+  },
+  {
+    "id": "50234273-58a2-48dd-8e99-b8fdecb3828f",
+    "internalName": "AdditionalStartingCards",
+    "name": "Come Prepared",
+    "description": "Add [effect0.power] additional random cards to your starting deck."
+  },
+  {
+    "id": "554a30de-d61e-483b-8a4e-0f65afd27779",
+    "internalName": "Echoes_FriendlyUnitsGetSpellPowerLoseAttackOnCycle",
+    "name": "Cult of the Moon",
+    "description": "Friendly units gain [conduit] [effect0.trigger0.effect0.status0.power] and lose -[effect0.trigger0.effect1.power][attack] on [mooncycle]."
+  },
+  {
+    "id": "e9895424-feb8-4440-8e95-da6da579b5d8",
+    "internalName": "HealAllUnitsEndOfTurn",
+    "name": "Cure Light Wounds",
+    "description": "Restore [effect0.power] health to all units after combat."
+  },
+  {
+    "id": "fc1f019a-3018-47bd-9438-04869ed6964d",
+    "internalName": "AdditionalUnitNegativeModifierPerUpgrade",
+    "name": "Cursed Treasure",
+    "description": "Units get [effect0.upgrade.bonusdamage][attack] for each upgrade on their card."
+  },
+  {
+    "id": "5dc77334-732a-4799-aa30-32b6bbd6ab76",
+    "internalName": "Echoes_FriendlyUnitsGetCorruptionOnStrike",
+    "name": "Die By the Sword",
+    "description": "Friendly units gain [corruption] [effect0.trigger0.effect0.status0.power] on [strike]."
+  },
+  {
+    "id": "c8d508ab-aca5-4246-b9ad-a0cb2bbf9829",
+    "internalName": "Echoes_StartingEntropyBlessedTorch",
+    "name": "Divine Flame",
+    "description": "Start with [effect0.power] copies of <b>Torch</b> that have <b>Entropic Growth</b>."
+  },
+  {
+    "id": "caa8e46f-304b-4e0b-bf09-05b6c71b162a",
+    "internalName": "Echoes_FriendlyUnitsGetDominionBuffs",
+    "name": "Dominion's Reign",
+    "description": "Friendly units have one of Dominion's Boons at random."
+  },
+  {
+    "id": "7810e4d5-300e-48f1-8b78-c74e62f1e197",
+    "internalName": "Echoes_IncreaseDeployEmberLessTurnEmber",
+    "name": "Downright Deployable",
+    "description": "[effect1.power][ember] per turn. +[effect0.power][deploymentember]."
+  },
+  {
+    "id": "459c7ec3-9c35-4298-8873-bda051605210",
+    "internalName": "DoubleStatusEffects",
+    "name": "Duality",
+    "description": "Double stacks of all status effects."
+  },
+  {
+    "id": "ea497cb3-cc74-4cb9-84c6-57f1fd92929e",
+    "internalName": "Echoes_EnemyUnitsStartAtSecondFloor",
+    "name": "Early Boarding",
+    "description": "On the turn after [deployphase], the first enemy wave ascends and the second wave enters."
+  },
+  {
+    "id": "ec24def1-0c38-43f2-ad92-c0729dd139d3",
+    "internalName": "Echoes_LessRoomSpace",
+    "name": "Economy Class",
+    "description": "[effect0.power][capacity] on each floor."
+  },
+  {
+    "id": "6fa2bc72-1ec4-4461-9851-a568c2e4541c",
+    "internalName": "AdditionalUnitModifierPerUpgrade",
+    "name": "Elite",
+    "description": "Units get +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] for each upgrade on their card."
+  },
+  {
+    "id": "44f54776-ef97-4f5f-9599-ed81293b1280",
+    "internalName": "Echoes_NoBattlePackRewards",
+    "name": "Empty Pockets",
+    "description": "No longer gain card packs from non-Flying Boss battles."
+  },
+  {
+    "id": "d844dff0-055d-4df7-ac03-ef157fc96b7e",
+    "internalName": "FreeEquipment",
+    "name": "Enchanted Armory",
+    "description": "Equipment cards cost 0[ember]. Add [effect1.power] random Equipment cards to your starting deck."
+  },
+  {
+    "id": "59643f49-0c1d-4d2e-beec-d8ad547e8d8c",
+    "internalName": "EnemyDeathHurtsFriendlyUnit",
+    "name": "Explosive Personality",
+    "description": "When enemy units die they deal [effect0.power] damage to the front friendly unit."
+  },
+  {
+    "id": "e534bbbb-2a4e-4182-8148-db1063252b47",
+    "internalName": "Echoes_GainOtherChampions",
+    "name": "Fabulous Four",
+    "description": "Gain all other Champions for your clans. They gain a random upgrade each time you use the Light Forge."
+  },
+  {
+    "id": "4bca64b3-2976-45b9-b49b-9f6368d5dab3",
+    "internalName": "PurgeChampion",
+    "name": "Fallen Champion",
+    "description": "Remove the Champion from your starting deck."
+  },
+  {
+    "id": "a23dad0d-ef99-4b77-aac4-b2a39bf4aa32",
+    "internalName": "Echoes_AttackOnShift",
+    "name": "Fancy Footwork",
+    "description": "All units gain +[effect0.power][attack] on movement."
+  },
+  {
+    "id": "a37c6a8d-71db-478f-a23b-79844916fbf0",
+    "internalName": "FriendlyUnitsGetQuick",
+    "name": "Fast Draw",
+    "description": "Friendly units get [quick]."
+  },
+  {
+    "id": "b4062daf-7e8e-43c1-b223-1393e9f2ecb7",
+    "internalName": "FragilePyre",
+    "name": "Final Shard",
+    "description": "At the start of battle, apply [fragile] and [damageshield] [effect1.status0.power] to your Pyre."
+  },
+  {
+    "id": "e491ceb3-0f93-41a3-b9ee-1cf5de0c5a9b",
+    "internalName": "Echoes_EnemyUnitsTitaniteAtFront",
+    "name": "Frontline Fighter",
+    "description": "Gain [titanite]."
+  },
+  {
+    "id": "0421d885-09a3-48ec-ad5e-762127ac336e",
+    "internalName": "EmberAtStartOfTurnOnly",
+    "name": "Frontloaded",
+    "description": "[effect2.power][ember] per turn. Gain [effect0.power][ember] at the beginning of each battle. Start with <b>The Unbroken Horn</b>."
+  },
+  {
+    "id": "efde1fe0-2cf7-47ea-95d2-d2b7e4910388",
+    "internalName": "Echoes_FullMoonAlwaysActive",
+    "name": "Full Of It",
+    "description": "The [full] is always active."
+  },
+  {
+    "id": "1049ba01-a45d-4cbd-aea0-85040abc1a80",
+    "internalName": "Echoes_ArmsMerchantAfterFirstBoss",
+    "name": "Gear Up",
+    "description": "A Merchant of Arms appears in the middle of the tracks after the first battle."
+  },
+  {
+    "id": "e902315e-ea5b-4292-957a-66b087db252b",
+    "internalName": "GildedSkip",
+    "name": "Gilded Skip",
+    "description": "The Skip option in drafts grants [effect0.power][coin]."
+  },
+  {
+    "id": "a135fd99-1bed-4509-baf7-6a75cc386062",
+    "internalName": "Echoes_GoldTrialArtifact",
+    "name": "Gladiatior's Boon",
+    "description": "Start with <b>Golden Idol</b>."
+  },
+  {
+    "id": "5d9aa853-182a-4cc3-96eb-8189ce7c7d74",
+    "internalName": "SoulSavior_Region2Complete_2",
+    "name": "Glutton",
+    "description": "A random floor loses [effect0.power][capacity]."
+  },
+  {
+    "id": "c8a1777f-896e-4e5b-affb-5f2607653fa6",
+    "internalName": "IncreaseUnitSizePerUpgrade",
+    "name": "Gluttonous",
+    "description": "Each upgrade you purchase for a unit increases its [size] by [effect0.upgrade.bonussize]."
+  },
+  {
+    "id": "adb3bfb7-2c54-4742-b55e-053fe3217737",
+    "internalName": "Gravity",
+    "name": "Gravity",
+    "description": "At end of turn, [descend] friendly units."
+  },
+  {
+    "id": "fed4b25c-6234-47f4-a3f4-3959bc0ada66",
+    "internalName": "Echoes_FriendlyUnitsGetPermaAttackOnHealing",
+    "name": "Grow Up Big and Strong",
+    "description": "Friendly units gain +[effect0.trigger0.effect0.upgrade.bonusdamage][attack] permanently when healed."
+  },
+  {
+    "id": "ad2c2173-a6cb-4ddc-a0ff-4197ecc1b9cd",
+    "internalName": "Echoes_FriendlyUnitsGetAvarice",
+    "name": "Grubbery",
+    "description": "Friendly units enter with [avarice] [effect0.status0.power]."
+  },
+  {
+    "id": "36dc3689-be84-4a01-8bb1-e69c38d78208",
+    "internalName": "SoulSavior_Region1Complete_3",
+    "name": "Guarded",
+    "description": "Enemy units gain [armor] equal to their [attack] on [slay]."
+  },
+  {
+    "id": "ca916209-1309-4e3f-985c-f09b87583f93",
+    "internalName": "Echoes_DoubleFriendlyUnitHealthUnhealed",
+    "name": "Half a Heart",
+    "description": "Friendly units have double health, but it is unhealed."
+  },
+  {
+    "id": "c4277631-ba90-4613-895a-41ae5b4371c6",
+    "internalName": "Echoes_StartingHephHammer",
+    "name": "Hammer Time",
+    "description": "Start with <b>Heph's Hammer</b> and it has [deployable]."
+  },
+  {
+    "id": "3ccebb6e-5058-4eb4-93ad-d4c94bf1da6e",
+    "internalName": "AfterBattleBlessing",
+    "name": "Hashtag Blessed",
+    "description": "Gain a random artifact after every battle."
+  },
+  {
+    "id": "0b429c83-1013-4a09-80e1-eae07e1e5371",
+    "internalName": "StarterLodestones",
+    "name": "Heavy",
+    "description": "Add [effect0.power] <b>Deadweights</b> to your starting deck."
+  },
+  {
+    "id": "eea6f0b8-bcb1-4ca7-84bf-0c106c7b24a0",
+    "internalName": "Echoes_FriendlyUnitsCostMoreEmber",
+    "name": "Heavy Burden",
+    "description": "Units cost 1 more [ember]."
+  },
+  {
+    "id": "cf312f0e-b27b-40a2-b58b-a45a14eb1386",
+    "internalName": "MoreTriggers",
+    "name": "Highly Reactive",
+    "description": "Triggers on friendly units activate an additional time."
+  },
+  {
+    "id": "3894bbe3-6ad6-42ed-9f63-6b47371b4583",
+    "internalName": "AllUnitsAllSubtypes",
+    "name": "Hivemind",
+    "description": "Friendly units count as all subtypes."
+  },
+  {
+    "id": "f22680e5-e802-4189-bd8f-1da364437a7e",
+    "internalName": "FriendlyUnitsGetHeartless",
+    "name": "Hollow",
+    "description": "Friendly units get [heal_immune]."
+  },
+  {
+    "id": "a9f8a172-cce4-4639-bdc9-c495fc2a7a56",
+    "internalName": "Echoes_AllDamagePiercing",
+    "name": "Imaginary Armor",
+    "description": "All damage is now [piercing]."
+  },
+  {
+    "id": "80ccdba4-3fa5-487a-8fdf-2dfea52f9541",
+    "internalName": "CultLeader",
+    "name": "Influential",
+    "description": "At start of turn, spawn a Follower unit on a random floor."
+  },
+  {
+    "id": "59b5e74e-7d05-4a68-9655-646b83340cd5",
+    "internalName": "SoulSavior_Region3Complete_2",
+    "name": "Insecure",
+    "description": "Champions enter with [meleeweakness] [effect0.status0.power]."
+  },
+  {
+    "id": "a6ef5ab8-1701-4488-aae2-681afe241490",
+    "internalName": "FreeRealEstate",
+    "name": "It's Free Real Estate",
+    "description": "Room cards cost 0[ember]. Add [effect1.power] random Room cards to your starting deck."
+  },
+  {
+    "id": "c2ed2ef8-bbc0-443c-a068-31bda0b65ae2",
+    "internalName": "SoulSavior_Region3Complete_1",
+    "name": "Joker",
+    "description": "At the start of battle, spawn a Jeermask unit on each floor."
+  },
+  {
+    "id": "f65e2978-9ad4-48cc-9ea0-371c5d9e19c1",
+    "internalName": "StarterCalcifiedEmber",
+    "name": "Junked Up",
+    "description": "Add [effect0.power] <b>Calcified Ember</b> to your starting deck."
+  },
+  {
+    "id": "9a465270-d3b8-4196-abdd-f7251d32a54f",
+    "internalName": "Levity",
+    "name": "Levity",
+    "description": "Enemy units get [haste]."
+  },
+  {
+    "id": "2b03086c-4fdb-4d08-806c-99c307de3085",
+    "internalName": "LonelyRooms",
+    "name": "Lonely Rooms",
+    "description": "There can only ever be one friendly unit in a room."
+  },
+  {
+    "id": "c336b10a-d9fd-4547-b75f-99c1b98ea8f6",
+    "internalName": "Echoes_BonusBossPackRewards",
+    "name": "Lootsplosion",
+    "description": "Gain an extra card pack for each clan from Flying Bosses."
+  },
+  {
+    "id": "2dd0e035-96a9-46f3-8c52-eacbe82e871b",
+    "internalName": "HandDoesntDiscard",
+    "name": "Magic Hands",
+    "description": "Cards are not discarded at end of turn. [effect0.power] cards per turn."
+  },
+  {
+    "id": "3be9b394-b663-468c-bdc3-19d13a9894e3",
+    "internalName": "MoreRoomSpace",
+    "name": "Mansion",
+    "description": "+[effect0.power][capacity] on each floor."
+  },
+  {
+    "id": "e28c5038-3458-4d5c-89e7-fc0aabcb11f7",
+    "internalName": "SoulSavior_Region4Complete_3",
+    "name": "Masochist",
+    "description": "Enemy units gain [regen] [effect0.power] when hit."
+  },
+  {
+    "id": "74291ecc-cd0d-4958-9311-98fcf0a90b3f",
+    "internalName": "Echoes_AdditionalMagicPowerPerGold",
+    "name": "Money is Power",
+    "description": "Spells gain 1 [magicpower] per 100[coin] you start the turn with."
+  },
+  {
+    "id": "fee18e5b-e123-46c7-8fd3-0ea8f2cd47f1",
+    "internalName": "DoubleGoldEarned",
+    "name": "Moneybags",
+    "description": "Double [coin] earned."
+  },
+  {
+    "id": "68e7a7d9-561b-4ec2-ad0e-f3b3ffcc2465",
+    "internalName": "Echoes_IncreasePotencyFrostbiteDecay",
+    "name": "More Damage, Less Time",
+    "description": "[frostbite] and [decay] deal an extra [effect0.power] damage per stack."
+  },
+  {
+    "id": "faf96ddc-f2d1-40e5-b0d7-91f42d4b0e25",
+    "internalName": "MoveUpOnSpellDamage",
+    "name": "Moth Magic",
+    "description": "When a damage spell hits a unit, [ascend] it."
+  },
+  {
+    "id": "afcb1af2-64f5-4887-9f7b-7e509e326604",
+    "internalName": "ShuffleUnits",
+    "name": "Musical Chairs",
+    "description": "Shuffle the position of all units in the train after combat."
+  },
+  {
+    "id": "d7aa86b0-0d90-48c8-b2e1-c874a6e863d3",
+    "internalName": "FriendlyUnitsGetEndless",
+    "name": "Never Say Die",
+    "description": "Friendly non-Morsel units get [endless]."
+  },
+  {
+    "id": "4ab49486-ff49-45d0-9cf3-3f1c6f17bfc1",
+    "internalName": "EnemyBossesGainStealth",
+    "name": "Ninja Training",
+    "description": "Minor bosses enter with [stealth] [effect0.status0.power]."
+  },
+  {
+    "id": "c90dd0b7-78f7-4063-87ff-c7820e648e24",
+    "internalName": "Echoes_StealthArtifact",
+    "name": "Ninja's Best Friend",
+    "description": "Start with <b>Shadow's Sheath</b>."
+  },
+  {
+    "id": "fa9f528e-ea3a-40d4-9864-ebde6401a4c7",
+    "internalName": "OneUpgradeSlot",
+    "name": "No Fluff",
+    "description": "All cards have [effect0.power] fewer upgrade slot."
+  },
+  {
+    "id": "255e8edb-759a-45bb-8d62-ed47a176b7e8",
+    "internalName": "NoSkipForYou",
+    "name": "No Skip For You",
+    "description": "Drafts do not have a skip option."
+  },
+  {
+    "id": "ed9ed4f9-edd1-489f-8d75-54e38d65ce5a",
+    "internalName": "Echoes_StartingAlchemy",
+    "name": "Not So Free Range",
+    "description": "Start with [effect0.power] copies of <b>Alchemy</b>."
+  },
+  {
+    "id": "9c9cee66-78ed-45d7-90a4-0dd9fdb4810d",
+    "internalName": "Echoes_RemoveStewards",
+    "name": "On Strike",
+    "description": "Steward units are removed from the deck."
+  },
+  {
+    "id": "17317228-6269-4ab6-9e9f-0c372f76c709",
+    "internalName": "TrainPathsPredetermined",
+    "name": "One Track Mind",
+    "description": "The path you take on the map is chosen automatically."
+  },
+  {
+    "id": "38867c1b-a623-4e30-ac9f-cddaf82e8b39",
+    "internalName": "Echoes_ReplaceStewardsWithGraft",
+    "name": "Organic",
+    "description": "Replace <b>Train Stewards</b> with Graft units."
+  },
+  {
+    "id": "9fadc5fd-a4c5-423b-a8c5-8b1e333dc61d",
+    "internalName": "Echoes_DraftFromAllClans",
+    "name": "Our Powers Combined",
+    "description": "Drafts can have cards from any clan."
+  },
+  {
+    "id": "7e95fa48-0bf4-4f40-895d-6064ee25d169",
+    "internalName": "SoulSavior_Region1Complete_2",
+    "name": "Overachiever",
+    "description": "Bosses enter with [burst] [effect0.status0.power]."
+  },
+  {
+    "id": "9da4bb67-e127-4261-8ab5-70d280bc6a54",
+    "internalName": "SoulSavior_DifficultyTier3",
+    "name": "Overgrowth",
+    "description": ""
+  },
+  {
+    "id": "1c848531-33df-4256-83cb-be6cccf92e96",
+    "internalName": "Echoes_TakePyreDamageOnMerchantSelection",
+    "name": "Paid in Blood",
+    "description": "Take [effect0.power] Pyre damage when purchasing any merchant option."
+  },
+  {
+    "id": "e257311a-3cd3-4540-ad0e-02c30d8e18be",
+    "internalName": "EnemiesGetSpikes",
+    "name": "Pain Train",
+    "description": "Enemy units enter with [spikes] [effect0.status0.power]."
+  },
+  {
+    "id": "46ba8fbd-6f60-433f-88d5-ce27f145d5ec",
+    "internalName": "PayHealth",
+    "name": "Pay to Win",
+    "description": "Start with <b>Ancient Pyretap</b>."
+  },
+  {
+    "id": "da4a5182-37a3-4aa4-b55c-1a944c855c66",
+    "internalName": "Echoes_EquipmentBasedArtifact",
+    "name": "Perma Scaling",
+    "description": "Start with <b>Blood of the Apex</b> and <b>Advanced Growth</b>."
+  },
+  {
+    "id": "9385ca5f-ec9e-40de-b5f8-556031ca9a79",
+    "internalName": "Permadeath",
+    "name": "Permadeath",
+    "description": "When a non-Champion unit dies, it is purged from your deck."
+  },
+  {
+    "id": "cdd8f536-acb4-4f82-a2f3-fc2a593af09b",
+    "internalName": "Echoes_DeployOnlyToTopFloor",
+    "name": "Point of Entry",
+    "description": "During [deploy] friendly units can only be summoned on the top floor."
+  },
+  {
+    "id": "f6605b72-8beb-41cb-802f-97da8eb3a1a8",
+    "internalName": "Echoes_PyreTakesMoreDamage",
+    "name": "Pyre of Glass",
+    "description": "Your Pyre takes an additional [effect0.power] damage from all sources."
+  },
+  {
+    "id": "f843a4a2-1e29-4710-a88a-94b30a651d8e",
+    "internalName": "RaceYaThere",
+    "name": "Race Ya There",
+    "description": "Ascend friendly units at the end of each turn."
+  },
+  {
+    "id": "25f80dbf-7503-49d9-ab1f-2a3573e5b511",
+    "internalName": "SoulSavior_Region4Complete_1",
+    "name": "Reclusive",
+    "description": "Champions enter with [malaise] [effect0.status0.power]."
+  },
+  {
+    "id": "023d3df2-3402-454f-adf8-114cd9ba4918",
+    "internalName": "AddHoldoverToSpells",
+    "name": "Recurrent",
+    "description": "All spells gain [retain]."
+  },
+  {
+    "id": "a5b3592e-e0ee-457d-8cd4-9fa102dfdc32",
+    "internalName": "Echoes_InfernoRoomInstalled",
+    "name": "Redhot Renovations",
+    "description": "At the start of battle, apply <b>Inferno Room</b> on all floors."
+  },
+  {
+    "id": "cbacfccc-fc3b-43b9-b1d2-27a4c30ed628",
+    "internalName": "MoreTreasureUnits",
+    "name": "Return on Investment",
+    "description": "Spawn an additional Collector in battles that already have a Collector."
+  },
+  {
+    "id": "ec10b2bd-2e9b-43b4-b012-f4b170fe63d0",
+    "internalName": "EnemySpikesOnMove",
+    "name": "Rising Retribution",
+    "description": "Enemy units gain [spikes] [effect0.power] when they move."
+  },
+  {
+    "id": "c9860ec2-1227-4333-8ca7-9e10b93c8810",
+    "internalName": "SoulSavior_RunDistance1",
+    "name": "Run Distance 1",
+    "description": ""
+  },
+  {
+    "id": "b150cbe2-e0f1-41c3-8cc8-d032b8ad6e58",
+    "internalName": "SoulSavior_RunDistance2",
+    "name": "Run Distance 2",
+    "description": ""
+  },
+  {
+    "id": "8d082431-e91d-4ba3-a010-60cc1b47d9c3",
+    "internalName": "SoulSavior_RunDistance3",
+    "name": "Run Distance 3",
+    "description": ""
+  },
+  {
+    "id": "78b4c7f0-dcae-4db5-8f69-f9f6b969348e",
+    "internalName": "SoulSavior_RunDistance4",
+    "name": "Run Distance 4",
+    "description": ""
+  },
+  {
+    "id": "f95aa5de-1d7d-43bf-9390-7b2554637b75",
+    "internalName": "SoulSavior_Region4Complete_2",
+    "name": "Sadist",
+    "description": "Your units enter with [witherbloom] [effect0.status0.power]."
+  },
+  {
+    "id": "8a0237aa-438f-4c76-8391-949c5e369d4b",
+    "internalName": "Echoes_ChampionUnitsGetSavageryBuffs",
+    "name": "Savagery's Champion",
+    "description": "Your Champion gains all of Savagery's Boons."
+  },
+  {
+    "id": "84e8fb5f-ebfa-4ebd-99d5-607d5ff45d3b",
+    "internalName": "Echoes_MorselsOnTurnStart",
+    "name": "Scrumptious Snacks",
+    "description": "Summon three Morsel units on random floors at the start of each turn."
+  },
+  {
+    "id": "559f443d-bbeb-40fc-aa86-772ef4c2c2dc",
+    "internalName": "DoubleUnits",
+    "name": "Seeing Double",
+    "description": "When the first friendly unit is summoned each turn, summon that same unit again."
+  },
+  {
+    "id": "387f73cb-cdbb-44a4-8708-6d42cf5f7455",
+    "internalName": "EnemiesGetDamageShield",
+    "name": "Shields Up",
+    "description": "Enemy units enter with [damageshield]."
+  },
+  {
+    "id": "32d52c9d-cc1d-4f01-931a-8c232b687a35",
+    "internalName": "SkullCollectors",
+    "name": "Skull Collectors",
+    "description": "Collectors no longer retreat, and have increased stats."
+  },
+  {
+    "id": "95cd7890-fa1c-4f27-8f38-b2d27b1ea8ad",
+    "internalName": "FriendlySapPlusAttack",
+    "name": "Slow and Steady",
+    "description": "Friendly units enter with +[effect0.power][attack] and [sap] [effect1.status0.power]."
+  },
+  {
+    "id": "2f9a1535-c2db-4064-af4e-96791e04832c",
+    "internalName": "HandSizeMinusTwo",
+    "name": "Small Hands",
+    "description": "[effect0.power] cards per turn."
+  },
+  {
+    "id": "2bfeeb36-11e6-4894-8006-99356276a17b",
+    "internalName": "Echoes_FriendlyUnitsDealNoDamageToEnemyUnits",
+    "name": "Soft Handed",
+    "description": "Your units no longer deal any damage to enemy units."
+  },
+  {
+    "id": "b4e0ea29-72e6-49d8-8d8c-4e7c8dfbd924",
+    "internalName": "Echoes_StartingSoulsmelter",
+    "name": "Soul Exchange",
+    "description": "Start with <b>Soulsmelter</b> and it has [deployable]."
+  },
+  {
+    "id": "f1d46367-a446-4bad-b6ac-734ae040a346",
+    "internalName": "Echoes_EnemyUnitsGetHealthSiphon",
+    "name": "Soul Harvesters",
+    "description": "Enemy units gain +[effect0.trigger0.effect0.power][health] on [harvest]."
+  },
+  {
+    "id": "1faad919-69a1-41e0-8d66-7de3137eea6d",
+    "internalName": "StartWithSpellUpgradeSlot",
+    "name": "Spellcraft",
+    "description": "Start with <b>Lightstone Casing</b>."
+  },
+  {
+    "id": "bcceb45e-1afe-4916-8021-11b617ae3a47",
+    "internalName": "SoulSavior_Region2Complete_1",
+    "name": "Spoiled",
+    "description": "Enemy units gain [infested] [effect0.status0.power]."
+  },
+  {
+    "id": "1f1c9724-91d0-4129-a462-c4e6aa22ca5f",
+    "internalName": "FriendlyUnitsDazed",
+    "name": "Starry Suffering",
+    "description": "Friendly units enter with [dazed] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "28d887c8-4fe3-4c55-a92e-90cd4b1baa25",
+    "internalName": "SoulSavior_StarterDeck",
+    "name": "Starter Deck",
+    "description": ""
+  },
+  {
+    "id": "106fa24d-b254-40d1-a8f7-69e828d192b4",
+    "internalName": "Echoes_EnemyUnitsGetArmor",
+    "name": "Stoneform",
+    "description": "Enemy units enter with [armor] equal to 50% of their [health]."
+  },
+  {
+    "id": "626d64ba-8548-4a10-9240-b40d40b26485",
+    "internalName": "AllUnitsMultistrike",
+    "name": "Strike Hard",
+    "description": "All units get [multistrike] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "c6f4df71-db09-4006-9d92-5035b78d1152",
+    "internalName": "Echoes_NoRoomOverriding",
+    "name": "Super Glue",
+    "description": "Train Rooms can not be replaced."
+  },
+  {
+    "id": "f2c1e86b-ac5c-474f-8c3a-ebee76981fb8",
+    "internalName": "SoulSavior_DifficultyTier2",
+    "name": "Tangle",
+    "description": ""
+  },
+  {
+    "id": "2779ef65-9c0f-4b47-9279-b67211aec28c",
+    "internalName": "TeamUp",
+    "name": "Team Up",
+    "description": "Gain the Champion of the allied clan. It gains a random upgrade and levels up after each flying boss."
+  },
+  {
+    "id": "518c74c4-c022-4fc7-ab84-2b4b8cd69e6c",
+    "internalName": "FloorIsLava",
+    "name": "The Floor is Lava",
+    "description": "All units get [pyregel] [effect0.status0.power]."
+  },
+  {
+    "id": "d32fad27-7d66-4d6e-8db7-6f35bcba988c",
+    "internalName": "NoCombatPreviews",
+    "name": "The Math Challenge",
+    "description": "Room combat previews are disabled."
+  },
+  {
+    "id": "77e682d9-0167-40bb-b8c7-e9ffd49065bb",
+    "internalName": "TimeForTrials",
+    "name": "Time for Trials",
+    "description": "Trials are always enabled in battles that have them."
+  },
+  {
+    "id": "717261f5-95d2-4524-9449-cfc6f8e98a74",
+    "internalName": "HalfGoldEarned",
+    "name": "Tithe",
+    "description": "Halve [coin] earned."
+  },
+  {
+    "id": "842c9b73-2737-44fc-bbd7-519b454b32c4",
+    "internalName": "Echoes_TopFloorHugeRoomSpaceNoneOthers",
+    "name": "Top Heavy",
+    "description": "+[effect0.power][capacity] on the top floor and [effect1.power][capacity] on the other two."
+  },
+  {
+    "id": "9efbebcb-0b3f-41cb-bafb-5a6f5829f2ba",
+    "internalName": "SoulSavior_Region3Complete_3",
+    "name": "Tormentor",
+    "description": "At the start of battle, add [effect0.power] <b>Tivi's Scourge</b> cards to your deck."
+  },
+  {
+    "id": "ee32b5c9-c46d-4146-8cb3-c8b811e555dc",
+    "internalName": "TwoCardsForOne",
+    "name": "Two for One",
+    "description": "Each time you draft a card, gain a second copy."
+  },
+  {
+    "id": "8af5b701-3d86-4b69-8117-758e1f4cb16d",
+    "internalName": "Echoes_FriendlyUnitsHalfAttack",
+    "name": "Uncoordinated",
+    "description": "Friendly non-Champion units' [attack] is halved."
+  },
+  {
+    "id": "d9a96deb-bbb3-4f0a-9c30-19fac8d04ee8",
+    "internalName": "UpgradedDrafts",
+    "name": "Upgraded Drafts",
+    "description": "Cards in reward packs and unit banners come with a random upgrade."
+  },
+  {
+    "id": "5ce6bbf5-17a7-46ac-b1f0-22e1fb06d67d",
+    "internalName": "LifestealEveryone",
+    "name": "Vampiric Touch",
+    "description": "All units enter with [lifesteal] [effect1.status0.power]."
+  },
+  {
+    "id": "1a0eb373-b35b-4711-8547-347c9f8d4136",
+    "internalName": "StartWithUpgradedVoidArmaments",
+    "name": "Voidborn",
+    "description": "Start with <b>Void Armament</b> and it has [deployable]."
+  },
+  {
+    "id": "a83bc048-7924-4beb-87bd-00419bda6be0",
+    "internalName": "AllSpellsRandomTargets",
+    "name": "Volatile Spells",
+    "description": "The targets of spells are chosen randomly and Undo is disabled."
+  },
+  {
+    "id": "f6ab3e2c-2e61-4a53-ac4a-501ecda375ac",
+    "internalName": "RandomizeWaveOrder",
+    "name": "Wave Shuffle",
+    "description": "Enemy waves before [respite] will be randomized. Battles have additional enemies."
+  },
+  {
+    "id": "abc1ffca-6dc0-4fe7-86f7-844938313b5a",
+    "internalName": "Echoes_ArsenalStartingCards",
+    "name": "Weapon Master",
+    "description": "Draft [effect0.power] cards added in <b>Lost Arsenal</b>."
+  },
+  {
+    "id": "67d6d4ac-1634-4aa5-b237-1cacad1f12d1",
+    "internalName": "AfterBattleMandatoryPurge",
+    "name": "Yeetpocalypse",
+    "description": "You must purge two cards after every battle."
+  },
+  {
+    "id": "6a177258-8750-4266-b3c8-29ca6e827a2a",
+    "internalName": "Echoes_UnitsGetReanimate",
+    "name": "Zombies!",
+    "description": "Enemy units enter with [undying] [effect0.power]. Friendly units enter with [undying] [effect1.power]."
+  },
+  {
+    "id": "b7530fba-69dd-4175-96de-6e204969a839",
+    "internalName": "ManyUpgradeSlots",
+    "name": "Zoom, Enhance",
+    "description": "All cards have [effect0.power] additional upgrade slot."
+  }
+]

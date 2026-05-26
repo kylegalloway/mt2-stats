@@ -1,0 +1,2294 @@
+[
+  {
+    "id": "ab1cb47f-ec28-4638-a0b6-3b15ea0639fa",
+    "internalName": "ShieldGuardT2_Devout",
+    "name": "Adamant Shieldbearer",
+    "description": "Apply [sap] [effect0.status0.power] to your units."
+  },
+  {
+    "id": "c2b9a073-95a0-4004-9ae6-3235e3a0b51e",
+    "internalName": "Boss_SoulSavior_R4_TrainBoss_EmberGranter",
+    "name": "Ajax the Deathbringer",
+    "description": "Apply [malaise] [effect0.status0.power] to your front unit."
+  },
+  {
+    "id": "6365386d-9b86-43ef-af5a-f77153825307",
+    "internalName": "Boss_Level4_EmberGranter",
+    "name": "Ajax the Unyielding",
+    "description": "Apply [sap] [effect0.status0.power] to your units."
+  },
+  {
+    "id": "1aeb9a99-bda8-4628-ad4c-4a366de63b4c",
+    "internalName": "AlloyedConstruct",
+    "name": "Alloyed Construct",
+    "description": "Gain [spark] [effect0.status0.power]."
+  },
+  {
+    "id": "1cffb6ed-add9-4d8d-9962-ab7b7862ed07",
+    "internalName": "AlphaFiend",
+    "name": "Alpha Fiend",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "19cbfa59-1f7d-4c2e-bd44-a05214644d1f",
+    "internalName": "MonsterAmorousEnoki",
+    "name": "Amorous Enoki",
+    "description": "Apply [regen] [effect0.status0.power] and +[effect1.power][health] to friendly units."
+  },
+  {
+    "id": "61710b57-ff40-4315-b964-129b4576474c",
+    "internalName": "MonsterAnimusSword",
+    "name": "Animus of Speed",
+    "description": ""
+  },
+  {
+    "id": "9564b190-0436-412e-b34e-e2d48c12e2c0",
+    "internalName": "MonsterAnimusBow",
+    "name": "Animus of Will",
+    "description": ""
+  },
+  {
+    "id": "fd7e0f91-c2ff-4f6d-a548-2e387c168577",
+    "internalName": "MorselShadowMorsel",
+    "name": "Antumbra Morsel",
+    "description": "Eater gains +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "277036be-815d-451e-9cc2-86ada7b6011e",
+    "internalName": "MonsterApexImp",
+    "name": "Apex Imp",
+    "description": "Gain [armor] [effect0.status0.power]."
+  },
+  {
+    "id": "69d7a5ad-8d6e-4fa6-897f-e152931a009a",
+    "internalName": "PyreHeartAquath",
+    "name": "Aquath's Reservation",
+    "description": "Deal damage with [magicpower]"
+  },
+  {
+    "id": "da9075aa-3f3b-4778-8b57-5c8542f43751",
+    "internalName": "MonsterChampionLunaCoven2",
+    "name": "Arduhn",
+    "description": ""
+  },
+  {
+    "id": "7bfa884d-996d-42c5-ae75-f047ee47d3b2",
+    "internalName": "Boss_Level3_Arkion_DamagePyre",
+    "name": "Arkion, Scion of Savagery",
+    "description": "If you have no units on the floor, deals [effect0.power] damage to the Pyre."
+  },
+  {
+    "id": "df322672-9aa7-4eca-bb08-2b83f07e8024",
+    "internalName": "Boss_Level3_Arkion_PushAttack",
+    "name": "Arkion, Scion of Savagery",
+    "description": "Push the attacked unit to the back."
+  },
+  {
+    "id": "f88aab85-5ad9-48d7-b0df-3b594d5bc73b",
+    "internalName": "Boss_Level3_Arkion_SiphonRage",
+    "name": "Arkion, Scion of Savagery",
+    "description": ""
+  },
+  {
+    "id": "c65d290f-496b-4875-89be-e50e7a61a900",
+    "internalName": "Boss_SoulSavior_R0_TrainBoss_Defensive",
+    "name": "Astrael the First Reborn",
+    "description": ""
+  },
+  {
+    "id": "9c7032af-af53-4e3e-883c-03674f62e10b",
+    "internalName": "Boss_Level1_Defensive",
+    "name": "Astreal the Lost",
+    "description": ""
+  },
+  {
+    "id": "35d2a0eb-e727-45ef-a400-2e6326d8f334",
+    "internalName": "MonsterAstrologer",
+    "name": "Astrologer",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "d508f933-6768-4c7f-a281-471163ba00f6",
+    "internalName": "Boss_SoulSavior_R1_TrainBoss_Athane",
+    "name": "Athane the Fallen",
+    "description": "Apply [rage] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "c4cc2f0a-bff2-4081-b1c1-1f8b919b8538",
+    "internalName": "Boss_SoulSavior_R1_TrainBoss_Athane_V2",
+    "name": "Athane the Fallen",
+    "description": "Spawn a <b>Chosen Prayerstone</b>."
+  },
+  {
+    "id": "84bbf616-7136-40c8-89bc-77b06d82fd13",
+    "internalName": "Boss_Level7_Athane",
+    "name": "Athane, Last to Fall",
+    "description": "Apply [spikes] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "91b7707c-4c5f-4e11-a96b-c75fb5dfc1b9",
+    "internalName": "MonsterAuroraWeaver",
+    "name": "Aurora Weaver",
+    "description": "Gain [conduit] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "991eab53-43ad-40d9-a48c-c9bd889e1427",
+    "internalName": "MonsterAvenger",
+    "name": "Avenger",
+    "description": "Apply [meleeweakness] [effect0.status0.power] to the attacker."
+  },
+  {
+    "id": "b76f4619-de09-4077-af3f-18f14e9781ac",
+    "internalName": "HeavyT3_Basic",
+    "name": "Avowed Gladiator",
+    "description": ""
+  },
+  {
+    "id": "cb3ea680-7989-42b2-b9f7-6b07d40ffc10",
+    "internalName": "MonsterHollowGolem",
+    "name": "Awoken Hollow",
+    "description": "Gain [effect0.power] max health."
+  },
+  {
+    "id": "17922025-c342-4e0b-a7bb-067e78836686",
+    "internalName": "MonsterBalmabello",
+    "name": "Balmabello",
+    "description": "Apply this unit's [buff] stacks to friendly units."
+  },
+  {
+    "id": "6701a490-0186-432c-a258-9bf79f5633b3",
+    "internalName": "MonsterLazarusLeagueChampion2",
+    "name": "Baron Grael",
+    "description": ""
+  },
+  {
+    "id": "19a6d151-042b-409a-9f47-7568d7963fa4",
+    "internalName": "MonsterBattleDancer",
+    "name": "Battle Dancer",
+    "description": "Gain [valor] [effect0.status0.power]."
+  },
+  {
+    "id": "63101ad3-2256-4a66-9deb-b13da581b59f",
+    "internalName": "MonsterMonstrosity",
+    "name": "Big Sludge",
+    "description": "Gain [rage] [effect0.status0.power]."
+  },
+  {
+    "id": "0ba631b9-b26f-4258-8183-ebdf23e19984",
+    "internalName": "HeavyT2_Corruptor",
+    "name": "Blightbound Guardian",
+    "description": "Apply [corruption] [effect0.status0.power]."
+  },
+  {
+    "id": "1d0a8fb2-45d0-41ac-891b-af2b9ef223ff",
+    "internalName": "MonsterBloatedWhelp",
+    "name": "Bloated Whelp",
+    "description": ""
+  },
+  {
+    "id": "2fb6338c-8821-4244-8c8c-724a0cdcb3ca",
+    "internalName": "MonsterBogChrysalis",
+    "name": "Bog Chrysalis",
+    "description": "Summon 2 <b>Bog Fly</b> units."
+  },
+  {
+    "id": "0eecf3be-e865-4aa3-bee1-8180bfb137d6",
+    "internalName": "MonsterBogFly",
+    "name": "Bog Fly",
+    "description": "+[paramint][attack] per [corrupt]."
+  },
+  {
+    "id": "1c89fdbc-bf8b-447c-b695-9b8bbea1d294",
+    "internalName": "MonsterBogWurmling",
+    "name": "Bog Wurmling",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "0165b3cc-f8a4-4710-aa96-e40c0f0b90b2",
+    "internalName": "MonsterBogdeepCocoon",
+    "name": "Bogdeep Cocoon",
+    "description": "Summon Bog Wurmling."
+  },
+  {
+    "id": "c2636669-3937-40a2-8cdc-278e4ff76d87",
+    "internalName": "PyreHeartBogworm",
+    "name": "Bogwurm's Growth",
+    "description": "Inflict [debuff] effects"
+  },
+  {
+    "id": "47630e81-f6cb-4585-9820-f69bffac94e0",
+    "internalName": "MonsterChampionUnderlegion1",
+    "name": "Bolete the Guillotine",
+    "description": ""
+  },
+  {
+    "id": "09a13491-aeeb-4d10-bcb8-4b8e2912e109",
+    "internalName": "MonsterBoneDog",
+    "name": "Bone Dog",
+    "description": "Your Pyre permanently gains +[effect0.power][pyrehealth]."
+  },
+  {
+    "id": "a6b3f5dc-22a6-41cb-b8f5-7d2dd17cfd8e",
+    "internalName": "BountyStalker",
+    "name": "Bounty Stalker",
+    "description": "+[effect0.upgrade.bonusdamage][attack] permanently."
+  },
+  {
+    "id": "6768a69c-8c1d-417c-9b1d-1cd83bbb858e",
+    "internalName": "MonsterChaosBasic",
+    "name": "Branded Warrior",
+    "description": "Apply [rage] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "e88fbe2c-a90d-457d-9d87-3246547a72ac",
+    "internalName": "Boss_Level6_Cael_AtkHP",
+    "name": "Cael, Lord of the Cherubs",
+    "description": "Grant +[effect0.upgrade.bonushp] [health] and [spikes] [effect0.upgrade.status0.power] to the front non-boss enemy unit."
+  },
+  {
+    "id": "7545c2d9-53ba-49d7-b937-a5018ef32e27",
+    "internalName": "Boss_Level6_Cael_AtkHP_TitanTrial",
+    "name": "Cael, Lord of the Cherubs",
+    "description": "Grant +[effect0.upgrade.bonushp] [health] and [spikes] [effect0.upgrade.status0.power] to the front non-boss enemy unit."
+  },
+  {
+    "id": "168b33b6-361b-4691-bc64-aa58c66eb5db",
+    "internalName": "Boss_Level6_Cael_DamageShield",
+    "name": "Cael, Lord of the Cherubs",
+    "description": "Grant [damageshield] [effect0.upgrade.status0.power] to the front non-boss enemy unit."
+  },
+  {
+    "id": "3794c878-797d-4e81-8f0b-644869661970",
+    "internalName": "Boss_Level6_Cael_DamageShield_TitanTrial",
+    "name": "Cael, Lord of the Cherubs",
+    "description": "Grant [damageshield] [effect0.upgrade.status0.power] and [spellshield] [effect0.upgrade.status1.power] to the front non-boss enemy unit."
+  },
+  {
+    "id": "dee70287-3dd8-4b9b-8d4d-0a20344b92ea",
+    "internalName": "Boss_Level6_Cael_Lifesteal",
+    "name": "Cael, Lord of the Cherubs",
+    "description": "Grant +[effect0.upgrade.bonusdamage][attack] and [lifesteal] [effect0.upgrade.status0.power] to the front non-boss enemy unit."
+  },
+  {
+    "id": "a7f04f71-f121-4471-85d7-2c7860e1ca50",
+    "internalName": "Boss_Level6_Cael_Lifesteal_TitanTrial",
+    "name": "Cael, Lord of the Cherubs",
+    "description": "Grant +[effect0.upgrade.bonusdamage][attack] and [lifesteal] [effect0.upgrade.status0.power] to the front non-boss enemy unit."
+  },
+  {
+    "id": "2353f940-199d-4e0c-88af-abe1f2eaf9ac",
+    "internalName": "ShieldGuardT3_Enchanter",
+    "name": "Celestial Bastion",
+    "description": ""
+  },
+  {
+    "id": "6a2cc7ce-1246-4450-be81-78492df7261a",
+    "internalName": "MonsterCheeryDeathcap",
+    "name": "Cheery Deathcap",
+    "description": "Apply [decay] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "e760ae6a-78d3-43e5-86a7-35d443691704",
+    "internalName": "ClericT1_OminousAcolyte_Chosen",
+    "name": "Chosen Acolyte",
+    "description": ""
+  },
+  {
+    "id": "20fd3deb-1f37-4d3e-a9cf-1796caeda6d5",
+    "internalName": "ClericT3_IncantAttack_Chosen",
+    "name": "Chosen Ardent",
+    "description": "Grant non-boss enemy units on all floors +[effect0.power][attack]."
+  },
+  {
+    "id": "748fbbb3-6874-4237-b18b-93ddcbe2b1cc",
+    "internalName": "AttackerT3_Sweep_Chosen",
+    "name": "Chosen Assassin",
+    "description": "Gain [rage] [effect0.status0.power]."
+  },
+  {
+    "id": "8b2b0d87-3087-4838-8f39-5f746ceee5be",
+    "internalName": "ShieldGuardT3_Enchanter_Chosen",
+    "name": "Chosen Bastion",
+    "description": "Grant enemy units [titanskin] [effect0.status0.power]."
+  },
+  {
+    "id": "3b756aef-4abc-415e-8035-cf01d2c3862e",
+    "internalName": "HeavyT1_LoseHealthOnMove_Chosen",
+    "name": "Chosen Flagellant",
+    "description": "+[effect1.power][attack] and take [effect0.power] damage. "
+  },
+  {
+    "id": "552f1c6c-10ad-4921-8659-9c1fb1f90394",
+    "internalName": "EnchanterT3_Silence_Chosen",
+    "name": "Chosen Herald",
+    "description": "Grant your units [silence]."
+  },
+  {
+    "id": "d1dc95ff-1026-4b6c-9555-6f6078c4cf85",
+    "internalName": "SpikyRockT3_Chosen_Boss_BasicNonAttack",
+    "name": "Chosen Prayerstone",
+    "description": "Grant boss units on the train +[effect0.power][attack]."
+  },
+  {
+    "id": "abd433bf-9c9b-461c-a71c-4d992569fd02",
+    "internalName": "ShieldGuardT2_Devout_Chosen",
+    "name": "Chosen Shieldbearer",
+    "description": "Apply [sap] [effect0.status0.power] to your units and an additional [sap] [effect1.status0.power] to your Champion."
+  },
+  {
+    "id": "6d805ef8-3ff7-4ef3-b921-015df6284de4",
+    "internalName": "AttackerT2_HunterSeeker_Chosen",
+    "name": "Chosen Sniper",
+    "description": "Gain [rage] [effect0.status0.power]."
+  },
+  {
+    "id": "3c06440e-5ab2-4e22-84ee-3bdb9016b409",
+    "internalName": "MageT2_Junker_Chosen",
+    "name": "Chosen Supplicant",
+    "description": "Add a [scourget2] card to the top of your draw pile and to a random location in your draw pile."
+  },
+  {
+    "id": "96df5773-7e54-4e87-b016-f5b2be548206",
+    "internalName": "HeavyT2_Zealot_Chosen",
+    "name": "Chosen Zealot",
+    "description": "+[effect0.power][attack]."
+  },
+  {
+    "id": "18f8b1c0-f943-4955-a733-dd7e67638245",
+    "internalName": "MonsterClusterColonel",
+    "name": "Cluster Colonel",
+    "description": "[spawn] [effect0.power]."
+  },
+  {
+    "id": "c81d7a91-8ecf-4e77-93b9-4da1133f28c5",
+    "internalName": "MonsterColdstingSiren",
+    "name": "Coldcaelia",
+    "description": "Apply [frostbite] {[effect0.status0.power]}."
+  },
+  {
+    "id": "1ff637e2-d8a8-412f-afad-f557e45edaa7",
+    "internalName": "TreasureBagLvl1Gold",
+    "name": "Collector",
+    "description": "Flees from battle if not [rooted] or [dazed]."
+  },
+  {
+    "id": "0af268b6-ccf5-4707-b695-8ef2db08f9f4",
+    "internalName": "TreasureBagLvl2Gold",
+    "name": "Collector",
+    "description": "Flees from battle if not [rooted] or [dazed]."
+  },
+  {
+    "id": "828ee3b1-ce27-43f2-9864-bd4126a17974",
+    "internalName": "TreasureBagLvl3Gold",
+    "name": "Collector",
+    "description": "Flees from battle if not [rooted] or [dazed]."
+  },
+  {
+    "id": "7c322a41-c343-4aba-bcdd-f2a536428385",
+    "internalName": "MonsterForemanSteward",
+    "name": "Conductor Steward",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] to the summoned unit."
+  },
+  {
+    "id": "e564a973-31fe-4ccb-9dc6-ef01fca9a6d2",
+    "internalName": "ConsumerOfCrowns",
+    "name": "Consumer of Crowns",
+    "description": ""
+  },
+  {
+    "id": "fd9a21e3-a552-40a2-8c0a-2f177deac456",
+    "internalName": "ShieldGuardT1_BasicNonAttack",
+    "name": "Cowering Sycophant",
+    "description": ""
+  },
+  {
+    "id": "01f1b614-55cd-4ea7-bb40-abc00e597d0e",
+    "internalName": "MonsterDrainingHunter",
+    "name": "Crucible Collector",
+    "description": "Gain [lifesteal] [effect0.status0.power]."
+  },
+  {
+    "id": "f116a0b3-31ec-4582-97e6-1fe4b25b61eb",
+    "internalName": "MonsterCrucibleSteward",
+    "name": "Crucible Steward",
+    "description": "Deal damage equal to this unit's attack to the front enemy unit."
+  },
+  {
+    "id": "ea894e86-b883-484c-a4e4-a88792107f8f",
+    "internalName": "MonsterDrainingSalvager",
+    "name": "Crucible Warden",
+    "description": "Gain [damageshield] [effect0.status0.power]."
+  },
+  {
+    "id": "8f54c0fb-4093-4bee-a47c-537d15752cc9",
+    "internalName": "MonsterHoardTotem",
+    "name": "Cuttlehex",
+    "description": ""
+  },
+  {
+    "id": "87c52643-02a5-4fa3-9cd4-65872de0c602",
+    "internalName": "MonsterDante_Titan",
+    "name": "Dante the Dependable",
+    "description": "Add a permanent <b>Dante's Candle</b> to your deck. Gain a stack of [multistrike] for each [blight] card in your deck."
+  },
+  {
+    "id": "74c38afd-87c5-4846-89ce-4402b7159262",
+    "internalName": "EnchanterT3_Silence",
+    "name": "Deafening Herald",
+    "description": "Grant your units [silence]."
+  },
+  {
+    "id": "10c49a76-6702-4393-bc11-58a243e39701",
+    "internalName": "MonsterDeathsDancer",
+    "name": "Death's Dancer",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack] to friendly units."
+  },
+  {
+    "id": "26d51737-50b6-4aa2-a388-7c5eab325b3b",
+    "internalName": "MonsterDeathcappedProphet",
+    "name": "Deathcapped Prophet",
+    "description": "Draw +[effect0.power] next turn."
+  },
+  {
+    "id": "d5cf5fc3-9ff5-40f5-aafb-861318b6244f",
+    "internalName": "MonsterHymnist",
+    "name": "Deathmetal Hymnist",
+    "description": "Grant [multistrike] [effect0.status0.power]."
+  },
+  {
+    "id": "f1b2dfc0-b7d3-4686-b573-2729669581bd",
+    "internalName": "AttackerT3_CorruptionAdder",
+    "name": "Deformed Duo",
+    "description": "Apply [corruption] [effect0.status0.power]."
+  },
+  {
+    "id": "cdfb8879-503e-4744-82c3-a2d0451e3e89",
+    "internalName": "MonsterBasher",
+    "name": "Demon Fiend",
+    "description": ""
+  },
+  {
+    "id": "d438f424-fc02-418f-ab68-e34766719ccd",
+    "internalName": "MonsterHeroInTraining",
+    "name": "Demonic Fledgling",
+    "description": "Gain [rage] [effect0.status0.power]."
+  },
+  {
+    "id": "c1b9aedf-33d0-4081-a227-08b9a6c11c54",
+    "internalName": "DerangedBrute",
+    "name": "Deranged Brute",
+    "description": "[rage] on friendly units adds <nobr>+[power][attack]</nobr> per stack."
+  },
+  {
+    "id": "e5e64c05-05a1-427d-b3d0-1fd222bcc831",
+    "internalName": "MonsterDeathEater",
+    "name": "Devourer of Death",
+    "description": "Deal damage to enemy units equal to [effect0.power]x the <b>Soul</b> count."
+  },
+  {
+    "id": "119e176d-a97a-452f-9f5f-ceb9a83ce3c4",
+    "internalName": "ClericT2_DiscipleofRuin",
+    "name": "Disciple of Ruin",
+    "description": ""
+  },
+  {
+    "id": "e9889227-fa86-4db5-aeb2-eda34203a12f",
+    "internalName": "MageT3_Junker",
+    "name": "Discordant Heretic",
+    "description": "Add a [scourget3] card to the top of your draw pile."
+  },
+  {
+    "id": "8ac859cd-2737-44c4-9149-e34067f991ef",
+    "internalName": "MonsterDivineDancer",
+    "name": "Divine Dancer",
+    "description": "Apply [armor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "3efb40d1-88e8-471b-bccf-db0dea68db93",
+    "internalName": "Boss_Level9_Dominion_V2",
+    "name": "Dominion",
+    "description": "Add <b>Pyre Light</b> to your hand. Apply [corruption] [effect1.status0.power] to your front unit on all floors."
+  },
+  {
+    "id": "e876be96-c867-4506-a30c-8a95ea223250",
+    "internalName": "MonsterDoubleEdgedBearer",
+    "name": "Double-Edged Bearer",
+    "description": ""
+  },
+  {
+    "id": "e7213f58-a8ee-4429-85cc-ae50004e45ee",
+    "internalName": "Draff",
+    "name": "Draff",
+    "description": ""
+  },
+  {
+    "id": "d86bcbc6-8148-4691-88ba-ef4485e86659",
+    "internalName": "Dreg",
+    "name": "Dreg",
+    "description": ""
+  },
+  {
+    "id": "0ff61363-ab58-4873-9a26-18db51eacd46",
+    "internalName": "PyreHeartTime",
+    "name": "Echo of the Time Father",
+    "description": "Hold frozen cards in hand"
+  },
+  {
+    "id": "5c18728d-27e2-4b9b-835c-a69b1689eb9c",
+    "internalName": "MonsterWurmChampion2",
+    "name": "Echowright",
+    "description": ""
+  },
+  {
+    "id": "10fd941f-4e8a-49a8-8d94-3cea8228e4e5",
+    "internalName": "EdgePrior",
+    "name": "Edge Prior",
+    "description": "Healing and [regen] spells cost <nobr>-[powerabs][ember]</nobr> on this floor."
+  },
+  {
+    "id": "1836aa39-caa7-4750-b46a-c490d0605184",
+    "internalName": "MonsterEelGorgon",
+    "name": "Eel Gorgon",
+    "description": "Gain [multistrike] [effect0.status0.power]."
+  },
+  {
+    "id": "e69dd713-1fa6-4226-9a54-a0110dd27e92",
+    "internalName": "MonsterChampionLunaCoven1",
+    "name": "Ekka",
+    "description": ""
+  },
+  {
+    "id": "e50423ce-fc52-4091-a112-e3e026ef9422",
+    "internalName": "Boss_SoulSavior_R2_TrainBoss_BigStats",
+    "name": "Elebor the Unstoppable",
+    "description": "Gain [titanskin] [effect0.status0.power]."
+  },
+  {
+    "id": "b045aba0-fb68-49c9-b4a6-152e7ea6a09e",
+    "internalName": "Boss_Level2_BigStats",
+    "name": "Elebor the Wall",
+    "description": "Gain [armor] [effect0.status0.power]."
+  },
+  {
+    "id": "6053c5d4-ba67-4c82-ba2f-2e1b396e0557",
+    "internalName": "MonsterEmberFurnace",
+    "name": "Ember Forge",
+    "description": "+[power][ember] per turn."
+  },
+  {
+    "id": "37736049-8457-4740-9ec3-0117fcc89b64",
+    "internalName": "MonsterEnchantrelle",
+    "name": "Enchantrelle",
+    "description": "Apply [sap] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "e1185ddc-74e8-4456-a7ad-ffeb43f26f42",
+    "internalName": "EnchanterT1_Speed",
+    "name": "Energizing Flautist",
+    "description": "Grant enemy units [haste]."
+  },
+  {
+    "id": "336e236a-4b7a-41c3-ac17-453c1c7e721b",
+    "internalName": "ClericT3_IncantAttack",
+    "name": "Enthralled Ardent",
+    "description": "Grant non-boss enemy units +[effect0.power][attack]."
+  },
+  {
+    "id": "dabb0d5f-6b66-490c-a215-ad4047957dff",
+    "internalName": "MonsterTombExploding",
+    "name": "Entombed Explosive",
+    "description": "Deal [effect0.power] damage to the front enemy unit."
+  },
+  {
+    "id": "dc2743cb-0019-41c8-9823-b9b1ec80daad",
+    "internalName": "Boss_Level9_Entropy_Bot_V2",
+    "name": "Entropy",
+    "description": "Add a <b>Curse of Entropy</b> to your deck."
+  },
+  {
+    "id": "745eab49-3a04-4e5f-bb17-5a243bfd3a1a",
+    "internalName": "Boss_Level9_Entropy_Mid_V2",
+    "name": "Entropy",
+    "description": "Add a <b>Curse of Entropy</b> to your deck."
+  },
+  {
+    "id": "a805c0e7-3279-46e6-b1f6-b3676dc75312",
+    "internalName": "Boss_Level9_Entropy_Top_V2",
+    "name": "Entropy",
+    "description": "Add a <b>Curse of Entropy</b> to your deck."
+  },
+  {
+    "id": "c4c0192b-b324-400b-b057-27b4004bc4ea",
+    "internalName": "ErraticAssistant",
+    "name": "Erratic Assistant",
+    "description": ""
+  },
+  {
+    "id": "fc37ad6b-0127-4b6e-b99b-0af4fd3e77e7",
+    "internalName": "MonsterEtherealSeelie",
+    "name": "Ethereal Seelie",
+    "description": "Apply +[power] stack of [conduit] each time it is applied."
+  },
+  {
+    "id": "61a3f851-1beb-4862-b13d-a7afa52d6005",
+    "internalName": "HeavyT1_Basic",
+    "name": "Fallen Champion",
+    "description": ""
+  },
+  {
+    "id": "2ea7b387-8def-424b-825f-9feb80ab7812",
+    "internalName": "HeavyT2_Basic",
+    "name": "Fallen Executioner",
+    "description": ""
+  },
+  {
+    "id": "4eaeeaa5-54a4-4d56-963c-44151d1ab542",
+    "internalName": "MonsterBanishedChampion1",
+    "name": "Fel",
+    "description": ""
+  },
+  {
+    "id": "6cccb808-8af1-4ca9-b7ba-7ffafb06abc4",
+    "internalName": "PyreHeartFhyra",
+    "name": "Fhyra's Greed",
+    "description": "Spend coins"
+  },
+  {
+    "id": "1d948498-083a-4195-80b5-cbe3e6aed1b4",
+    "internalName": "MonsterFirebrand",
+    "name": "Firebrand",
+    "description": "Gain [valor] [effect0.status0.power]."
+  },
+  {
+    "id": "166267ac-4775-4ce7-a927-1a14a0783bfb",
+    "internalName": "MonsterFirstOfKin",
+    "name": "First of Kin",
+    "description": "+[effect0.upgrade0.bonusdamage][attack]."
+  },
+  {
+    "id": "ce9dddff-c57f-4091-a0c6-3c03c471a587",
+    "internalName": "HeavyT1_LoseHealthOnMove",
+    "name": "Flagellant",
+    "description": "+[effect1.power][attack] and take [effect0.power] damage. "
+  },
+  {
+    "id": "e5990a1d-0067-43c0-a532-67d275f4ac8c",
+    "internalName": "MonsterAggressiveImp",
+    "name": "Fledgling Imp",
+    "description": "Apply [rage] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "db4d3e3c-6c1c-4a53-b35a-995ec420c4f5",
+    "internalName": "R2_Support_FeedInfested",
+    "name": "Fleshfruit",
+    "description": "Grant [infested] [effect0.upgrade.status0.power].<br>Deal [effect1.power] damage to self."
+  },
+  {
+    "id": "80e44910-31ad-4798-8ce5-1284d7face39",
+    "internalName": "Boss_Level3_MiniFleshweaver",
+    "name": "Fleshling",
+    "description": ""
+  },
+  {
+    "id": "ebe69a47-be18-4515-b19c-8cf4da8624ed",
+    "internalName": "Boss_Level3_MiniFleshweaver_Corruption",
+    "name": "Fleshling",
+    "description": "Apply [corruption] [effect0.status0.power] to the unit that killed it."
+  },
+  {
+    "id": "c05429e3-c6de-49fc-870c-6124fcc87076",
+    "internalName": "Boss_Level3_MiniFleshweaver_Corruption_TitanTrial",
+    "name": "Fleshling",
+    "description": "Apply [corruption] [effect0.status0.power] to the unit that killed it."
+  },
+  {
+    "id": "c32f2387-4812-46c3-9749-14205bb22025",
+    "internalName": "Boss_Level3_MiniFleshweaver_MoreMass",
+    "name": "Fleshling",
+    "description": ""
+  },
+  {
+    "id": "4159e8ac-faec-4dae-a55f-dde1320b7c5b",
+    "internalName": "Boss_Level3_MiniFleshweaver_MoreMass_TitanTrial",
+    "name": "Fleshling",
+    "description": ""
+  },
+  {
+    "id": "eb00da55-1597-4768-85bc-2fa241af11cb",
+    "internalName": "Boss_Level3_MiniFleshweaver_Spike",
+    "name": "Fleshling",
+    "description": ""
+  },
+  {
+    "id": "e985b3a4-dcd0-428a-97b5-41c016664a3a",
+    "internalName": "Boss_Level3_MiniFleshweaver_Spike_TitanTrial",
+    "name": "Fleshling",
+    "description": ""
+  },
+  {
+    "id": "4bc1ae1c-ea39-4ccc-96b4-7572d11de5ce",
+    "internalName": "Boss_Level3_Fleshweaver_Corruption",
+    "name": "Fleshweaver",
+    "description": "Create a Fleshling and lose [mass] [effect0.power]."
+  },
+  {
+    "id": "7a2bc60a-3fd3-4959-b1e1-0571b91ba7d1",
+    "internalName": "Boss_Level3_Fleshweaver_MoreMass",
+    "name": "Fleshweaver",
+    "description": "Create a Fleshling and lose [mass] [effect0.power]."
+  },
+  {
+    "id": "5c017285-ce39-4580-a28a-76753a12d184",
+    "internalName": "Boss_Level3_Fleshweaver_Spike",
+    "name": "Fleshweaver",
+    "description": "Create a Fleshling and lose [mass] [effect0.power]."
+  },
+  {
+    "id": "293c03f0-6239-4bc2-819a-b9940681fb01",
+    "internalName": "Boss_Level3_Fleshweaver_V1",
+    "name": "Fleshweaver",
+    "description": "If this unit has [mass], summon a Fleshling and remove a stack of [mass]."
+  },
+  {
+    "id": "e8b1f88f-8628-48ea-84fd-0191ce2e88a0",
+    "internalName": "MonsterFollower",
+    "name": "Follower",
+    "description": ""
+  },
+  {
+    "id": "94913b41-cd4f-48f2-aaad-2028cc916ed4",
+    "internalName": "MonsterForgeSteward",
+    "name": "Forge Steward",
+    "description": "[forge] [effect0.power]."
+  },
+  {
+    "id": "284cdb30-04ee-4499-9696-655c55842983",
+    "internalName": "MonsterCopycat",
+    "name": "Formless Child",
+    "description": "Return a random defeated unit to your hand and apply +[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "d40f719a-49b6-40ec-9550-787a839a4aa8",
+    "internalName": "HordeT1_Forsaken",
+    "name": "Forsaken",
+    "description": ""
+  },
+  {
+    "id": "ecf0adcc-be11-4577-8b0b-efe060578cb5",
+    "internalName": "MonsterFunguy",
+    "name": "Funguy",
+    "description": ""
+  },
+  {
+    "id": "915a4270-8d52-4dfc-92bd-42ab8c2672c2",
+    "internalName": "MonsterGildedEgg",
+    "name": "Gilded Egg",
+    "description": "[retreat]."
+  },
+  {
+    "id": "07fabd09-e62f-4d92-a3ea-eb8e27223c86",
+    "internalName": "MonsterGildederEgg",
+    "name": "Gildeder Egg",
+    "description": "Gain [effect0.power][dragonshoardicon] and [effect1.power][coin]."
+  },
+  {
+    "id": "17aadcb8-3765-4022-b14d-9e8ec3e00d2b",
+    "internalName": "MonsterGildedestEgg",
+    "name": "Gildedest Egg",
+    "description": "[retreat]."
+  },
+  {
+    "id": "5e1bc1c6-019a-4818-a238-e58b70e930ef",
+    "internalName": "MonsterAlchemicalAssistant",
+    "name": "Gildmonger",
+    "description": "Gain [effect0.power][dragonshoardicon]."
+  },
+  {
+    "id": "e6ec9687-a227-4b02-bd85-b109b0c79279",
+    "internalName": "MonsterBlightedTotem",
+    "name": "Glacial Seal",
+    "description": "Apply [frostbite] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "21233167-7916-486c-8324-ff6d88b0b156",
+    "internalName": "MonsterGlareminder",
+    "name": "Glareminder",
+    "description": "Gain [effect0.power][corrupt] on all floors."
+  },
+  {
+    "id": "22b4bf94-7588-49fe-b9b7-fa58ad4895f2",
+    "internalName": "MonsterGlugsider",
+    "name": "Glugsider",
+    "description": "Restore [effect0.power] health."
+  },
+  {
+    "id": "c82bd602-643e-4874-a031-b9913378fd73",
+    "internalName": "R2_Heavy_HealGorge",
+    "name": "Glutmass",
+    "description": "Gain [titanskin] [effect0.status0.power] and restore [effect1.power] health."
+  },
+  {
+    "id": "eced394b-82c6-4a3d-8201-ffb1083d3163",
+    "internalName": "MonsterPlunderer",
+    "name": "Goldtooth",
+    "description": "+[power][attack] per [secondarypower][coin] you started the turn with."
+  },
+  {
+    "id": "ba71b6b5-3a3f-4d07-a59d-901a025d522b",
+    "internalName": "MonsterGreedDragon",
+    "name": "Greed Dragon",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] for each [dragonshoardicon]."
+  },
+  {
+    "id": "19cbfa58-1f7d-4c2e-bd44-a05214644d1f",
+    "internalName": "MonsterGenerousHost",
+    "name": "Green Recruit",
+    "description": "[spawn] [effect0.power]."
+  },
+  {
+    "id": "d1055439-5de6-4f70-be28-886057e7a496",
+    "internalName": "MonsterRuneboundGuardian",
+    "name": "Guard of the Unnamed",
+    "description": "Gain [armor] [effect0.status0.power]."
+  },
+  {
+    "id": "053ae658-baff-4084-a598-503f8af7941c",
+    "internalName": "MonsterTotemHealing",
+    "name": "Guardian Stone",
+    "description": "Apply [armor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "2a5a2b29-f73f-4fca-b56c-7b8ace47a8a6",
+    "internalName": "Boss_Level6_AngelDuo_Entropic_Variant1_ResolveHealth",
+    "name": "Hallow",
+    "description": "Stryx gains [titanskin] [effect0.status0.power]. Relentless begins next turn."
+  },
+  {
+    "id": "d14ae40e-7c0d-4ddc-ba55-4d7b1a3dde0f",
+    "internalName": "Boss_Level6_AngelDuo_Entropic_Variant2_IncantHealth",
+    "name": "Hallow",
+    "description": "Stryx gains [titanskin] [effect0.status0.power]. Relentless begins next turn."
+  },
+  {
+    "id": "bc6b078d-05e3-4684-871b-901c1dd41885",
+    "internalName": "Boss_Level6_AngelDuo_Entropic_Variant3_HarvestHealth",
+    "name": "Hallow",
+    "description": "Stryx gains [titanskin] [effect0.status0.power]. Relentless begins next turn."
+  },
+  {
+    "id": "756667b2-b038-49b9-a633-18ce2417975d",
+    "internalName": "EnchanterT2_Titanskin",
+    "name": "Harpist Protector",
+    "description": "Grant enemy units [titanskin] [effect0.status0.power]."
+  },
+  {
+    "id": "707491d7-0dde-4670-b129-d0356c641829",
+    "internalName": "PyreHeartPact",
+    "name": "Heart of the Pact",
+    "description": "Win battles with trials"
+  },
+  {
+    "id": "b7bbbd81-44d7-421b-a4eb-35b299a0d1ef",
+    "internalName": "MonsterChampionRailforged2",
+    "name": "Heph",
+    "description": ""
+  },
+  {
+    "id": "549ec643-7232-4fae-8edf-f985f6d28bbe",
+    "internalName": "MonsterChampionRailforged1",
+    "name": "Herzal",
+    "description": ""
+  },
+  {
+    "id": "de172717-46cc-4df9-909a-77b29d2c9d50",
+    "internalName": "PyreHeartHerzal",
+    "name": "Herzal's Horde",
+    "description": "Deal damage with Train Stewards"
+  },
+  {
+    "id": "43bbea4c-c1e8-4744-a4b1-e5b5f135c059",
+    "internalName": "Boss_Level6_FeedDamageShield",
+    "name": "Holy Cherub",
+    "description": "Grant [damageshield] [effect0.upgrade.status0.power]. Deal [effect1.power] damage to self."
+  },
+  {
+    "id": "b29a1359-c39b-48d6-9649-1740667ed97e",
+    "internalName": "Boss_Level6_FeedDamageShield_TitanTrial",
+    "name": "Holy Cherub",
+    "description": "Grant [damageshield] [effect0.upgrade.status0.power] and [spellshield] [effect0.upgrade.status1.power]. Deal [effect1.power] damage to self."
+  },
+  {
+    "id": "43921ec8-740c-48ec-9f1a-8255289d456a",
+    "internalName": "MonsterChampionHellhornedHornbreaker",
+    "name": "Hornbreaker Prince",
+    "description": ""
+  },
+  {
+    "id": "0dd7eb63-1482-4075-b6af-f3a41c207601",
+    "internalName": "BasicDemon",
+    "name": "Horned Warrior",
+    "description": ""
+  },
+  {
+    "id": "6cb8f2ca-2737-4bc2-8551-2a4b1d8fd099",
+    "internalName": "MonsterHostguard",
+    "name": "Hostguard",
+    "description": ""
+  },
+  {
+    "id": "9f394d5b-ee60-4bdf-a0d4-24e0868cbf78",
+    "internalName": "MonsterHotHead",
+    "name": "Hot Head",
+    "description": ""
+  },
+  {
+    "id": "08967bf2-ce6b-4664-bc41-d2b964c90607",
+    "internalName": "MonsterHulkingMass",
+    "name": "Hulking Mass",
+    "description": "Gain [armor] [effect0.status0.power]."
+  },
+  {
+    "id": "b7078a80-f789-44d8-a81d-d29342d3c6c7",
+    "internalName": "HuskHermit",
+    "name": "Husk Hermit",
+    "description": "+[effect0.power][attack]."
+  },
+  {
+    "id": "7c12758f-8a63-45f1-bbb2-acc300705050",
+    "internalName": "MonsterHydraArmedHorror",
+    "name": "Hydra Armed Horror",
+    "description": "The equipment is removed. Gain [multistrike] [effect0.status0.power]."
+  },
+  {
+    "id": "c7ccc7af-90c6-41f5-9836-9246f1a60467",
+    "internalName": "MonsterColdstrikeSiren",
+    "name": "Icy Cilophyte",
+    "description": "Apply [spellweakness] [effect0.status0.power]."
+  },
+  {
+    "id": "c8729093-47ea-4c0e-a0f8-efe398738f8e",
+    "internalName": "MonsterEnlightenedInfery",
+    "name": "Impish Scholar",
+    "description": "Return a random consumed spell to your hand."
+  },
+  {
+    "id": "5a438371-8f7e-43c6-a433-5d9b1bf376df",
+    "internalName": "GarfieldBoxesJackInTheBox",
+    "name": "Jack in the Box",
+    "description": "Summon a boxed unit.[effect0.unboxedcardname]"
+  },
+  {
+    "id": "ab097349-f45c-42dc-bc20-4fb1e1310222",
+    "internalName": "R3_Horde_T1_Decoy",
+    "name": "Jeermask",
+    "description": "Apply [dazed] [effect0.status0.power] to the attacker."
+  },
+  {
+    "id": "7824edbe-b3e2-4d6e-a1e5-7a598570f6e3",
+    "internalName": "MonsterJuggernaut",
+    "name": "Juggernaut",
+    "description": "+[effect0.power][x][attack] and +[effect0.power][x][health]."
+  },
+  {
+    "id": "0a5b5e54-05a2-43a3-b1f3-c59225cb4707",
+    "internalName": "MonsterKeeperOfEchoes",
+    "name": "Keeper of Echoes",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] to friendly units."
+  },
+  {
+    "id": "d601ac44-e6ce-4a09-8297-15ec8a6672bd",
+    "internalName": "MonsterKinhostCarapace",
+    "name": "Kinhost Carapace",
+    "description": ""
+  },
+  {
+    "id": "e2f7a12a-b33b-4dbe-b95b-73f39cdf3a70",
+    "internalName": "MonsterKinhostPupa",
+    "name": "Kinhost Pupa",
+    "description": "Apply [corruptpoison] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "0a96e9ff-e842-4472-87d7-d1f3fa0cf38c",
+    "internalName": "MonsterKinhostVessel",
+    "name": "Kinhost Vessel",
+    "description": "Summon Kinhost Pupa."
+  },
+  {
+    "id": "42478668-c0c5-4cda-a7ca-b32b5a3fe422",
+    "internalName": "MonsterKnucklerSteward",
+    "name": "Knuckler Steward",
+    "description": "Gain [burst] [effect0.status0.power]."
+  },
+  {
+    "id": "46ddd9d3-040e-4fb0-a9f9-16339b71c95e",
+    "internalName": "Boss_Level4_Harvester",
+    "name": "Korin the Judge",
+    "description": "[descend] all friendly units to this floor and [retreat]."
+  },
+  {
+    "id": "fbaf54aa-982b-46ab-a243-57173d2b506f",
+    "internalName": "Boss_SoulSavior_R1_TrainBoss_Harvester",
+    "name": "Korin the Judged",
+    "description": "[descend] all friendly units to this floor and [retreat]."
+  },
+  {
+    "id": "243a61fe-3ebe-4ea0-a18e-5da41f9b5439",
+    "internalName": "MonsterChampionPyreborne2",
+    "name": "Lady Gilda",
+    "description": ""
+  },
+  {
+    "id": "155984a9-326f-44de-a69d-a5c87e4c2ed9",
+    "internalName": "LadyOfTheHouse",
+    "name": "Lady of the House",
+    "description": "+[power][attack] for every stack of [burnout]."
+  },
+  {
+    "id": "84fed983-0f1b-47fe-9371-28b6e31baf85",
+    "internalName": "LadyOfTheReformed",
+    "name": "Lady of the Reformed",
+    "description": "Apply [burnout] [effect0.status0.power] to friendly [burnout] units."
+  },
+  {
+    "id": "b3610437-a454-4214-930f-b76cb91dac01",
+    "internalName": "MonsterLeadSongbird",
+    "name": "Lead Songbird",
+    "description": "[valor] on friendly units adds <nobr>+[power][attack]</nobr> per stack."
+  },
+  {
+    "id": "28efa55a-6ca2-4c4a-856b-fbbc17e15c5c",
+    "internalName": "Boss_Level2_Spikes",
+    "name": "Legion",
+    "description": ""
+  },
+  {
+    "id": "e9b0e2cc-08aa-4ea7-8f41-805028efe5c4",
+    "internalName": "MonsterSplitterLarge",
+    "name": "Legion of Wax",
+    "description": "Summon [effect0.power] <nobr><b>Twin of Wax</b></nobr> and apply this unit's upgrades, equipment, and stat changes."
+  },
+  {
+    "id": "e713df73-c8e7-4866-87d5-6249a1f7fc26",
+    "internalName": "PyreHeartLife",
+    "name": "Lifemother's Pyre",
+    "description": "Take Pyre damage"
+  },
+  {
+    "id": "66aad74d-8fa5-4b2c-b55b-ba7b1d561f56",
+    "internalName": "MonsterFirstWaxer",
+    "name": "Little Fade",
+    "description": ""
+  },
+  {
+    "id": "4f78154c-16c6-4d03-916b-81e866afb163",
+    "internalName": "MonsterFrozenTotem",
+    "name": "Lodestone Totem",
+    "description": "Apply [sap] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "175165c1-ef22-4fc5-93bc-0c695c08b65f",
+    "internalName": "R3_Attacker_T1_StealthSniper",
+    "name": "Longlash",
+    "description": ""
+  },
+  {
+    "id": "b77f7b7d-bed5-4ada-8ff4-0480faaf8263",
+    "internalName": "MonsterChampionPyreborne1",
+    "name": "Lord Fenix",
+    "description": ""
+  },
+  {
+    "id": "88588c14-95d8-4823-9291-a79f563f395b",
+    "internalName": "MonsterLunarPriestess",
+    "name": "Lunar Priestess",
+    "description": "Add a <b>Moon Ritual</b> spell with [ephemeral] to your hand."
+  },
+  {
+    "id": "588cafcb-dd29-4fb5-aaca-7ef2f4794202",
+    "internalName": "MageT1_Junker",
+    "name": "Lurking Miscreant",
+    "description": "Add a [scourget1] card to the top of your draw pile."
+  },
+  {
+    "id": "bab4dc8a-de1b-440c-8592-8db0b61b53e7",
+    "internalName": "Boss_SoulSavior_R4_Spurned_ArmorPerDebuff",
+    "name": "Lylith the Spurned",
+    "description": "Apply [witherbloom] equal to [malaise]. Gain [armor] equal to [effect1.power]x [malaise]."
+  },
+  {
+    "id": "da3cc5ca-6d5e-4cb4-b71e-9ff988094a6a",
+    "internalName": "Boss_SoulSavior_R4_Spurned_DualismAt50",
+    "name": "Lylith the Spurned",
+    "description": "Apply [witherbloom] equal to [malaise]."
+  },
+  {
+    "id": "8a44e289-702d-49b3-b9b0-4c296ad5c4d0",
+    "internalName": "Boss_SoulSavior_R4_Spurned_WitherbloomOnAction",
+    "name": "Lylith the Spurned",
+    "description": "Apply [malaise] [effect0.status0.power] and [witherbloom] [effect1.status0.power] to your units."
+  },
+  {
+    "id": "cc0de77d-ef77-4678-9dc9-0a382415005a",
+    "internalName": "MonsterChampionUnderlegion2",
+    "name": "Madame Lionsmane",
+    "description": ""
+  },
+  {
+    "id": "44fd2a0d-ae51-4c90-a057-a0c5afd9229c",
+    "internalName": "Boss_SoulSavior_R1_Dutiful_Armor",
+    "name": "Maera the Dutiful",
+    "description": "Enemy units gain armor equal to their [attack]."
+  },
+  {
+    "id": "6e61fc4b-31c5-47c5-9b8b-72d16465e596",
+    "internalName": "Boss_SoulSavior_R1_Dutiful_AscendDescend",
+    "name": "Maera the Dutiful",
+    "description": "Apply [rage] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "2e164a2b-ebcf-4585-908f-7b44067f808d",
+    "internalName": "Boss_SoulSavior_R1_Dutiful_Burst",
+    "name": "Maera the Dutiful",
+    "description": "Apply [burst] [effect0.status0.power] to self and enemy units."
+  },
+  {
+    "id": "55613f16-ad08-4baa-ac7d-b3fa6cc5c35e",
+    "internalName": "MonsterMagmaCultist",
+    "name": "Magma Cultist",
+    "description": "Apply [pyregel] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "88026a50-fa8f-4b31-9d3b-878071a30e0f",
+    "internalName": "MonsterSycophant",
+    "name": "Magma Mauler",
+    "description": "Apply [pyregel] [effect0.status0.power]."
+  },
+  {
+    "id": "72a92249-1269-4089-8402-f9721a80adb4",
+    "internalName": "MorselMoltenMorsel",
+    "name": "Magma Morsel",
+    "description": "Eater gains +[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "cf84a934-88b4-4242-aafa-c4bb31976dbd",
+    "internalName": "MonsterGolem",
+    "name": "Makeshift Golem",
+    "description": "Apply [armor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "a5155bdb-67b7-4c3f-bfbb-8c9b995fad47",
+    "internalName": "AttackerT2_MalevolentHunter",
+    "name": "Malevolent Hunter",
+    "description": ""
+  },
+  {
+    "id": "8ae001f4-bab2-4c48-b2fb-f0f656e2bae3",
+    "internalName": "PyreHeartMalicka",
+    "name": "Malicka's Shifting Pyre",
+    "description": "Complete a Dimensional Challenge"
+  },
+  {
+    "id": "67231ad0-924d-43ad-be8e-e3dba2c0c1e0",
+    "internalName": "MonsterMeathook",
+    "name": "Meathook",
+    "description": ""
+  },
+  {
+    "id": "12cf2d0b-f259-421f-ab51-96d50eb7cf31",
+    "internalName": "MonsterFaeMeddler",
+    "name": "Meddler",
+    "description": "[phase]."
+  },
+  {
+    "id": "4581a0a5-b51e-46ab-a3f3-bba7a5ca790f",
+    "internalName": "MonsterMiser",
+    "name": "Miser",
+    "description": ""
+  },
+  {
+    "id": "75e311da-0120-43d1-9ce9-7a34c73b4555",
+    "internalName": "HordeT2_DeathAddsCorruption",
+    "name": "Misshapen Fiend",
+    "description": "Apply [effect0.status0.power] [corruption] to your front unit."
+  },
+  {
+    "id": "00f1f139-aa47-4079-a36c-f2f7d09429f7",
+    "internalName": "MonsterMagicTotem",
+    "name": "Molluscmage",
+    "description": ""
+  },
+  {
+    "id": "945e62b4-5425-4e39-a56c-23b423cb5896",
+    "internalName": "MoltenEncasement",
+    "name": "Molten Encasement",
+    "description": "Apply [stealth] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "4da55ac3-66f1-44dc-a227-4cafa49cc2d6",
+    "internalName": "MonsterUnstableInfery",
+    "name": "Molting Imp",
+    "description": "Deal [effect0.power] damage to enemy units."
+  },
+  {
+    "id": "6bec62d7-f244-44b5-9e7c-286059127459",
+    "internalName": "MonsterFaeMooncaller",
+    "name": "Moon Pixie",
+    "description": "Grant [conduit] [effect0.status0.power]."
+  },
+  {
+    "id": "428761a8-4153-4f4f-a3c8-7acd4f41c8d0",
+    "internalName": "MonsterMooncaller",
+    "name": "Mooncaller",
+    "description": "[mooncycle] triggers an additional time."
+  },
+  {
+    "id": "8ec41389-aad1-4db0-b4c2-29474f3181fd",
+    "internalName": "MonsterMoonguard",
+    "name": "Moonguard",
+    "description": "[mageblade] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "b7382f37-5e45-4d6b-ac47-fc5ea897b989",
+    "internalName": "MonsterMorelMistress",
+    "name": "Morel Mistress",
+    "description": "Apply [decay] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "9d4e443d-77fb-485b-b5e4-24baa2f8957f",
+    "internalName": "MorselVoidExcavator",
+    "name": "Morsel Excavator",
+    "description": "Eater gains +[effect0.upgrade.bonusdamage][attack] and [lifesteal] [effect1.status0.power]."
+  },
+  {
+    "id": "cb9baba5-9b89-491c-b774-6bd7b00d4b35",
+    "internalName": "MorselAntumbraJeweler",
+    "name": "Morsel Jeweler",
+    "description": "Eater gains +[effect0.upgrade.bonushp][health] and [damageshield] [effect1.status0.power]."
+  },
+  {
+    "id": "854f3636-2b50-45eb-80af-cef27a99d8d6",
+    "internalName": "MorselMorselMiner",
+    "name": "Morsel Miner",
+    "description": "Eater gains +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "fbd0d6e8-5e82-4466-af6c-9776ca8b5ba9",
+    "internalName": "MonsterMorselMade",
+    "name": "Morsel-Made",
+    "description": "Feed on units with [eaten]."
+  },
+  {
+    "id": "ccaac5e7-75ff-4227-8764-0457fcb61676",
+    "internalName": "MonsterGorger",
+    "name": "Morselmaker",
+    "description": "Summon an <b>Antumbra Morsel</b> and a <b>Magma Morsel</b>."
+  },
+  {
+    "id": "34e48326-5790-43cd-931f-d8ffc4fa679a",
+    "internalName": "MonsterDevourer",
+    "name": "Morselmaster",
+    "description": "When you summon a [snack] unit on this floor, create a copy."
+  },
+  {
+    "id": "ea008872-27fa-4e05-9c8e-2fdcb7928257",
+    "internalName": "MonsterSplitterSmall",
+    "name": "Mote of Wax",
+    "description": ""
+  },
+  {
+    "id": "267d5361-c869-45b1-8593-76a6da3220ed",
+    "internalName": "R4_Heavy_ArmorIfUnblocked_Ver2",
+    "name": "Mother's Amalgam",
+    "description": "If you have no units on the floor, gains [effect0.status0.power] [armor]."
+  },
+  {
+    "id": "67c1ead7-9bc7-4d02-899a-0ae033d7fa97",
+    "internalName": "RAny_Heavy_T2_BurstIfUnblocked",
+    "name": "Mother's Amalgam",
+    "description": "If you have no units on the floor, deals [effect1.power] damage to the Pyre and gains [burst] [effect0.status0.power]."
+  },
+  {
+    "id": "671d807a-c490-428e-83a3-3777ce26a9a6",
+    "internalName": "R4_Attacker_SweepDebuffer_Ver2",
+    "name": "Mother's Assassin",
+    "description": "Apply [malaise] [effect0.status0.power] "
+  },
+  {
+    "id": "02daa75f-6a5f-46e3-8183-61b94bb5570b",
+    "internalName": "R3_HeavyT1_Basic_Ver2",
+    "name": "Mother's Blade",
+    "description": "Gain [infested] [effect0.status0.power]."
+  },
+  {
+    "id": "b247de58-27b1-463f-850e-e07a100f7828",
+    "internalName": "R3_HeavyT2_Basic",
+    "name": "Mother's Blade",
+    "description": "Gain [infested] [effect0.status0.power]."
+  },
+  {
+    "id": "cbda2cf7-be8b-41ba-b6c5-adb9bdaff16d",
+    "internalName": "R2_Support_FeedBuffs_Ver2",
+    "name": "Mother's Cherub",
+    "description": "Grant [damageshield] [effect0.upgrade.status0.power], [spellshield] [effect0.upgrade.status1.power], and [lifesteal] [effect0.upgrade.status2.power]. <br>Deal [effect1.power] damage to self."
+  },
+  {
+    "id": "02e5a1cb-0d5f-49af-9924-f3e82c725355",
+    "internalName": "RAny_Horde_T1_DeathAddsHivemind_Ver2",
+    "name": "Mother's Fiend",
+    "description": "Apply [infested] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "e95009f7-cc74-40fb-90f5-e343b5964bcd",
+    "internalName": "R1_HeavyT1_LoseHealthOnMove_Ver2",
+    "name": "Mother's Flagellant",
+    "description": "Take [effect0.power] damage. "
+  },
+  {
+    "id": "d8ec45a0-a0ac-4d54-98f6-c70ef1225b14",
+    "internalName": "R1_EnchanterT1_Speed_Ver2",
+    "name": "Mother's Flautist",
+    "description": "Grant enemy units [haste]."
+  },
+  {
+    "id": "239bd108-f0f5-4ced-9451-5e67f8092e5b",
+    "internalName": "R2_Support_FeedInfested_T2",
+    "name": "Mother's Fleshfruit",
+    "description": "Grant [burst] [effect0.upgrade.status0.power] and [infested] [effect0.upgrade.status1.power]. <br>Deal [effect1.power] damage to self."
+  },
+  {
+    "id": "caf13290-1dfa-416d-b87b-8840f5b62cac",
+    "internalName": "R2_Heavy_HealGorge_T2",
+    "name": "Mother's Glutmass",
+    "description": "Gain [rage] [effect0.status0.power], [titanskin] [effect1.status0.power], and restore [effect2.power] health."
+  },
+  {
+    "id": "bd00607c-03dc-4579-8616-ee4fa1e6ccb6",
+    "internalName": "RAny_Attacker_Hunter_Hivemind_Ver2",
+    "name": "Mother's Hunter",
+    "description": ""
+  },
+  {
+    "id": "91676f3b-a970-41f6-aa43-7ee8bb53e8d8",
+    "internalName": "R3_Horde_T3_Decoy_Ver2",
+    "name": "Mother's Jeermask",
+    "description": "Apply [dazed] [effect0.status0.power] and [meleeweakness] [effect1.status0.power] to the attacker."
+  },
+  {
+    "id": "768e5675-f676-44e0-910b-c5cb984505dc",
+    "internalName": "RAny_Heavy_TitaniteUpFront_Ver2",
+    "name": "Mother's Knight",
+    "description": "Gain [titanite]."
+  },
+  {
+    "id": "bcbe3d15-17b5-4f00-825a-ec80338eef5f",
+    "internalName": "R3_Attacker_T3_StealthSniper_Ver2",
+    "name": "Mother's Longlash",
+    "description": "Apply [emberdrain] [effect0.status0.power]."
+  },
+  {
+    "id": "84bdf4ec-b1d5-4a45-a7f6-1922734afb45",
+    "internalName": "R1_Heavy_HealOnShift_Ver2",
+    "name": "Mother's Ossivane Sentinel",
+    "description": "Gain [effect0.status0.power] [armor]."
+  },
+  {
+    "id": "1fa5d3e5-b67f-4c8c-b67e-73d7d7622fb8",
+    "internalName": "R4_Heavy_SpreadDebuffs_T2",
+    "name": "Mother's Plaguehost",
+    "description": "Apply [malaise] [effect0.status0.power] and [witherbloom] [effect1.status0.power] to your front unit."
+  },
+  {
+    "id": "03a04ea9-1630-4ae2-9d53-dff4fe5adc23",
+    "internalName": "R3_AttackerT2_HunterSeeker_Ver2",
+    "name": "Mother's Sharp-Eye Sniper",
+    "description": "Gain [effect0.status0.power] [rage]."
+  },
+  {
+    "id": "fdc03e40-0780-43df-8747-ba784717aa19",
+    "internalName": "R1_AttackerT1_Spearman_Ver2",
+    "name": "Mother's Spearman",
+    "description": ""
+  },
+  {
+    "id": "95582da4-026a-472c-8dcf-40bf9272e20d",
+    "internalName": "R3_MageT2_Junker",
+    "name": "Mother's Supplicant",
+    "description": "Add a [soulscourge] card to the top of your draw pile."
+  },
+  {
+    "id": "cd5b8a0c-32ff-4e8c-ad7a-4ad2c9bfa087",
+    "internalName": "R3_MageT3_Junker_Ver2",
+    "name": "Mother's Supplicant",
+    "description": "Add a [soulscourge] card to the top of your draw pile and to a random location in your draw pile."
+  },
+  {
+    "id": "c9f727a5-6b89-48cc-a9d6-8ab14ccb3c45",
+    "internalName": "R3_Heavy_PyreDamageIfUnblocked_Ver2",
+    "name": "Mother's Terrifying Amalgam",
+    "description": "If you have no units on the floor, gain [burst] [effect0.status0.power]."
+  },
+  {
+    "id": "ea0308d0-4731-4e4d-a802-33d585fc33af",
+    "internalName": "R4_Support_RegenEnemies_T2",
+    "name": "Mother's Witchwarden",
+    "description": "Enemy units gain [armor] [effect0.status0.power] and [regen] [effect1.status0.power]."
+  },
+  {
+    "id": "d3dbf59f-c80b-459f-b3b7-7a9d704488f2",
+    "internalName": "R2_Attacker_Zealot_Ver2",
+    "name": "Mother's Zealot",
+    "description": "Gain [multistrike] [effect0.status0.power]."
+  },
+  {
+    "id": "14defd16-e3e0-4e37-8ac0-995af3967296",
+    "internalName": "R1_Attacker_AscendGainAtk_Ver2",
+    "name": "Mother's Zephyrite",
+    "description": "[descend] and gain [armor] [effect1.status0.power]."
+  },
+  {
+    "id": "1702ccde-408c-438c-87f1-bcdc967639bc",
+    "internalName": "MonsterEnlightenedSiren",
+    "name": "Nameless Siren",
+    "description": "Gain [rage] [effect0.status0.power]."
+  },
+  {
+    "id": "db5318c1-a85f-4315-92bd-3e5f7e02a7a3",
+    "internalName": "MonsterNightshadow",
+    "name": "Nightingale",
+    "description": "[multistrike] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "ef9aa715-1425-4b41-8f3a-c2fc8b728b6f",
+    "internalName": "MonsterNineLivedNightmare",
+    "name": "Nine-Lived Nightmare",
+    "description": ""
+  },
+  {
+    "id": "104e4d49-1c74-4fc1-92ec-73fd69842a28",
+    "internalName": "Boss_Level6_FeedAtkHP",
+    "name": "Nourishing Cherub",
+    "description": "Grant +[effect0.upgrade.bonushp] [health] and [spikes] [effect0.upgrade.status0.power] to its eater. Deal [effect1.power] damage to self."
+  },
+  {
+    "id": "4ee34c63-d1fd-4112-807a-b274c69b8a37",
+    "internalName": "Boss_Level6_FeedAtkHP_Endless",
+    "name": "Nourishing Cherub",
+    "description": "Grant +[effect0.upgrade.bonushp] [health] and [spikes] [effect0.upgrade.status0.power] to its eater. Deal [effect1.power] damage to self."
+  },
+  {
+    "id": "85380a63-dbe3-4db4-98ec-a266a68a60e5",
+    "internalName": "Boss_Level6_FeedAtkHP_TitanTrial",
+    "name": "Nourishing Cherub",
+    "description": "Grant +[effect0.upgrade.bonushp] [health] and [spikes] [effect0.upgrade.status0.power] to its eater. Deal [effect1.power] damage to self."
+  },
+  {
+    "id": "14957f19-26dd-4829-ab75-19bbb9e6047d",
+    "internalName": "BaneStatue_PlayerSide_Tier1",
+    "name": "Obstructing Monument",
+    "description": ""
+  },
+  {
+    "id": "461d22fe-3b26-4591-98d2-79fdae91558c",
+    "internalName": "MonsterProsperityTotem",
+    "name": "Offering Monument",
+    "description": "<nobr>Draw +[effect0.power]</nobr> next turn."
+  },
+  {
+    "id": "f7da54a4-400b-4082-b09d-0ecf68978e25",
+    "internalName": "ClericT1_OminousAcolyte",
+    "name": "Ominous Acolyte",
+    "description": ""
+  },
+  {
+    "id": "1a874af5-09a9-442b-8088-2c2e2d5a941a",
+    "internalName": "MonsterLazarusLeagueChampion1",
+    "name": "Orechi",
+    "description": ""
+  },
+  {
+    "id": "c3384ec1-2f53-4a8e-ad3a-1ab0c6574264",
+    "internalName": "R1_Heavy_HealOnShift",
+    "name": "Ossivane Sentinel",
+    "description": "Gain [effect0.status0.power] [armor]."
+  },
+  {
+    "id": "3be5b33e-6f0e-4f9b-a85b-53c9f7f20cb0",
+    "internalName": "MonsterEpicure",
+    "name": "Overgorger",
+    "description": "+[effect0.upgrade.bonusdamage][attack] permanently."
+  },
+  {
+    "id": "908defe5-744c-40cd-805a-23b57ff8030a",
+    "internalName": "MonsterLowRankedAssistant",
+    "name": "Overworked Assistant",
+    "description": "Gain [unstable] [effect0.status0.power]."
+  },
+  {
+    "id": "b88af9e0-9761-4ff9-97d4-aa3c6125e9cc",
+    "internalName": "ParrafinEnforcer",
+    "name": "Paraffin Enforcer",
+    "description": "Apply [rage] [effect0.status0.power] to friendly [burnout] units."
+  },
+  {
+    "id": "1bfe1ab8-a9ca-44b0-a03f-cff6e58b6b74",
+    "internalName": "ParaffinThug",
+    "name": "Paraffin Thug",
+    "description": "Gain [effect0.power][coin]."
+  },
+  {
+    "id": "844535d7-b067-489d-8715-1c0aea2b43f8",
+    "internalName": "SpikyRockT2_BasicNonAttack",
+    "name": "Penitent Prayerstone",
+    "description": ""
+  },
+  {
+    "id": "c375a1bc-d9bd-4ed5-b03c-68ca40323473",
+    "internalName": "SpikyRockT3_BasicNonAttack",
+    "name": "Penitent Prayerstone",
+    "description": ""
+  },
+  {
+    "id": "faac49ff-b978-402b-b181-d058bacda4ce",
+    "internalName": "MonsterChampionUmbraPenumbra",
+    "name": "Penumbra",
+    "description": ""
+  },
+  {
+    "id": "c91a5a31-922b-4030-a7fa-b0905a45989e",
+    "internalName": "Boss_SoulSavior_R3_TrainBoss_Spikes",
+    "name": "Phalanx",
+    "description": "Lose [spikes] [effect0.status0.power]."
+  },
+  {
+    "id": "bead82ee-d65c-40dc-a22e-6ae4aa1d2b31",
+    "internalName": "MonsterPincushion",
+    "name": "Pincushion",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] permanently."
+  },
+  {
+    "id": "ce63e149-01f7-46e6-99cb-15d1c14e2a1f",
+    "internalName": "MonsterPlagueDoctor",
+    "name": "Plague Doctor",
+    "description": "Apply [unstable] equal to the damage dealt."
+  },
+  {
+    "id": "998edbea-2bb6-4979-815c-0200399cf863",
+    "internalName": "R4_Heavy_SpreadDebuffs",
+    "name": "Plaguehost",
+    "description": "Apply [witherbloom] [effect0.status0.power] to your front unit."
+  },
+  {
+    "id": "bfcc7761-99a8-4a62-9b2b-206d6a9b97a6",
+    "internalName": "MonsterPricklyPuffball",
+    "name": "Prickly Puffball",
+    "description": "Apply [decay] [effect0.status0.power] to the attacker."
+  },
+  {
+    "id": "b64651a5-255f-4030-a264-a5eb78a614f8",
+    "internalName": "MonsterChampionUmbraPrimordium",
+    "name": "Primordium",
+    "description": ""
+  },
+  {
+    "id": "a489a15a-d96f-473a-871e-aca13d8f0f97",
+    "internalName": "MageT2_Junker",
+    "name": "Profane Supplicant",
+    "description": "Add a [scourget2] card to the top of your draw pile."
+  },
+  {
+    "id": "e9dc7827-5178-4189-9849-3d4e8cc1f093",
+    "internalName": "PyreHeartStarter",
+    "name": "Proto Heartcage",
+    "description": ""
+  },
+  {
+    "id": "f5ad77af-e898-412e-ba38-7b65fbf9e312",
+    "internalName": "MonsterPufferflesh",
+    "name": "Pufferflesh",
+    "description": ""
+  },
+  {
+    "id": "b675ae9c-5ad7-4d5d-868c-36bf48a4513b",
+    "internalName": "MonsterReveler",
+    "name": "Punk Shredder",
+    "description": "Grant [trample]."
+  },
+  {
+    "id": "d983504d-998b-49c5-833f-b7cf6c509fd3",
+    "internalName": "HordeT3_PureSouls",
+    "name": "Purified Soul",
+    "description": ""
+  },
+  {
+    "id": "0e7756e5-ae6d-44f8-9bb5-4e087dbc78ae",
+    "internalName": "MonsterEmberedInfery",
+    "name": "Pyre Chomper",
+    "description": "<nobr>Gain [effect0.power][ember].</nobr>"
+  },
+  {
+    "id": "67334210-4b49-4e71-8cbe-2479aada2407",
+    "internalName": "PyreHeartDominion",
+    "name": "Pyre of Dominion",
+    "description": "Defeat the Titans"
+  },
+  {
+    "id": "cd00b31d-d15a-4871-ae5f-6d9451f121f8",
+    "internalName": "PyreHeartEntropy",
+    "name": "Pyre of Entropy",
+    "description": "Defeat the Titans"
+  },
+  {
+    "id": "8a2c1770-3e45-46e3-a969-c876c1012be4",
+    "internalName": "PyreHeartSavagery",
+    "name": "Pyre of Savagery",
+    "description": "Defeat the Titans"
+  },
+  {
+    "id": "a6a9809f-63a6-4cd7-9e13-eb2f51c1b1d3",
+    "internalName": "MonsterPyreSteward",
+    "name": "Pyre Steward",
+    "description": "Restore [effect0.power] Pyre health."
+  },
+  {
+    "id": "325166d6-d5f9-4a69-b5eb-f404a1dba3f1",
+    "internalName": "MonsterPyreblooded",
+    "name": "Pyreblooded",
+    "description": ""
+  },
+  {
+    "id": "33c29dbd-a0cd-446d-8378-c623d3c35430",
+    "internalName": "Boss_Level4_Corruptor",
+    "name": "Qel the Corruptor",
+    "description": "Apply [corruption] [effect0.status0.power] to your units."
+  },
+  {
+    "id": "a8430252-9b8d-424c-b071-713733d6e6fa",
+    "internalName": "Boss_SoulSavior_R4_TrainBoss_Corruptor",
+    "name": "Qel the Malaiser",
+    "description": "Apply [witherbloom] [effect0.status0.power] and [malaise] [effect1.status0.power] to your units."
+  },
+  {
+    "id": "430981bd-0460-41e4-8053-e4162ad735ef",
+    "internalName": "MonsterQueensImp",
+    "name": "Queen's Impling",
+    "description": "Deal [effect0.power] damage to the front enemy unit."
+  },
+  {
+    "id": "a5d657d1-45e6-4281-a9c1-acc6dda66c20",
+    "internalName": "Boss_Level5_Titanskin",
+    "name": "Quoto the Absolute",
+    "description": "Lose [titanskin] [effect0.status0.power]."
+  },
+  {
+    "id": "21bd3a12-1eb1-42d8-ac56-3bbfc3b9990f",
+    "internalName": "Boss_SoulSavior_R2_TrainBoss_Titanskin",
+    "name": "Quoto the Destroyer",
+    "description": "Lose [titanskin] [effect0.status0.power] and gain [rage] [effect1.status0.power]"
+  },
+  {
+    "id": "165ff44f-0ddf-45dd-b17b-3cb7fc170130",
+    "internalName": "AttackerT3_Sweep",
+    "name": "Ragewing Assassin",
+    "description": ""
+  },
+  {
+    "id": "b4daa805-365a-4bfc-b358-3fd9476122ac",
+    "internalName": "Railbeater",
+    "name": "Railbeater",
+    "description": "Apply [meleeweakness] [effect0.status0.power]."
+  },
+  {
+    "id": "743bb0bc-4c82-4836-9f3b-0dbbf02eceb9",
+    "internalName": "MonsterRailgun",
+    "name": "Railgun",
+    "description": ""
+  },
+  {
+    "id": "73798e0f-188f-48ac-9f8c-9234ad66102e",
+    "internalName": "HeavyT2_Zealot",
+    "name": "Ravenous Zealot",
+    "description": "+[effect0.power][attack]."
+  },
+  {
+    "id": "0a24c2f5-a62e-4c0e-ad74-45ee6032a10a",
+    "internalName": "Boss_Level7_Rax",
+    "name": "Rax the Overblessed",
+    "description": "Gain [rage] [effect0.status0.power], [regen] [effect1.status0.power], and [spellshield] [effect2.status0.power]."
+  },
+  {
+    "id": "ec9f628a-7391-4a57-bc3e-e2aece3f99ac",
+    "internalName": "MonsterHarvestAttack",
+    "name": "Rector Flicker",
+    "description": ""
+  },
+  {
+    "id": "ca7a7487-366d-45ea-8a80-87f78606cd14",
+    "internalName": "MonsterReformingOoze",
+    "name": "Reforming Ooze",
+    "description": "+[effect0.power][attack] permanently."
+  },
+  {
+    "id": "719044e1-6c94-4e03-aae9-5a1288687e5c",
+    "internalName": "RemnantHost",
+    "name": "Remnant Host",
+    "description": "Summon [effect0.power] <b>Draff</b> units."
+  },
+  {
+    "id": "0f815906-6c22-4e93-8dfa-ad4e175e9685",
+    "internalName": "MonsterChannelerHealer",
+    "name": "Restoring Channeler",
+    "description": ""
+  },
+  {
+    "id": "8bab1f99-c4ba-4fde-92b5-45f8a20d7007",
+    "internalName": "MorselRubbleRaiser",
+    "name": "Rubble Morsel",
+    "description": "Gain [effect0.power][ember]. Eater gains +[effect1.upgrade.bonusdamage][attack] and +[effect1.upgrade.bonushp][health]."
+  },
+  {
+    "id": "7cdfb974-2391-4736-96c2-88bb038184a3",
+    "internalName": "MonsterSalvageSteward",
+    "name": "Salvage Machine",
+    "description": "[forge] [effect0.power]."
+  },
+  {
+    "id": "4d6a887d-64c2-48d8-981f-e04d55c6f763",
+    "internalName": "SanguineAssistant",
+    "name": "Sanguine Assistant",
+    "description": ""
+  },
+  {
+    "id": "bd1919ec-1176-4cb4-becc-fdcdc1c9f008",
+    "internalName": "AttackerT1_Spearman",
+    "name": "Savage Spearman",
+    "description": ""
+  },
+  {
+    "id": "f8c4fab5-c674-43f8-8ef5-e09047befa92",
+    "internalName": "Boss_Level9_Savagery_V2",
+    "name": "Savagery",
+    "description": "Gain [multistrike] [effect0.status0.power]."
+  },
+  {
+    "id": "18fb0fd7-52ba-4488-bedf-db6556c8637b",
+    "internalName": "HeavyT2_DefenseOnAdvance",
+    "name": "Scarred Sentinel",
+    "description": "Gain [titanskin] [effect0.status0.power]."
+  },
+  {
+    "id": "1fc7c0b4-c382-47e0-98bf-d40800773983",
+    "internalName": "Scrivener",
+    "name": "Scrivener",
+    "description": ""
+  },
+  {
+    "id": "68ba9b56-74c7-4f91-8ba6-f9c2a1a16718",
+    "internalName": "MonsterSeleneAcolyte",
+    "name": "Selene Acolyte",
+    "description": "[sweep]."
+  },
+  {
+    "id": "ba393ace-c0b8-4bd4-84f7-c9103164516b",
+    "internalName": "MonsterSentryTurret",
+    "name": "Sentry Turret",
+    "description": "Attacks immediately when an enemy moves."
+  },
+  {
+    "id": "9f52095d-1659-4f6d-9f89-542bc0e502dc",
+    "internalName": "Boss_Level8_Corrupter",
+    "name": "Seraph Aeternus - The Dominant",
+    "description": "Apply [corruption] [effect0.status0.power] to your units."
+  },
+  {
+    "id": "30fba5fc-7ba7-416a-86d4-38430e0331e6",
+    "internalName": "Boss_Level8_Corrupter_TitanTrial",
+    "name": "Seraph Aeternus - The Dominant",
+    "description": "Double [corruption] on the attacked unit."
+  },
+  {
+    "id": "ee4c97bb-0609-4b27-8857-7b1bb5673fbc",
+    "internalName": "Boss_Level8_AllyBuffer",
+    "name": "Seraph Aeternus - The Entropic",
+    "description": "Add a <b>Curse of Entropy</b> card to your deck."
+  },
+  {
+    "id": "68f3e8e4-f599-4ae7-926a-0da8fdd45545",
+    "internalName": "Boss_Level8_AllyBuffer_TitanTrial",
+    "name": "Seraph Aeternus - The Entropic",
+    "description": "Add a <b>Curse of Entropy</b> card to your deck."
+  },
+  {
+    "id": "34d1352c-443c-4245-be09-56ec2d69a999",
+    "internalName": "Boss_Level8_Fragile",
+    "name": "Seraph Aeternus - The Savage",
+    "description": "Grant enemy units [rage] [effect0.status0.power]."
+  },
+  {
+    "id": "461d9100-0409-47b9-bf04-9e743ad05344",
+    "internalName": "Boss_Level8_Fragile_TitanTrial",
+    "name": "Seraph Aeternus - The Savage",
+    "description": "Grant enemy units [rage] [effect0.status0.power]."
+  },
+  {
+    "id": "cb38adea-8699-48aa-8796-d3aef39b0e7e",
+    "internalName": "MonsterFaeSunsetter",
+    "name": "Shadeguard",
+    "description": "If it is [moonshade], gain +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "bd11a3f6-af98-44e1-a9b2-494767a0c446",
+    "internalName": "MonsterGlutton",
+    "name": "Shadoweater",
+    "description": "Restore [effect0.power] health. Deal [effect1.power] damage to enemy units."
+  },
+  {
+    "id": "8105abd1-3aa1-42f0-8f03-6adcc3e2499d",
+    "internalName": "Shadowsiege",
+    "name": "Shadowsiege",
+    "description": ""
+  },
+  {
+    "id": "252db09f-e0f2-4ab3-89f2-685892c69f1b",
+    "internalName": "ShardChanneler",
+    "name": "Shard Channeler",
+    "description": "[spikes] on friendly units deal +[power] damage per stack."
+  },
+  {
+    "id": "d9b2dce7-5c8c-419e-a5fd-6bec14742f9a",
+    "internalName": "MonsterShardsoulCarver",
+    "name": "Shardsoul Carver",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and [armor] [effect1.status0.power]."
+  },
+  {
+    "id": "39c56358-2852-4a65-971a-fa3dbcc6d180",
+    "internalName": "MonsterChampionHellhornedShardtail",
+    "name": "Shardtail Queen",
+    "description": ""
+  },
+  {
+    "id": "e7a07af5-6b6e-40f2-862a-a6e59f8d8d1b",
+    "internalName": "AttackerT2_HunterSeeker",
+    "name": "Sharp-Eye Sniper",
+    "description": "Gain [effect0.status0.power] [rage]."
+  },
+  {
+    "id": "f2d521f1-bd88-46f8-b080-c8b1da999bf3",
+    "internalName": "R3_AttackerT2_HunterSeeker",
+    "name": "Sharp-Eye Sniper",
+    "description": "Gain [effect0.status0.power] [rage]."
+  },
+  {
+    "id": "4de6779d-e14d-48e3-8e43-20cf0dba292e",
+    "internalName": "ShatteredShell",
+    "name": "Shattered Shell",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "d50c8353-3cb1-44bd-89af-b9509b818d1d",
+    "internalName": "TrainStewardBig",
+    "name": "Shield Steward",
+    "description": ""
+  },
+  {
+    "id": "6a3e3de8-46c7-4644-b9bf-238a528ae3a8",
+    "internalName": "MonsterSilentSentinel",
+    "name": "Silent Sentinel",
+    "description": ""
+  },
+  {
+    "id": "c087fc28-7f82-4519-822d-163f65adfb8a",
+    "internalName": "MonsterCombativeSiren",
+    "name": "Siren of the Sea",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "d399bb13-2d74-42f3-a99d-f6db22afca8f",
+    "internalName": "TreasureBagLvl1Gold_SkullCollectors",
+    "name": "Skull Collector",
+    "description": "Gain [effect0.power] [coin]."
+  },
+  {
+    "id": "6ebc26b8-061b-4ffa-b7ba-b2c5c584f824",
+    "internalName": "TreasureBagLvl2Gold_SkullCollectors",
+    "name": "Skull Collector",
+    "description": "Gain [effect0.power] [coin]."
+  },
+  {
+    "id": "f1cee43a-b773-4d8c-b5de-0df9a2ea4eb7",
+    "internalName": "TreasureBagLvl3Gold_SkullCollectors",
+    "name": "Skull Collector",
+    "description": "Gain [effect0.power] [coin]."
+  },
+  {
+    "id": "4d618c9a-b092-43d3-b28f-63a6d3d4edaa",
+    "internalName": "HeavyT1_BigAttackUpFront",
+    "name": "Sloven Knight",
+    "description": "+[effect0.power][attack]."
+  },
+  {
+    "id": "0ff913bb-5224-444f-8843-f0d2c1262d31",
+    "internalName": "MonsterSneezyWhelp",
+    "name": "Snotty Whelp",
+    "description": ""
+  },
+  {
+    "id": "94452d91-c088-4280-b8a1-07b514f89799",
+    "internalName": "MonsterStygianChampionMartyr",
+    "name": "Solgard the Martyr",
+    "description": ""
+  },
+  {
+    "id": "e18b8593-4085-4aae-8152-8acab6c40e65",
+    "internalName": "TrainStewardSmall",
+    "name": "Spear Steward",
+    "description": ""
+  },
+  {
+    "id": "8891c9ad-ebdf-469a-af8f-14b16ab71a30",
+    "internalName": "MonsterReplicatingExtinguish_Event",
+    "name": "Spikedriver Colony",
+    "description": ""
+  },
+  {
+    "id": "e98c4d4c-013b-4378-8c95-37bd0ba7edb3",
+    "internalName": "MonsterSpikedriverFactory",
+    "name": "Spikedriver Factory",
+    "description": ""
+  },
+  {
+    "id": "a7ae2aec-9c18-4e0a-b3c9-67d872749f6c",
+    "internalName": "MonsterSpikedriverSpider",
+    "name": "Spikedriver Spider",
+    "description": ""
+  },
+  {
+    "id": "43ac682e-92da-4518-b2ee-c64b0c77a1f5",
+    "internalName": "MonsterWurmChampion1",
+    "name": "Spine Chief",
+    "description": ""
+  },
+  {
+    "id": "0618deb2-6d35-4045-b2a5-0fe54acd181c",
+    "internalName": "MonsterSporelauncher",
+    "name": "Spore Launcher",
+    "description": "Apply [decay] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "7d35d67a-a50b-4a60-a45d-ac6a06dddc51",
+    "internalName": "MonsterSquadLeader",
+    "name": "Squad Leader",
+    "description": "Grant [trample] to [funguy]. [troop] adds +[upgrade.bonusdamage][attack] per stack."
+  },
+  {
+    "id": "b7d0dc7a-88b7-4b2d-b1b9-ff8f0ca6f226",
+    "internalName": "MonsterSteadfastCrusader",
+    "name": "Steadfast Crusader",
+    "description": ""
+  },
+  {
+    "id": "4ad49be0-cbe7-4092-9420-fb839bf84fdf",
+    "internalName": "MonsterSteelSteward",
+    "name": "Steel Steward",
+    "description": ""
+  },
+  {
+    "id": "c498712c-73d2-4095-bed6-6c77c95387e9",
+    "internalName": "MonsterSteelsinger",
+    "name": "Steelsinger",
+    "description": "Gain [effect0.power] max health."
+  },
+  {
+    "id": "8260061a-16da-48dc-8d35-2c7813fea8a6",
+    "internalName": "Steelworker",
+    "name": "Steelworker",
+    "description": "Apply [armor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "2a58b370-aba5-48cf-be6e-1ac5fa432468",
+    "internalName": "Boss_Level6_AngelDuo_Savage_Variant1_LoopAttack",
+    "name": "Stryx",
+    "description": "Hallow gains [multistrike] [effect0.status0.power]. Relentless begins next turn."
+  },
+  {
+    "id": "55d8545f-4257-4934-b76c-cabbdcd1295a",
+    "internalName": "Boss_Level6_AngelDuo_Savage_Variant2_SlayAttack",
+    "name": "Stryx",
+    "description": "Hallow gains [multistrike] [effect0.status0.power]. Relentless begins next turn."
+  },
+  {
+    "id": "f32c3a39-e5a4-4a73-bc16-aa4318d3cd8b",
+    "internalName": "Boss_Level6_AngelDuo_Savage_Variant3_RevengeAttack",
+    "name": "Stryx",
+    "description": "Hallow gains [multistrike] [effect0.status0.power]. Relentless begins next turn."
+  },
+  {
+    "id": "b0237b4d-8a97-4fd8-b618-6dfb1fac31f3",
+    "internalName": "MonsterRoyalWhelp",
+    "name": "Stuck Up Whelp",
+    "description": ""
+  },
+  {
+    "id": "f58d2cb6-0c2c-42f5-98e2-69d4354d42c6",
+    "internalName": "MonsterVengefulSwordmaiden",
+    "name": "Swordmaiden",
+    "description": "Gain [valor] [effect0.status0.power]."
+  },
+  {
+    "id": "b202a28d-e4b9-4b09-9415-b4dd5c5f5722",
+    "internalName": "MonsterBanishedChampion2",
+    "name": "Talos",
+    "description": ""
+  },
+  {
+    "id": "d22189d1-626e-4208-97e6-af700e09f570",
+    "internalName": "HeavyT3_PyreDamageIfUnblocked",
+    "name": "Terrifying Amalgam",
+    "description": "If you have no units on the floor, deals [effect0.power] damage to the Pyre."
+  },
+  {
+    "id": "4183a674-4e0f-4674-bd7b-4cd75d384bad",
+    "internalName": "MonsterTestSubjectAlpha",
+    "name": "Test Subject Alpha",
+    "description": ""
+  },
+  {
+    "id": "80562f76-dc20-467b-b5e0-06184bbe9c9d",
+    "internalName": "MonsterStygianChampionTethys",
+    "name": "Tethys Titansbane",
+    "description": ""
+  },
+  {
+    "id": "edbebf29-8b07-45b2-9fcd-02159075d480",
+    "internalName": "Boss_SoulSavior_R2_Indulgent_GorgeOnSlay",
+    "name": "Thaddeus the Indulgent",
+    "description": "Trigger [gorge]."
+  },
+  {
+    "id": "6973d580-3457-424f-9b83-8c71f2ebec4b",
+    "internalName": "Boss_SoulSavior_R2_Indulgent_ReduceCapacityResolve",
+    "name": "Thaddeus the Indulgent",
+    "description": "Gain [effect0.status0.power] [rage]."
+  },
+  {
+    "id": "bf6e4630-e139-4b42-999a-d4aaab7b3bfe",
+    "internalName": "Boss_SoulSavior_R2_Indulgent_Titanskin",
+    "name": "Thaddeus the Indulgent",
+    "description": "Gain [rage] [effect0.status0.power] and [titanskin] [effect0.status0.power]."
+  },
+  {
+    "id": "9dc77d80-0ab2-471e-af73-135080c7d4a6",
+    "internalName": "Boss_SoulSavior_Final_Lifemother_Debuffer",
+    "name": "The Lifemother - Cycle Ender",
+    "description": "Apply [malaise] [effect0.status0.power]."
+  },
+  {
+    "id": "b2938ddd-2223-4a60-87b1-b98affefb569",
+    "internalName": "Boss_SoulSavior_Final_Lifemother_Infested",
+    "name": "The Lifemother - Swarmhost",
+    "description": "Gain [infested] [effect0.status0.power]."
+  },
+  {
+    "id": "5111391a-4817-4d2c-862b-9750895bf402",
+    "internalName": "Boss_SoulSavior_Final_Lifemother_HealReanimate",
+    "name": "The Lifemother - Undying Bloom",
+    "description": "Lose [dazed] [effect0.status0.power]."
+  },
+  {
+    "id": "e10ddfee-d4c1-47d5-bb33-0db4527e62e5",
+    "internalName": "MonsterChampionAwokenHollow",
+    "name": "The Sentient",
+    "description": ""
+  },
+  {
+    "id": "dc8b301c-2d95-47f3-8552-4a2c5eb72dfc",
+    "internalName": "Boss_Level5_Reanimate",
+    "name": "The Undying One",
+    "description": ""
+  },
+  {
+    "id": "568171b7-10fa-4bdb-b091-07b688bb3863",
+    "internalName": "Boss_SoulSavior_R3_TrainBoss_Reanimate",
+    "name": "The Undying Spirit",
+    "description": "Gain [infested] [effect0.status0.power]."
+  },
+  {
+    "id": "68a1f038-11e2-424c-b42a-47285cf42eb6",
+    "internalName": "MonsterIronMaiden",
+    "name": "Thorned Hollow",
+    "description": "Gain [effect0.power] max health."
+  },
+  {
+    "id": "726256ef-4d58-401f-afb8-ffb50221f28f",
+    "internalName": "MonsterRuneboundProtector",
+    "name": "Titan Sentry",
+    "description": "Apply [frostbite] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "530b1d26-e55c-4149-8521-6853b2ff5384",
+    "internalName": "Boss_SoulSavior_R3_Unruly_DuplicateEnemy",
+    "name": "Tivi the Unruly",
+    "description": "Creates a copy of the front enemy unit on the floor. If there are no enemy units, create a <b>Jeermask</b> unit."
+  },
+  {
+    "id": "e726b297-88e7-43ce-bbb6-59d799cbcd70",
+    "internalName": "Boss_SoulSavior_R3_Unruly_Scourge",
+    "name": "Tivi the Unruly",
+    "description": "Add <b>Tivi's Scourge</b> to your hand."
+  },
+  {
+    "id": "c3cba577-d7c0-439a-944f-744871e9486d",
+    "internalName": "Boss_SoulSavior_R3_Unruly_SniperAdvance",
+    "name": "Tivi the Unruly",
+    "description": "[advance] the attacked unit."
+  },
+  {
+    "id": "4997ebd0-bff9-4a14-93b6-1fc8fde3b154",
+    "internalName": "Transcendimp",
+    "name": "Transcendimp",
+    "description": ""
+  },
+  {
+    "id": "808141bb-9eac-4e1c-9eb4-9e625895d537",
+    "internalName": "MonsterTruffles",
+    "name": "Truffles",
+    "description": ""
+  },
+  {
+    "id": "2018db82-8270-48df-a069-1e9bd7803b24",
+    "internalName": "MonsterSplitterMedium",
+    "name": "Twin of Wax",
+    "description": "Summon [effect0.power] <nobr><b>Mote of Wax</b></nobr> and apply this unit's upgrades, equipment, and stat changes."
+  },
+  {
+    "id": "5a628606-6b9f-4f56-aac0-d910e00c2290",
+    "internalName": "MonsterTwistedAssistant",
+    "name": "Twisted Assistant",
+    "description": ""
+  },
+  {
+    "id": "5bf06591-7820-4f3b-81df-681b228c864b",
+    "internalName": "HordeT2_Undying",
+    "name": "Undying Wretch",
+    "description": ""
+  },
+  {
+    "id": "82ff47ce-d3e5-42b0-8c3e-4cf677dd615a",
+    "internalName": "MonsterUpbeatWarbler",
+    "name": "Upbeat Warbler",
+    "description": "Grant [quick]."
+  },
+  {
+    "id": "e795417c-eb95-470d-b8ff-46ff8bcb166a",
+    "internalName": "Boss_Level6_FeedLifesteal",
+    "name": "Vampiric Cherub",
+    "description": "Grant +[effect0.upgrade.bonusdamage][attack] and [lifesteal] [effect0.upgrade.status0.power]. Deal [effect1.power] damage to self."
+  },
+  {
+    "id": "0a0b9e16-8f55-4f11-898b-9dbeb26b6fe3",
+    "internalName": "Boss_Level6_FeedLifesteal_TitanTrial",
+    "name": "Vampiric Cherub",
+    "description": "Grant +[effect0.upgrade.bonusdamage][attack] and [lifesteal] [effect0.upgrade.status0.power]. Deal [effect1.power] damage to self."
+  },
+  {
+    "id": "3df87721-af25-4cc8-8cde-b59a44af5811",
+    "internalName": "AttackerT2_Basic",
+    "name": "Vicious Axethrower",
+    "description": ""
+  },
+  {
+    "id": "32c4569f-44cb-4e80-a777-655747fc08ba",
+    "internalName": "Vinemother",
+    "name": "Vinemother",
+    "description": "<b>Sting</b> spells in your deck gain +[effect0.upgrade.bonusdamage] [magicpower]."
+  },
+  {
+    "id": "3e12b2e2-a09b-4be1-af29-d5ae39dcc4bf",
+    "internalName": "Votivary",
+    "name": "Votivary",
+    "description": "Draw +[effect0.power] next turn."
+  },
+  {
+    "id": "749136b7-3b2a-439c-8993-23c9e44bdc55",
+    "internalName": "MonsterEnthusiasticFan",
+    "name": "Waxcap",
+    "description": "Apply [sap] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "b512803f-8a26-4b51-a446-8ffad8b9462b",
+    "internalName": "MonsterGoldyWhelp",
+    "name": "Wealthy Whelp",
+    "description": ""
+  },
+  {
+    "id": "ddf010ac-3548-4ee6-91ef-706c0397885f",
+    "internalName": "WelderHelper",
+    "name": "Welder Helper",
+    "description": "Apply [armor] [effect0.status0.power] to the front friendly unit."
+  },
+  {
+    "id": "66417aa1-c60b-4eaf-b56b-2268d1368e84",
+    "internalName": "MonsterWeldling",
+    "name": "Weldling",
+    "description": "Apply [armor] equal to half [attack] to the front friendly unit."
+  },
+  {
+    "id": "b5c1e8d5-f159-428f-8452-aa19b44c0489",
+    "internalName": "WicklessBaron",
+    "name": "Wickless Baron",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "454dde10-9cf5-4e9f-b003-e9cad0d84f63",
+    "internalName": "WicklessTycoon",
+    "name": "Wickless Tycoon",
+    "description": "Gain [effect0.power][coin]."
+  },
+  {
+    "id": "0e95908b-6656-4e25-88d3-c598cb7296f9",
+    "internalName": "WildwoodCustodian",
+    "name": "Wildwood Custodian",
+    "description": "Draw +[power] each turn."
+  },
+  {
+    "id": "64daad97-6ec8-4cff-b54c-f9ce620142d5",
+    "internalName": "WiltingSapwood",
+    "name": "Wilting Sapwood",
+    "description": "Gain [effect0.power][ember]."
+  },
+  {
+    "id": "2e36c64f-a75a-4935-b884-5ac76734e116",
+    "internalName": "R4_Support_RegenEnemies",
+    "name": "Witchwarden",
+    "description": "Enemy units gain [regen] [effect0.status0.power]."
+  },
+  {
+    "id": "8cdf2b11-27b8-4600-9dbf-5d23d301a271",
+    "internalName": "MonsterChampionAwokenRoot",
+    "name": "Wyldenten",
+    "description": ""
+  },
+  {
+    "id": "59c7dc06-d355-47c6-b1f9-5a54341d54ee",
+    "internalName": "PyreHeartWyngh",
+    "name": "Wyngh's Spirit",
+    "description": "Move units"
+  },
+  {
+    "id": "c2f466ae-fbc5-4209-aeff-73ce04d625eb",
+    "internalName": "Boss_Level1_Basic",
+    "name": "Yorael the First-Blessed",
+    "description": ""
+  },
+  {
+    "id": "0bdc2804-1a9d-41bd-bd85-4bf579453ec2",
+    "internalName": "MonsterZealot",
+    "name": "Zealot",
+    "description": "Apply [pyregel] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "9ce6ca37-9fc8-4059-8f32-55694007e192",
+    "internalName": "R1_Attacker_AscendGainAtk",
+    "name": "Zephyrite",
+    "description": "Gain [burst] [effect0.status0.power]."
+  }
+]

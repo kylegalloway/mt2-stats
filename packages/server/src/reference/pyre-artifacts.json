@@ -1,0 +1,122 @@
+[
+  {
+    "id": "36075977-411e-43e4-a075-0c4e3b81349b",
+    "internalName": "PyreHeartAquath_ArtifactData",
+    "name": "Pyre Heart Aquath",
+    "description": ""
+  },
+  {
+    "id": "7d9d33b9-2a9e-4e98-a205-600023d5386f",
+    "internalName": "PyreHeartBogworm_ArtifactData",
+    "name": "Pyre Heart Bogworm",
+    "description": ""
+  },
+  {
+    "id": "7a60e645-e4f0-403c-9b4a-e794675f3a60",
+    "internalName": "PyreHeartBogwurm_Roomsize_ArtifactData",
+    "name": "Pyre Heart Bogwurm Roomsize",
+    "description": ""
+  },
+  {
+    "id": "c0c09adc-b23e-422e-bb75-689ee82cfa36",
+    "internalName": "PyreHeartDominion_ArtifactData",
+    "name": "Pyre Heart Dominion",
+    "description": ""
+  },
+  {
+    "id": "87d50a3b-dade-455f-9012-04f46bac02a5",
+    "internalName": "PyreHeartEntropy_ArtifactData",
+    "name": "Pyre Heart Entropy",
+    "description": ""
+  },
+  {
+    "id": "cc792aac-4b82-40af-bf80-3a83bc511383",
+    "internalName": "PyreHeartFhyra_ArtifactData",
+    "name": "Pyre Heart Fhyra",
+    "description": ""
+  },
+  {
+    "id": "1dca2b7a-66bc-4c44-a62e-5e619b6f7698",
+    "internalName": "PyreHeartHerzal_StewardExtraUpgradeOnPurchase",
+    "name": "Pyre Heart Herzal Steward Extra Upgrade On Purchase",
+    "description": ""
+  },
+  {
+    "id": "db66de87-1fbe-4f29-9e62-3926d639b413",
+    "internalName": "PyreHeartHerzal_StewardUpgradeSlots",
+    "name": "Pyre Heart Herzal Steward Upgrade Slots",
+    "description": ""
+  },
+  {
+    "id": "96cca2fd-d096-4340-9054-d498826a0781",
+    "internalName": "PyreHeartLife_ArtifactData",
+    "name": "Pyre Heart Life",
+    "description": ""
+  },
+  {
+    "id": "39dd8cf1-d611-4804-8ab9-a0f992afe691",
+    "internalName": "PyreHeartLife_CopyAtMerchant_ArtifactData",
+    "name": "Pyre Heart Life Copy At Merchant",
+    "description": ""
+  },
+  {
+    "id": "68a9b977-3407-4128-bf35-245fd92f8e2b",
+    "internalName": "PyreHeartMalicka_ArtifactData",
+    "name": "Pyre Heart Malicka",
+    "description": ""
+  },
+  {
+    "id": "17ed1b69-ffb7-436c-b87c-98c07aba0242",
+    "internalName": "PyreHeartPact_ArtifactData",
+    "name": "Pyre Heart Pact",
+    "description": ""
+  },
+  {
+    "id": "cc6a381e-0723-490a-af72-78cc82978094",
+    "internalName": "PyreHeartSavagery_ArtifactData",
+    "name": "Pyre Heart Savagery",
+    "description": ""
+  },
+  {
+    "id": "5c0282da-fa7d-4467-9a02-239a1b439109",
+    "internalName": "PyreHeartSavagery_UpgradeData",
+    "name": "Pyre Heart Savagery",
+    "description": ""
+  },
+  {
+    "id": "fd0c0215-eab1-42f3-8d77-0ced9406aa06",
+    "internalName": "PyreHeartSavagery_BonusStats_UpgradeData",
+    "name": "Pyre Heart Savagery Bonus Stats",
+    "description": ""
+  },
+  {
+    "id": "c3abe0ab-4a88-45fa-b055-d3e37e166624",
+    "internalName": "PyreHeartSavagery_LoseStats_UpgradeData",
+    "name": "Pyre Heart Savagery Lose Stats",
+    "description": ""
+  },
+  {
+    "id": "c36f7f21-9293-4c77-8f89-a7919180186e",
+    "internalName": "PyreHeartTime_ArtifactData",
+    "name": "Pyre Heart Time",
+    "description": ""
+  },
+  {
+    "id": "7f5fff27-455e-4fc7-825d-df92f07e084d",
+    "internalName": "PyreHeartWyngh_ArtifactData",
+    "name": "Pyre Heart Wyngh",
+    "description": ""
+  },
+  {
+    "id": "197f8e8d-cefe-4fa2-af94-d84f9631509c",
+    "internalName": "PyreHeartFhyra_ArtifactDataGainSpellPower",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "17c0693e-5b08-4252-b300-b4b377b9540d",
+    "internalName": "PyreHeartStarter_ArtifactData",
+    "name": "",
+    "description": "No special capabilities."
+  }
+]

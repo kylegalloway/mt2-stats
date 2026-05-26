@@ -10,6 +10,7 @@
     "dev:server": "npm run dev -w packages/server",
     "dev:client": "npm run dev -w packages/client",
     "bootstrap": "tsx scripts/bootstrap.ts",
+    "extract-reference": "python3 scripts/extract-reference.py",
     "build": "npm run build -w packages/server && npm run build -w packages/client",
     "lint": "eslint packages",
     "test": "vitest run"

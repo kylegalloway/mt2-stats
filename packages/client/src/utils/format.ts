@@ -42,13 +42,15 @@ export function fmtDate(raw: string | null | undefined): string {
   return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: '2-digit' });
 }
 
-/** Format class combo as "Main / Sub" */
+/** Format class combo as "Main (ChampName) / Sub (ChampName)" */
 export function fmtCombo(
   main: string | null | undefined,
+  mainChamp: string | null | undefined,
   sub: string | null | undefined,
+  subChamp: string | null | undefined,
 ): string {
-  const m = main ?? '?';
-  const s = sub ?? '?';
   if (!main && !sub) return '—';
-  return `${m} / ${s}`;
+  const mc = mainChamp ? ` (${mainChamp})` : '';
+  const sc = subChamp  ? ` (${subChamp})`  : '';
+  return `${main ?? '?'}${mc} / ${sub ?? '?'}${sc}`;
 }

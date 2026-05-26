@@ -29,7 +29,10 @@ export interface RunData {
   startingConditions: StartingConditions;
   completedBattles: CompletedBattle[];
   cards: RunCard[];
+  mergedCards?: RunCard[];   // source cards consumed by merges; indexed by mergedCardStateIDs
   blessings: RunBlessing[];
+  covenants: RunBlessing[];   // same shape: { relicDataID }
+  mutators: RunBlessing[];    // same shape: { relicDataID }
   hpOverTime: number[];
   goldOverTime: number[];
   // Carried in from outer wrapper
@@ -40,7 +43,7 @@ export interface StartingConditions {
   seed: number;
   isFtueRun: boolean;
   mainClassInfo?: { classId: string; classLevel: number; championIndex: number };
-  subclassInfo?: { classId: string; classLevel: number; championIndex: number };
+  subclassInfo?:  { classId: string; classLevel: number; championIndex: number };
   ascensionLevel: number;
   pyreCharacterId?: string;
 }
@@ -58,6 +61,9 @@ export interface CompletedBattle {
 export interface RunCard {
   cardDataID: string;
   purified?: boolean;
+  cardModifiers?: {
+    mergedCardStateIDs?: number[];
+  };
 }
 
 export interface RunBlessing {

@@ -46,7 +46,7 @@ export default function Battles() {
       key: 'main_class_name', label: 'Main / Sub',
       render: (_v, row) => (
         <span style={{ color: classColor(row.main_class_name) }}>
-          {fmtCombo(row.main_class_name, row.sub_class_name)}
+          {fmtCombo(row.main_class_name, null, row.sub_class_name, null)}
         </span>
       ),
     },
@@ -154,7 +154,7 @@ function RunDetailPanel({ run }: { run: RunDetail }) {
       <div className="tcard" style={{ marginBottom: '1rem' }}>
         <div className="run-detail-header">
           <span className="class-combo" style={{ color: classColor(run.main_class_name) }}>
-            {fmtCombo(run.main_class_name, run.sub_class_name)}
+            {fmtCombo(run.main_class_name, null, run.sub_class_name, null)}
           </span>
           {run.pyre_character_name && (
             <span className="class-sub">Pyre: {run.pyre_character_name}</span>

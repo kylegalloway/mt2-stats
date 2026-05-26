@@ -1,0 +1,2540 @@
+[
+  {
+    "id": "190e29a6-9c5f-4e85-97e3-abc5c6ca9dda",
+    "internalName": "FlickerHealOnHarvest",
+    "name": "Accumulator",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "176205b6-ae99-451c-b58a-7b6c08b51f20",
+    "internalName": "FlickerHealOnHarvest2",
+    "name": "Accumulator II",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "d5a114ea-412a-432a-9283-c11f7a44a3fb",
+    "internalName": "FlickerHealOnHarvest3",
+    "name": "Accumulator III",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "8fe99a49-7f4a-4884-ab76-249b04089bac",
+    "internalName": "PrimordiumAttackStat",
+    "name": "Aggressive Edible",
+    "description": ""
+  },
+  {
+    "id": "dfefaf5a-cc8b-4206-8b80-8f658cd021d6",
+    "internalName": "PrimordiumAttackStat2",
+    "name": "Aggressive Edible II",
+    "description": ""
+  },
+  {
+    "id": "979c74ac-9854-443d-b70b-84adae711cdf",
+    "internalName": "PrimordiumAttackStat3",
+    "name": "Aggressive Edible III",
+    "description": ""
+  },
+  {
+    "id": "63c7092d-84ce-4904-a4a5-eeedbdc74b2b",
+    "internalName": "AmplificationChamber",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "4d0d91de-adad-473a-a1c0-b702f4e3853d",
+    "internalName": "AngelRoom1",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "cd4363b1-3d2d-4fca-9c8f-b2add13bf929",
+    "internalName": "PenumbraCapacityOnKill",
+    "name": "Architect",
+    "description": "+[effect0.power][capacity] on this floor."
+  },
+  {
+    "id": "cd0de392-000c-46d5-9ed0-c5c0e50ab24f",
+    "internalName": "PenumbraCapacityOnKill2",
+    "name": "Architect II",
+    "description": "+[effect0.power][capacity] on this floor."
+  },
+  {
+    "id": "de7a72f5-c278-49fc-b396-cae1233d0c24",
+    "internalName": "PenumbraCapacityOnKill3",
+    "name": "Architect III",
+    "description": "+[effect0.power][capacity] on this floor."
+  },
+  {
+    "id": "59c46480-3aa3-47c9-8089-47ddd701d72e",
+    "internalName": "ClippedWingsWing2RewardUpgrade",
+    "name": "Archus' Wing",
+    "description": "+[bonusdamage][attack]. +[bonushp][health]. [ability]: Flight."
+  },
+  {
+    "id": "d650f651-716b-458b-a8ae-df03a0c3bfe9",
+    "internalName": "MajorAbsolution",
+    "name": "Ascetic Absolution",
+    "description": "Gain [effect0.power][ember]."
+  },
+  {
+    "id": "22c4c07f-885c-4d82-806a-98b7da81fbce",
+    "internalName": "MajorPenance",
+    "name": "Ascetic Penance",
+    "description": "Gain [effect0.power][ember]."
+  },
+  {
+    "id": "23afe227-21db-48f4-a638-f0b17a08c428",
+    "internalName": "TalosRestoreHealth1",
+    "name": "Battle Cleric",
+    "description": "Apply [valor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "90f17e30-6f7f-422f-8874-9af7778760c4",
+    "internalName": "TalosRestoreHealth2",
+    "name": "Battle Cleric II",
+    "description": "Apply [valor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "76df2c83-ad2d-44c7-a2ec-8b9d04b2415b",
+    "internalName": "TalosRestoreHealth3",
+    "name": "Battle Cleric III",
+    "description": "Apply [valor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "e9b39c4a-b253-4b9c-9c6c-9a15ccf670bc",
+    "internalName": "ArduhnMageblade1",
+    "name": "Battleborne",
+    "description": "Permanently gain [conduit] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "e250d34d-46a9-4110-ab1c-3742f08ff6d0",
+    "internalName": "ArduhnMageblade2",
+    "name": "Battleborne II",
+    "description": "Permanently gain [conduit] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "d7ac0daa-fc81-4a46-aff5-5ee2d517af40",
+    "internalName": "ArduhnMageblade3",
+    "name": "Battleborne III",
+    "description": "Permanently gain [conduit] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "9dfd35e7-5d2e-44b3-bb66-d50f33c6cc17",
+    "internalName": "BeeziebubT1_Upgrade",
+    "name": "Beeziebub",
+    "description": "[annihilate] this card. Deal damage to your Pyre equal to [trigger0.effect0.power]% of its current health. Draw [trait1.power] cards."
+  },
+  {
+    "id": "ce94f75e-e1eb-43da-a44c-46b89fe0e826",
+    "internalName": "BeeziebubT2_Upgrade",
+    "name": "Beeziebub",
+    "description": "[annihilate] this card. Deal damage to your Pyre equal to [trigger0.effect0.power]% of its current health. Draw [trait1.power] cards apply -[trait1.upgrade.costreductionabs][ember]."
+  },
+  {
+    "id": "d70cd701-b194-44ca-993b-053e6e365519",
+    "internalName": "BeeziebubT3_Upgrade",
+    "name": "Beeziebub",
+    "description": "[annihilate] this card. Deal damage to your Pyre equal to 10% of its current health. Draw [trait1.power] cards apply -[trait1.upgrade.costreductionabs][ember]."
+  },
+  {
+    "id": "29586dcc-8e50-412a-b008-64d8ccb25876",
+    "internalName": "BenevolenceUnitAbility",
+    "name": "Benevolence",
+    "description": "Gain <b>Benevolence</b> Ability."
+  },
+  {
+    "id": "6e5c62a9-18c3-4c99-9be7-5278342c1fe2",
+    "internalName": "Railforged1Path1a",
+    "name": "Blacksmith",
+    "description": "Gain [burst] [effect0.status0.power]."
+  },
+  {
+    "id": "c602a902-771f-4a8b-8966-e26b2954857f",
+    "internalName": "Railforged1Path1b",
+    "name": "Blacksmith II",
+    "description": "Gain [burst] [effect0.status0.power]."
+  },
+  {
+    "id": "bc21aa35-59c7-404c-aa0f-ace261d16404",
+    "internalName": "Railforged1Path1c",
+    "name": "Blacksmith III",
+    "description": "[forge] [effect0.power]."
+  },
+  {
+    "id": "79b5aa00-cc51-4a8f-84be-cbf1e30c1824",
+    "internalName": "PyregelRevenge1",
+    "name": "Bloat Matron",
+    "description": "Whelp units cost [power][ember] on this floor."
+  },
+  {
+    "id": "e74ad29d-4d4b-4909-b4ee-5d6dd074a661",
+    "internalName": "PyregelRevenge2",
+    "name": "Bloat Matron II",
+    "description": "Whelp units cost [power][ember] on this floor."
+  },
+  {
+    "id": "db13034e-200f-44c9-9b90-14b4064539fc",
+    "internalName": "PyregelRevenge3",
+    "name": "Bloat Matron III",
+    "description": "Whelp units cost [power][ember] on this floor."
+  },
+  {
+    "id": "05e215c6-600c-4ecb-a75e-c806dd596bcf",
+    "internalName": "FuelCar_Upgrade",
+    "name": "Boiler Room",
+    "description": "Gain [charactertrigger0.effect0.power][ember] when a unit dies."
+  },
+  {
+    "id": "5b7a4efb-effb-4316-90d6-d08457b48ae4",
+    "internalName": "BougieT1_Upgrade",
+    "name": "Bougie",
+    "description": "Gain [attuned] and +[bonusdamage] [magicpower]."
+  },
+  {
+    "id": "7da82287-9e42-4f70-bad1-282d92d78f0e",
+    "internalName": "BougieT2_Upgrade",
+    "name": "Bougie",
+    "description": "Gain [attuned] and +[bonusdamage] [magicpower]."
+  },
+  {
+    "id": "eafc65e7-94e9-431e-bcc3-443c331c087e",
+    "internalName": "BougieT3_Upgrade",
+    "name": "Bougie",
+    "description": "Gain [attuned] and +[bonusdamage] [magicpower]."
+  },
+  {
+    "id": "6539194a-e6a6-48ca-a665-2a888d4fa9a6",
+    "internalName": "SoulSavior_AddValorBanished",
+    "name": "Braveslab",
+    "description": "Gain [valor] [status0.power]."
+  },
+  {
+    "id": "17aeda7d-b93d-4af0-b4bd-de22b916e4ce",
+    "internalName": "AddValorBanished",
+    "name": "Bravestone",
+    "description": "Gain [valor] [status0.power]."
+  },
+  {
+    "id": "6057fccd-90dc-4c97-b64b-cca5a02f4766",
+    "internalName": "HornbreakerMultistrike",
+    "name": "Brawler",
+    "description": ""
+  },
+  {
+    "id": "b1476ffd-d425-46d6-89d6-975921a8f58c",
+    "internalName": "HornbreakerMultistrike2",
+    "name": "Brawler II",
+    "description": ""
+  },
+  {
+    "id": "142535b6-ad20-4fa3-8a6b-4fff4ad45784",
+    "internalName": "HornbreakerMultistrike3",
+    "name": "Brawler III",
+    "description": ""
+  },
+  {
+    "id": "b5cae7f3-eae1-4401-a295-66f2810efaee",
+    "internalName": "LazarusLeagueChampMix1",
+    "name": "Brewmaster",
+    "description": ""
+  },
+  {
+    "id": "f20c91a3-fb22-4bec-b8d5-6fa3ea7eba5f",
+    "internalName": "LazarusLeagueChampMix2",
+    "name": "Brewmaster II",
+    "description": ""
+  },
+  {
+    "id": "b9e08c5b-8446-49e8-adfe-f8a3512b45c8",
+    "internalName": "LazarusLeagueChampMix3",
+    "name": "Brewmaster III",
+    "description": ""
+  },
+  {
+    "id": "15a21677-588c-427d-bef0-9b191458ad36",
+    "internalName": "SentientSpikes",
+    "name": "Bristling",
+    "description": ""
+  },
+  {
+    "id": "fb36955d-ee11-4efd-af41-7a7aa4f17055",
+    "internalName": "SentientSpikes2",
+    "name": "Bristling II",
+    "description": ""
+  },
+  {
+    "id": "552a48c3-8298-48e8-89a0-fc525f2eab32",
+    "internalName": "SentientSpikes3",
+    "name": "Bristling III",
+    "description": ""
+  },
+  {
+    "id": "93da2f34-0c5d-4191-9416-ab6d0177c42e",
+    "internalName": "FlickerAddBurnoutToSelf",
+    "name": "Burn Bright",
+    "description": ""
+  },
+  {
+    "id": "3a2a536d-5c20-460b-ba37-8e9d240b04c1",
+    "internalName": "FlickerAddBurnoutToSelf2",
+    "name": "Burn Bright II",
+    "description": ""
+  },
+  {
+    "id": "1928313f-4511-4b6f-ad32-dc7b7461d6c1",
+    "internalName": "FlickerAddBurnoutToSelf3",
+    "name": "Burn Bright III",
+    "description": ""
+  },
+  {
+    "id": "46407d43-e440-4eab-a319-9374aef4be03",
+    "internalName": "SoulSavior_AddBurstRailforged",
+    "name": "Burstslab",
+    "description": "Gain [burst] [status0.power]."
+  },
+  {
+    "id": "c7174d90-5af1-49df-ae1c-f7ad9b6ec35a",
+    "internalName": "AddBurstRailforged",
+    "name": "Burststone",
+    "description": "Gain [burst] [status0.power]."
+  },
+  {
+    "id": "2650309c-8603-4adf-92cc-326afc2349f0",
+    "internalName": "ButterballT1_Upgrade",
+    "name": "Butterball",
+    "description": "Eater gains this unit's [attack] and [health]."
+  },
+  {
+    "id": "fb47e842-a432-44a4-b63d-b33ea366a03c",
+    "internalName": "ButterballT2_Upgrade",
+    "name": "Butterball",
+    "description": "Eater gains this unit's [attack] and [health]."
+  },
+  {
+    "id": "e6bb7f58-58c0-4174-b5d5-582052756db1",
+    "internalName": "ButterballT3_Upgrade",
+    "name": "Butterball",
+    "description": "Eater gains this unit's [attack] and [health]."
+  },
+  {
+    "id": "c5840a93-d39e-4f0d-96a9-f2a288165991",
+    "internalName": "TalosApplyDebuff1",
+    "name": "Celestial Radiance",
+    "description": "Apply [meleeweakness] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "2066fdf7-5dc0-4657-a2ba-4d0f449261bc",
+    "internalName": "TalosApplyDebuff2",
+    "name": "Celestial Radiance II",
+    "description": "Apply [meleeweakness] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "8949e2fb-cd15-4220-a771-2feb15fdc751",
+    "internalName": "TalosApplyDebuff3",
+    "name": "Celestial Radiance III",
+    "description": "Apply [meleeweakness] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "be05de07-774c-4ff3-acca-59071cc23879",
+    "internalName": "EkkaIncantConduit1",
+    "name": "Celestial Spellweaver",
+    "description": "Gain [conduit] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "b799a8f0-7ade-4aff-92b9-34872cad2a0f",
+    "internalName": "EkkaIncantConduit2",
+    "name": "Celestial Spellweaver II",
+    "description": "Gain [conduit] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "8286654f-a3d0-4342-8811-0d6fbd65afdc",
+    "internalName": "EkkaIncantConduit3",
+    "name": "Celestial Spellweaver III",
+    "description": "Gain [conduit] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "204f8182-3291-442c-af2c-39ce5aad63fa",
+    "internalName": "TethysFrostbiteOnStrike",
+    "name": "Chillwind",
+    "description": "Apply [frostbite] [effect0.status0.power]."
+  },
+  {
+    "id": "b7a75711-9b32-47c7-aa82-027169a1d538",
+    "internalName": "TethysFrostbiteOnStrike2",
+    "name": "Chillwind II",
+    "description": "Apply [frostbite] [effect0.status0.power]."
+  },
+  {
+    "id": "b5abbfe2-2f7d-4449-9ea2-5d287b0b7ef3",
+    "internalName": "TethysFrostbiteOnStrike3",
+    "name": "Chillwind III",
+    "description": "Apply [frostbite] [effect0.status0.power]."
+  },
+  {
+    "id": "c347b104-bc74-45ac-8239-df44ba4176ee",
+    "internalName": "SolgardStrikeFrostbitePerBlessing",
+    "name": "Coldchannel",
+    "description": "Apply [frostbite] [effect0.status0.power_noadders] per [stygianblessing] to enemy units."
+  },
+  {
+    "id": "b9d7d5f5-3fc8-438a-b8db-eed365ad9bad",
+    "internalName": "SolgardStrikeFrostbitePerBlessing2",
+    "name": "Coldchannel II",
+    "description": "Apply [frostbite] [effect0.status0.power_noadders] per [stygianblessing] to enemy units."
+  },
+  {
+    "id": "7885ff96-ca87-4a02-b80c-58c503f3f4c5",
+    "internalName": "SolgardStrikeFrostbitePerBlessing3",
+    "name": "Coldchannel III",
+    "description": "Apply [frostbite] [effect0.status0.power_noadders] per [stygianblessing] to enemy units."
+  },
+  {
+    "id": "87fb9df8-c3cd-4d08-9bec-88c90880d804",
+    "internalName": "TethysReduceSpellCost",
+    "name": "Conduit",
+    "description": "Damage spells cost [power][ember] on this floor."
+  },
+  {
+    "id": "ba7b86f5-b775-47fb-91c2-039d09c779e9",
+    "internalName": "TethysReduceSpellCost2",
+    "name": "Conduit II",
+    "description": "Damage spells cost [power][ember] on this floor."
+  },
+  {
+    "id": "210e1833-3cf8-4f84-ab8d-1c8a9f35e404",
+    "internalName": "TethysReduceSpellCost3",
+    "name": "Conduit III",
+    "description": "Damage spells cost [power][ember] on this floor."
+  },
+  {
+    "id": "d013a923-c1e4-44e9-9a4d-823ac872ae5b",
+    "internalName": "CourageUnitAbility",
+    "name": "Courage",
+    "description": "Gain <b>Courage</b> Ability."
+  },
+  {
+    "id": "f8032f84-d804-4b2e-ad51-679f949f5eb2",
+    "internalName": "SentientDrawOnRevenge",
+    "name": "Cultivating",
+    "description": "Draw +[power] each turn."
+  },
+  {
+    "id": "09621571-ddd8-4ee9-bf99-55c846d565bd",
+    "internalName": "SentientDrawOnRevenge2",
+    "name": "Cultivating II",
+    "description": "<b><nobr>Cultivate [effect0.upgrade.bonushp]</nobr></b>"
+  },
+  {
+    "id": "48ab11a5-012e-489a-a095-afe7bd783c83",
+    "internalName": "SentientDrawOnRevenge3",
+    "name": "Cultivating III",
+    "description": "Draw +[power] each turn."
+  },
+  {
+    "id": "baa55150-4813-436f-9d02-f997c06d81e8",
+    "internalName": "CursedDragonstaff",
+    "name": "Cursed Dragonstaff",
+    "description": "Deal [effect0.power] damage to enemy units."
+  },
+  {
+    "id": "5ed5a523-6c23-45dd-9f8d-3543a52ac6fe",
+    "internalName": "FlickerRaiseOnSlay",
+    "name": "Dark Calling",
+    "description": ""
+  },
+  {
+    "id": "3c935a9d-761d-48e9-a375-a3582a9abed5",
+    "internalName": "FlickerRaiseOnSlay2",
+    "name": "Dark Calling II",
+    "description": ""
+  },
+  {
+    "id": "24d93a75-44b0-4fbb-b030-f093ea2132fe",
+    "internalName": "FlickerRaiseOnSlay3",
+    "name": "Dark Calling III",
+    "description": ""
+  },
+  {
+    "id": "675c4ad0-e024-4ccc-afbd-34e3c5725b33",
+    "internalName": "AddFrontlineTrait",
+    "name": "Deployable",
+    "description": "This card is drawn during the deployment phase."
+  },
+  {
+    "id": "a65818fc-151a-488a-9ecb-804796bd88c3",
+    "internalName": "DipperT1_Upgrade",
+    "name": "Dipper",
+    "description": "Apply [effect0.power]% of this unit's Buff stacks to friendly units."
+  },
+  {
+    "id": "b4b6ab03-1577-4d31-8769-effb5766d841",
+    "internalName": "DipperT2_Upgrade",
+    "name": "Dipper",
+    "description": "Apply [effect0.power]% of this unit's Buff stacks to friendly units."
+  },
+  {
+    "id": "7712c5a8-2480-47f4-8336-63f88e0d8056",
+    "internalName": "DipperT3_Upgrade",
+    "name": "Dipper",
+    "description": "Apply [effect0.power]% of this unit's Buff stacks to friendly units."
+  },
+  {
+    "id": "ca5e1e1a-09c5-44c7-b626-9d9f4a2b7eb2",
+    "internalName": "SolgardRevengeDamagePerBlessing",
+    "name": "Direchannel",
+    "description": "Deal [effect0.power] damage per [stygianblessing] to the front enemy unit."
+  },
+  {
+    "id": "65112eea-9b24-4318-82f6-5647b55679e3",
+    "internalName": "SolgardRevengeDamagePerBlessing2",
+    "name": "Direchannel II",
+    "description": "Deal [effect0.power] damage per [stygianblessing] to the front enemy unit."
+  },
+  {
+    "id": "71b42d6e-5e0b-435c-8dfb-c93269415a46",
+    "internalName": "SolgardRevengeDamagePerBlessing3",
+    "name": "Direchannel III",
+    "description": "Deal [effect0.power] damage per [stygianblessing] to the front enemy unit."
+  },
+  {
+    "id": "e362c832-2bcb-4f1c-8eba-64b96fa9189d",
+    "internalName": "ClippedWingsWing1RewardUpgrade",
+    "name": "Discarded Wings",
+    "description": "+[bonusdamage][attack]. +[bonushp][health]. [ability]: Flight."
+  },
+  {
+    "id": "aa354729-d0a0-4fd0-8027-648c38e43fa5",
+    "internalName": "Dazed",
+    "name": "Disruption",
+    "description": "Friendly units enter with [dazed]."
+  },
+  {
+    "id": "7dd4b20a-3890-4afa-ab85-0eb0a67ea993",
+    "internalName": "TitanDominionSpawnUnitOnSpawn",
+    "name": "Dominating Authority",
+    "description": "Spawn a random friendly unit from your deck."
+  },
+  {
+    "id": "df655650-bc05-43ae-9a8b-01f6fd4c591d",
+    "internalName": "TitanDominionAddWeakness",
+    "name": "Dominating Control",
+    "description": "Apply [meleeweakness] [effect0.status0.power] and [spellweakness] [effect1.status0.power]."
+  },
+  {
+    "id": "aa858abe-6dd9-4235-bb7b-1b909b4c236c",
+    "internalName": "TitanDominionCorruption",
+    "name": "Dominating Power",
+    "description": "Apply [corruption] [effect0.status0.power]."
+  },
+  {
+    "id": "6e24a946-db1d-4a43-82b2-a22bdcabecbc",
+    "internalName": "SoulSavior_UnitJuice",
+    "name": "Duality",
+    "description": "Gain [duality], [rage] [status1.power], [regen] [status2.power], and [spikes] [status3.power]."
+  },
+  {
+    "id": "6bdba565-b032-416a-aa07-5f7f7fb494cc",
+    "internalName": "UnitJuice",
+    "name": "Duality",
+    "description": "Gain [duality]."
+  },
+  {
+    "id": "17b82351-e075-479b-b846-771b28e84c4a",
+    "internalName": "SoulSavior_AddWurmScaleDamage",
+    "name": "Echoslab",
+    "description": "+[paramint][attack] per [corrupt]."
+  },
+  {
+    "id": "1b2642b2-3ae9-46e6-b7cf-f0fd3c4a53f8",
+    "internalName": "AddWurmScaleDamage",
+    "name": "Echostone",
+    "description": "+[paramint][attack] per [corrupt]."
+  },
+  {
+    "id": "42f867d3-2328-4143-8a05-77851390a5eb",
+    "internalName": "EclipseChamber_Upgrade",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "394e7f68-f6a1-412a-be13-6892af0d783d",
+    "internalName": "EkkaMooncycle1_Upgrade",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "99b8bac9-c788-4560-afa5-5e5c7f447b9c",
+    "internalName": "ElectricityChamber_Upgrade",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "27cce203-81c1-4af7-863a-e8f6ddccc297",
+    "internalName": "Elle_UpgradeDraw",
+    "name": "Elle",
+    "description": "Draw +[effect0.power] next turn."
+  },
+  {
+    "id": "55649b59-9112-4ef0-96bd-0c4a902579d2",
+    "internalName": "Elle_UpgradeDrawAndEmber",
+    "name": "Elle",
+    "description": "Gain [effect0.power][ember] and draw +[effect1.power] next turn."
+  },
+  {
+    "id": "c7330afc-4395-4367-90ba-39cc067a2df4",
+    "internalName": "Elle_UpgradeEmber",
+    "name": "Elle",
+    "description": "Gain [effect0.power][ember]."
+  },
+  {
+    "id": "ae3ef3c7-d165-4418-b25e-b8d629e200dd",
+    "internalName": "SoulSavior_ReduceCost",
+    "name": "Emberslab",
+    "description": "-[costreduction][ember]."
+  },
+  {
+    "id": "413e67f5-63a0-4ccc-9763-19251392cda0",
+    "internalName": "ReduceCost",
+    "name": "Emberstone",
+    "description": "-[costreduction][ember]."
+  },
+  {
+    "id": "68d8696e-ec20-425e-b23d-8a0b9da0dfaf",
+    "internalName": "EnchantedChamber",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "e00f63c8-d631-4cb3-b3a1-a1f26679d9fd",
+    "internalName": "TalosEquipment1",
+    "name": "Enchantress",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] to friendly units on all floors permanently."
+  },
+  {
+    "id": "633e2481-a1a9-4ef3-bf2d-709651cbf40c",
+    "internalName": "TalosEquipment2",
+    "name": "Enchantress II",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] to friendly units on all floors permanently."
+  },
+  {
+    "id": "1c84bc16-db0a-49e0-ad9d-70337adc7762",
+    "internalName": "TalosEquipment3",
+    "name": "Enchantress III",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] to friendly units on all floors permanently."
+  },
+  {
+    "id": "13355cb5-a54a-4f42-9b0d-237f2bc984c8",
+    "internalName": "Railforged1Path3a",
+    "name": "Enduring Steel",
+    "description": "[forgepoints] on all floors instead grant +[upgrade.bonusdamage][attack] and [armor] [upgrade.status0.power] permanently."
+  },
+  {
+    "id": "7b7d8a04-3486-4942-9d0c-89545cf1a1ac",
+    "internalName": "Railforged1Path3b",
+    "name": "Enduring Steel II",
+    "description": "[forgepoints] on all floors instead grant +[upgrade.bonusdamage][attack] and [armor] [upgrade.status0.power] permanently."
+  },
+  {
+    "id": "e4d0407c-bc66-4ed6-8e89-427144ce51be",
+    "internalName": "Railforged1Path3c",
+    "name": "Enduring Steel III",
+    "description": "[forgepoints] on all floors instead grant +[upgrade.bonusdamage][attack] and [armor] [upgrade.status0.power] permanently."
+  },
+  {
+    "id": "1839feba-c94d-4b86-9c28-a3f8fc47842a",
+    "internalName": "ReduceCost3",
+    "name": "Entropic Energy",
+    "description": "-[costreduction][ember]."
+  },
+  {
+    "id": "24a9e79c-873a-4c49-835a-6d8c96fe70f6",
+    "internalName": "TitanEntropyUpgradeMagicPowerIfUnplayed",
+    "name": "Entropic Growth",
+    "description": "Permanently gain +[effect0.upgrade.bonusdamage] [magicpower]"
+  },
+  {
+    "id": "2f066286-dbef-449b-aa5f-b8acdcdce7aa",
+    "internalName": "TraitJuice3",
+    "name": "Entropic Stone",
+    "description": "Gain [juice3]."
+  },
+  {
+    "id": "738b4ac0-d62b-4d79-8340-e6dc154b1b5f",
+    "internalName": "LittleFadeIncreaseCostOnDeath",
+    "name": "Eternal Flame",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "5a3b4148-0c24-45cb-9ff2-5c0a19a0be7b",
+    "internalName": "LittleFadeIncreaseCostOnDeath2",
+    "name": "Eternal Flame II",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "83b1594a-96c3-4984-9dc2-73db6f193e14",
+    "internalName": "LittleFadeIncreaseCostOnDeath3",
+    "name": "Eternal Flame III",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "84f045a9-3dbe-41fe-9ba5-590dc6f68244",
+    "internalName": "RemoveConsume",
+    "name": "Eternalstone",
+    "description": "Remove [consume]."
+  },
+  {
+    "id": "d6508d2d-34df-4fe9-8859-2b3852a42f4b",
+    "internalName": "Underlegion2PropagateOnIncant1",
+    "name": "Everbloom",
+    "description": "[spawn] [effect0.power]."
+  },
+  {
+    "id": "55c944ca-0ad8-4b69-b368-a2a3e464e5ac",
+    "internalName": "Underlegion2PropagateOnIncant2",
+    "name": "Everbloom II",
+    "description": "[spawn] [effect0.power]."
+  },
+  {
+    "id": "6bcb16f7-d6d7-40af-a021-7f212a1d029a",
+    "internalName": "Underlegion2PropagateOnIncant3",
+    "name": "Everbloom III",
+    "description": "[spawn] [effect0.power]."
+  },
+  {
+    "id": "6ab69569-15d2-4902-a934-539858021760",
+    "internalName": "Underlegion1RegenOnHarvest1",
+    "name": "Executioner",
+    "description": "[troop] adds +[upgrade.bonushp][health] per stack."
+  },
+  {
+    "id": "6bf3f96e-21b0-4afa-b8e4-b4f0725e0731",
+    "internalName": "Underlegion1RegenOnHarvest2",
+    "name": "Executioner II",
+    "description": "[troop] adds +[upgrade.bonushp][health] per stack."
+  },
+  {
+    "id": "0e5c13f8-0b55-4239-bc16-9961e2900f12",
+    "internalName": "Underlegion1RegenOnHarvest3",
+    "name": "Executioner III",
+    "description": "[spawn] [effect0.status0.power]."
+  },
+  {
+    "id": "9bce2977-33ae-4712-8354-436cd827300a",
+    "internalName": "SentientDamageOnHeal",
+    "name": "Explosive",
+    "description": "Deal [effect0.power] damage to front enemy unit."
+  },
+  {
+    "id": "e00b42a8-574f-4c0d-809d-5a1325a2e0b3",
+    "internalName": "SentientDamageOnHeal2",
+    "name": "Explosive II",
+    "description": "Deal {[effect0.power]} damage to front enemy unit."
+  },
+  {
+    "id": "b93ecc14-e5d5-4120-b4d5-1c2be8692b99",
+    "internalName": "SentientDamageOnHeal3",
+    "name": "Explosive III",
+    "description": "Deal {[effect0.power]} damage to front enemy unit."
+  },
+  {
+    "id": "16e75365-ef56-4525-95c1-3937844aad49",
+    "internalName": "InscryptionEventFecundity_Upgrade",
+    "name": "Fecundity",
+    "description": "When played, add a copy of this unit to your hand. The copy loses <b>Fecundity</b> and costs +[effect0.upgrade.costreductionabs][ember]."
+  },
+  {
+    "id": "f93ac9f7-45d2-47a4-a159-a1b326bd047f",
+    "internalName": "FightClub",
+    "name": "Fight Club",
+    "description": "Grant friendly units +[bonusdamage][attack]."
+  },
+  {
+    "id": "eb4f67b9-f3ad-40db-9212-4ed647e17296",
+    "internalName": "LittleFadeBuffFriendlyOnDeath",
+    "name": "Fire Light",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack], +[effect0.upgrade.bonushp][health], and [burnout] [effect1.status0.power] to friendly units."
+  },
+  {
+    "id": "2c87b675-8681-4662-82b7-ae22b1e254d2",
+    "internalName": "LittleFadeBuffFriendlyOnDeath2",
+    "name": "Fire Light II",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack], +[effect0.upgrade.bonushp][health], and [burnout] [effect1.status0.power] to friendly units."
+  },
+  {
+    "id": "b3b74373-3afe-40fc-ae2c-8a77f5817f10",
+    "internalName": "LittleFadeBuffFriendlyOnDeath3",
+    "name": "Fire Light III",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack], +[effect0.upgrade.bonushp][health], and [burnout] [effect1.status0.power] to friendly units."
+  },
+  {
+    "id": "5faf1ab8-a8fc-41a8-a3a0-bbe1ec0c00ac",
+    "internalName": "MinorAbsolution",
+    "name": "Frailty Absolution",
+    "description": "Permanently gain [effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "af9a0b70-f2e7-477d-82c1-0595370ac817",
+    "internalName": "MinorPenance",
+    "name": "Frailty Penance",
+    "description": "Permanently gain [effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "78a2eee8-4a77-4f12-a16c-1b01803f5e95",
+    "internalName": "SoulSavior_AddReanimateLazarusLeague",
+    "name": "Frankenslab",
+    "description": "Gain [undying] [status0.power]."
+  },
+  {
+    "id": "851a21f1-ea4b-41dd-bfa3-be21d1d15d10",
+    "internalName": "AddReanimateLazarusLeague",
+    "name": "Frankenstone",
+    "description": "Gain [undying] [status0.power]."
+  },
+  {
+    "id": "0e174851-b7b9-4574-a506-f7a672ea6e5b",
+    "internalName": "SoulSavior_TraitPermafrost",
+    "name": "Freezeslab",
+    "description": "-[costreduction][ember] and gain [permafrost]."
+  },
+  {
+    "id": "e0af4fe5-75c0-4017-ae5e-5a87099aa6c5",
+    "internalName": "TraitPermafrost",
+    "name": "Freezestone",
+    "description": "-[costreduction][ember] and gain [permafrost]."
+  },
+  {
+    "id": "fd4939ce-966c-4b44-860b-7acbbd039f28",
+    "internalName": "SoulSavior_AddMultistrike",
+    "name": "Frenzyslab",
+    "description": "Gain [multistrike] [status0.power]."
+  },
+  {
+    "id": "fe8b9475-4e26-43b6-9073-d77bba555ca4",
+    "internalName": "AddMultistrike",
+    "name": "Frenzystone",
+    "description": "Gain [multistrike] [status0.power]."
+  },
+  {
+    "id": "d5dba467-f7c5-4153-bce6-3134a59f6c73",
+    "internalName": "FungalCap",
+    "name": "Fungal Tunic",
+    "description": "Gain [regen] [effect0.status0.power]."
+  },
+  {
+    "id": "fd596172-59fc-4909-b5e4-15496af350f3",
+    "internalName": "SoulSavior_AddRage",
+    "name": "Furyslab",
+    "description": "Gain [rage] [status0.power]."
+  },
+  {
+    "id": "bdbb24ab-1618-4a67-b9a2-bf0bbbb6a52f",
+    "internalName": "AddRage",
+    "name": "Furystone",
+    "description": "Gain [rage] [status0.power]."
+  },
+  {
+    "id": "38b5f240-5ad3-47f8-83ee-27dc41a31332",
+    "internalName": "GhastbudT1_Upgrade",
+    "name": "Ghastbud",
+    "description": "Gain [titanite] and -[costreduction][ember]."
+  },
+  {
+    "id": "84a02d0a-dfe0-4a45-8fdf-471f3fabec15",
+    "internalName": "GhastbudT2_Upgrade",
+    "name": "Ghastbud",
+    "description": "Gain [titanite], [endless], and -[costreduction][ember]."
+  },
+  {
+    "id": "6a51946d-de0e-40b1-928c-755fe477f92f",
+    "internalName": "GhastbudT3_Upgrade",
+    "name": "Ghastbud",
+    "description": "Gain [titanite], [damageshield] [status2.power], [endless], and -[costreduction][ember]."
+  },
+  {
+    "id": "be036cdc-6572-4ced-9bd4-5bcbcc45adff",
+    "internalName": "EggAtStart1",
+    "name": "Gildmother",
+    "description": "Summon a Gilded Egg."
+  },
+  {
+    "id": "975470a7-7107-4483-93b7-4b624b5d20d4",
+    "internalName": "EggAtStart2",
+    "name": "Gildmother II",
+    "description": "Summon a Gildeder Egg."
+  },
+  {
+    "id": "97ecad52-bdd4-432e-b454-379c0e76ac57",
+    "internalName": "EggAtStart3",
+    "name": "Gildmother III",
+    "description": "Summon a Gildedest Egg."
+  },
+  {
+    "id": "bfc8b43b-df9a-47b7-90ac-ec6937cdd97e",
+    "internalName": "SoulSavior_AddConduitLunaCoven",
+    "name": "Glimmerslab",
+    "description": "Gain [conduit] [status0.power]."
+  },
+  {
+    "id": "7ab03392-85d2-4bd8-b3cd-e1e8a563a9ae",
+    "internalName": "AddConduitLunaCoven",
+    "name": "Glimmerstone",
+    "description": "Gain [conduit] [status0.power]."
+  },
+  {
+    "id": "5a85e2f8-8197-4cc0-a4b8-02cd8ed0a20e",
+    "internalName": "PenumbraStatsOnEat",
+    "name": "Glutton",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "c37e7693-e0f7-4149-be80-7091715be579",
+    "internalName": "PenumbraStatsOnEat2",
+    "name": "Glutton II",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "bd4485de-039e-41f9-b174-9212f8fc2ca7",
+    "internalName": "PenumbraStatsOnEat3",
+    "name": "Glutton III",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "567e6ea6-513e-4985-bfad-f4dc854ee7e6",
+    "internalName": "Goldbeam1",
+    "name": "Golden Crown",
+    "description": "Gain [effect0.power][dragonshoardicon]."
+  },
+  {
+    "id": "89627143-0dc1-4a9d-aaa1-d9253c367391",
+    "internalName": "Goldbeam2",
+    "name": "Golden Crown II",
+    "description": "Gain [effect0.power][dragonshoardicon] and [effect1.power][coin]."
+  },
+  {
+    "id": "4ab70bf6-3174-41a0-aa47-0d2067974c58",
+    "internalName": "Goldbeam3",
+    "name": "Golden Crown III",
+    "description": "Gain [effect0.power][dragonshoardicon] and [effect1.power][coin]."
+  },
+  {
+    "id": "8711d515-7148-4327-98c7-900c9d54aee7",
+    "internalName": "GoldieT1_Upgrade",
+    "name": "Goldie",
+    "description": "Gain [effect1.power][coin] per [ember] cost."
+  },
+  {
+    "id": "a77396a3-dde0-4128-a11b-8105f637f388",
+    "internalName": "GoldieT2_Upgrade",
+    "name": "Goldie",
+    "description": "Gain [effect1.power][coin] per [ember] cost."
+  },
+  {
+    "id": "72e9cdb3-fa7d-4add-8288-37a72dac8c18",
+    "internalName": "GoldieT3_Upgrade",
+    "name": "Goldie",
+    "description": "Gain [effect1.power][coin] per [ember] cost."
+  },
+  {
+    "id": "570b167f-a618-4f80-b7c6-1d36c93c431d",
+    "internalName": "GorgonT1_Upgrade",
+    "name": "Gorgon",
+    "description": "+[effect0.power][capacity]. Friendly units gain +[effect1.upgrade.bonusdamage][attack] and +[effect1.upgrade.bonushp][health] "
+  },
+  {
+    "id": "b57ad439-dfcb-4e4d-bbed-aa86b4dfd81d",
+    "internalName": "GorgonT2_Upgrade",
+    "name": "Gorgon",
+    "description": "+[effect0.power][capacity]. Friendly units gain +[effect1.upgrade.bonusdamage][attack] and +[effect1.upgrade.bonushp][health]."
+  },
+  {
+    "id": "0979ca1d-8159-4f55-a446-a8b076403168",
+    "internalName": "GorgonT3_Upgrade",
+    "name": "Gorgon",
+    "description": "+[effect0.power][capacity]. Friendly units gain +[effect1.upgrade.bonusdamage][attack] and +[effect1.upgrade.bonushp][health]."
+  },
+  {
+    "id": "8d9dac47-731d-47ba-9239-560c75617699",
+    "internalName": "SoulSavior_AddAvaricePyreborne",
+    "name": "Greedslab",
+    "description": "Gain [avarice] [status0.power]."
+  },
+  {
+    "id": "7fe5b81e-15be-44cf-845a-5f7fcafba8a0",
+    "internalName": "AddAvaricePyreborne",
+    "name": "Greedstone",
+    "description": "Gain [avarice] [status0.power]."
+  },
+  {
+    "id": "131d84ef-e377-41cc-b9da-03f8fabd2e74",
+    "internalName": "GrowRoom_Upgrade",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "534b257e-c4f9-4ba5-bf9a-f30ff4fff16d",
+    "internalName": "GrumpT1_Upgrade",
+    "name": "Grump",
+    "description": "Gain +[effect0.power][health] permanently."
+  },
+  {
+    "id": "cf2f9e35-5e47-4471-8a84-9d500b5c0642",
+    "internalName": "GrumpT2_Upgrade",
+    "name": "Grump",
+    "description": "Gain +[effect0.power][attack] permanently."
+  },
+  {
+    "id": "b54971a5-86a9-470d-8a10-38b4b04040eb",
+    "internalName": "GrumpT3_Upgrade",
+    "name": "Grump",
+    "description": "Gain +[effect0.power][health] permanently."
+  },
+  {
+    "id": "18ebb1a0-4f7f-4319-a9e3-8251bbd59946",
+    "internalName": "HallOfMirrors",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "723ff87f-8aea-403b-85cd-561a15816c84",
+    "internalName": "TethysSpellWeaknessOnStrike",
+    "name": "Handheld Totem",
+    "description": "Apply [spellweakness] [effect0.status0.power]."
+  },
+  {
+    "id": "27e907d6-e3dd-411c-82cd-61a63e7b5829",
+    "internalName": "TethysSpellWeaknessOnStrike2",
+    "name": "Handheld Totem II",
+    "description": "Apply [spellweakness] [effect0.status0.power]."
+  },
+  {
+    "id": "47fd83c4-d80c-47e3-b1f1-fe25028d322c",
+    "internalName": "TethysSpellWeaknessOnStrike3",
+    "name": "Handheld Totem III",
+    "description": "Apply [spellweakness] [effect0.status0.power]."
+  },
+  {
+    "id": "948ea149-8614-4fe8-a6f7-8a0d00e0ae32",
+    "internalName": "Railforged2Roomsmith",
+    "name": "Handy",
+    "description": "Can equip [bonusequipment] additional equipment."
+  },
+  {
+    "id": "6633c31d-c702-4a2f-a6ae-8e643e8b0dae",
+    "internalName": "Railforged2Roomsmith2",
+    "name": "Handy II",
+    "description": "Can equip [bonusequipment] additional equipment."
+  },
+  {
+    "id": "aef447d6-ac1b-438a-95a1-ebc93b4ad6a6",
+    "internalName": "Railforged2Roomsmith3",
+    "name": "Handy III",
+    "description": "Can equip [bonusequipment] additional equipment."
+  },
+  {
+    "id": "80d63140-dbe0-4eaa-b84f-21f192794af2",
+    "internalName": "Underlegion1FunguyOnSlay",
+    "name": "Headsman",
+    "description": "Friendly units [propagate] [effect0.power]."
+  },
+  {
+    "id": "5800b592-019c-4a2b-8884-4c520fefd37a",
+    "internalName": "Underlegion1FunguyOnSlay2",
+    "name": "Headsman II",
+    "description": "Friendly units [propagate] [effect0.power]."
+  },
+  {
+    "id": "234ce611-e6f6-4d80-9ef1-6b8b2f409dc6",
+    "internalName": "Underlegion1FunguyOnSlay3",
+    "name": "Headsman III",
+    "description": "Friendly units [propagate] [effect0.power]."
+  },
+  {
+    "id": "e6a773ae-9e18-4d69-9b1d-f4aec905de6a",
+    "internalName": "HeartbreakerT1_Upgrade",
+    "name": "Heartbreaker",
+    "description": "Apply [fragile] to the non-boss unit that killed it."
+  },
+  {
+    "id": "df31723d-9c71-405e-ab2d-1cd1ccebccce",
+    "internalName": "HeartbreakerT2_Upgrade",
+    "name": "Heartbreaker",
+    "description": "Apply [fragile] to the non-boss unit that killed it."
+  },
+  {
+    "id": "df9cf2f5-9b4f-4c3e-8e14-18b6c37af61f",
+    "internalName": "HeartbreakerT3_Upgrade",
+    "name": "Heartbreaker",
+    "description": "Apply [fragile] to the non-boss unit that killed it."
+  },
+  {
+    "id": "e5ae372e-e631-4b20-88a1-eb3a3421b22a",
+    "internalName": "SoulSavior_BlessingBonusHealth",
+    "name": "Heartslab",
+    "description": "+[bonushp][health]."
+  },
+  {
+    "id": "32c1b067-d47d-4841-b166-1a227378a937",
+    "internalName": "BlessingBonusHealth",
+    "name": "Heartstone",
+    "description": "+[bonushp][health]."
+  },
+  {
+    "id": "9ef0eb9d-a049-485e-811f-8c1c6cfb1fab",
+    "internalName": "ArduhnIncant1",
+    "name": "Hierophant",
+    "description": "Apply [armor] [effect0.status0.power] to friendly units. <b>Silent</b> units gain +[effect1.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "2daef93f-96ba-40e3-a503-6c440b540543",
+    "internalName": "ArduhnIncant2",
+    "name": "Hierophant II",
+    "description": "Apply [armor] [effect0.status0.power] to friendly units. <b>Silent</b> units gain +[effect1.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "a37e79ab-d33a-4af8-85f1-c2558ce1d39b",
+    "internalName": "ArduhnIncant3",
+    "name": "Hierophant III",
+    "description": "Apply [armor] [effect0.status0.power] to friendly units. <b>Silent</b> units gain +[effect1.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "7329f92e-55ae-456b-9098-d275e5f7e475",
+    "internalName": "Underlegion1StatsOnRally1",
+    "name": "Hive Minder",
+    "description": "+[effect0.upgrade.bonusdamage][attack] permanently."
+  },
+  {
+    "id": "b9450c16-e2b9-454e-9759-5a891f204970",
+    "internalName": "Underlegion1StatsOnRally2",
+    "name": "Hive Minder II",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] permanently."
+  },
+  {
+    "id": "de79c220-6db7-4acd-95bf-82536497fc59",
+    "internalName": "Underlegion1StatsOnRally3",
+    "name": "Hive Minder III",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] permanently."
+  },
+  {
+    "id": "6497cd22-8c83-4b13-8578-269f4387250d",
+    "internalName": "TraitHealPyrePerEmber",
+    "name": "Holystone",
+    "description": "Heal your Pyre equal to the spell's base [ember] cost."
+  },
+  {
+    "id": "df017d45-37b8-4161-aab1-add232f06b3d",
+    "internalName": "SoulSavior_AddEndless",
+    "name": "Immortalslab",
+    "description": "Gain [endless] and -[costreduction][ember]."
+  },
+  {
+    "id": "2aade38c-4687-40ce-9507-2a9e80cb139c",
+    "internalName": "AddEndless",
+    "name": "Immortalstone",
+    "description": "Gain [endless]."
+  },
+  {
+    "id": "2c5a6dd2-3320-4d90-8fd8-af32a4f913e7",
+    "internalName": "ShardtailGainImps",
+    "name": "Imp Parade",
+    "description": "Add a <b>Queen's Impling</b> to your hand."
+  },
+  {
+    "id": "acd50cf0-3ff0-43d1-81b7-c7abc4eac9c7",
+    "internalName": "ShardtailGainImps2",
+    "name": "Imp Parade II",
+    "description": "Add a <b>Fledgling Imp</b> to your hand."
+  },
+  {
+    "id": "edbe43ea-fb4e-4690-8999-4bc666f421f5",
+    "internalName": "ShardtailGainImps3",
+    "name": "Imp Parade III",
+    "description": "Imp units cost [power][ember] on this floor."
+  },
+  {
+    "id": "8bf00bfe-347c-41c6-8ce8-a6f998e2393c",
+    "internalName": "ShardtailSacrificeImps",
+    "name": "Imperialist",
+    "description": ""
+  },
+  {
+    "id": "6bb263bd-22f5-4893-bc13-6624188e96e8",
+    "internalName": "ShardtailSacrificeImps2",
+    "name": "Imperialist II",
+    "description": ""
+  },
+  {
+    "id": "dd997c0f-f913-451f-8011-1f5dd6fd9a54",
+    "internalName": "ShardtailSacrificeImps3",
+    "name": "Imperialist III",
+    "description": ""
+  },
+  {
+    "id": "2dbddc69-8926-46ce-8128-3d84be0e5da4",
+    "internalName": "ImprisonedZephyr",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "f0dc101f-2dc7-4d56-87a3-0079473c9da3",
+    "internalName": "AddFrontlineTrait_Upgraded",
+    "name": "Improved Deployable",
+    "description": "This card is drawn during the deployment phase."
+  },
+  {
+    "id": "118977af-2756-44ff-aa49-ac31ef21fabc",
+    "internalName": "InfectoryEffect_Upgrade",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "96547940-8feb-4f73-b147-c763a64161c2",
+    "internalName": "InfernoRoom",
+    "name": "Inferno Room",
+    "description": "Deal [roommodifier0.effect0.power] damage to all units at the start of combat."
+  },
+  {
+    "id": "e56c19ec-01ab-4976-8d5a-874642b1f6de",
+    "internalName": "Infusion_Armor",
+    "name": "",
+    "description": "Apply [armor] [effect0.status0.power]."
+  },
+  {
+    "id": "324a4817-da8b-4194-9d75-706e2914ac27",
+    "internalName": "Infusion_Rage",
+    "name": "",
+    "description": "Apply [rage] [effect0.status0.power]."
+  },
+  {
+    "id": "b6d7bf37-722c-4016-9416-d83769720d87",
+    "internalName": "Infusion_Spikes",
+    "name": "",
+    "description": "Apply [spikes] [effect0.status0.power]."
+  },
+  {
+    "id": "1e17c118-2f0d-4bd6-b1c7-a49efc591698",
+    "internalName": "LazarusLeagueChampDevour1",
+    "name": "It Hungers",
+    "description": ""
+  },
+  {
+    "id": "b065fcfe-ae7c-4fb1-9aa3-7d7ee74bf99b",
+    "internalName": "LazarusLeagueChampDevour2",
+    "name": "It Hungers II",
+    "description": ""
+  },
+  {
+    "id": "aaf1f5d2-69d2-4e8b-b023-52aaa7947400",
+    "internalName": "LazarusLeagueChampDevour3",
+    "name": "It Hungers III",
+    "description": ""
+  },
+  {
+    "id": "c1b74fb8-12ae-48e5-8a6d-cdd51c9f2f49",
+    "internalName": "KarmaT1_Upgrade",
+    "name": "Karma",
+    "description": "Deal damage to the attacker equal to [attack] and gain [malaise] [effect1.status0.power]."
+  },
+  {
+    "id": "29be621e-6cd1-4d54-bd49-a4d12d7a0bda",
+    "internalName": "KarmaT2_Upgrade",
+    "name": "Karma",
+    "description": "Deal damage to the attacker equal to [attack] and gain [malaise] [effect1.status0.power]."
+  },
+  {
+    "id": "1ecd6523-665c-4821-b537-6a9d3179d60f",
+    "internalName": "KarmaT3_Upgrade",
+    "name": "Karma",
+    "description": "Deal damage to the attacker equal to [attack] and gain [malaise] [effect1.status0.power]."
+  },
+  {
+    "id": "f43e7cdb-fa8d-4760-88bf-c6f34f72d918",
+    "internalName": "TraitRetain",
+    "name": "Keepstone",
+    "description": "Gain [retain]."
+  },
+  {
+    "id": "8a57e738-1c69-4f4a-9923-c1a87f4d384d",
+    "internalName": "AttackPerGold1",
+    "name": "Lady Avarice",
+    "description": "Grant [avarice] [effect0.status0.power]."
+  },
+  {
+    "id": "4c556357-3e7c-485a-be75-f73af843a706",
+    "internalName": "AttackPerGold2",
+    "name": "Lady Avarice II",
+    "description": "Grant [avarice] [effect0.status0.power]."
+  },
+  {
+    "id": "3b76d3a9-c3c4-4f00-aec9-981724d5c7df",
+    "internalName": "AttackPerGold3",
+    "name": "Lady Avarice III",
+    "description": "Grant [avarice] [effect0.status0.power]."
+  },
+  {
+    "id": "ae51767f-91a4-436f-a1da-e46828ca2214",
+    "internalName": "LambT1_Upgrade",
+    "name": "Lamb",
+    "description": "Draw +[effect0.power] next turn."
+  },
+  {
+    "id": "96741215-df62-4d77-9acd-068658187e8e",
+    "internalName": "LambT2_Upgrade",
+    "name": "Lamb",
+    "description": "Draw +[effect0.power] next turn and apply -[effect0.upgrade.costreduction][ember]."
+  },
+  {
+    "id": "9fb01d15-ee6f-4e71-922d-aa9e9598df01",
+    "internalName": "LambT3_Upgrade",
+    "name": "Lamb",
+    "description": "Draw +[effect0.power] next turn and apply -[effect0.upgrade.costreduction][ember]."
+  },
+  {
+    "id": "1b544bea-60c9-41ec-84eb-a015a1ffeed9",
+    "internalName": "SoulSavior_MakeBigger",
+    "name": "Largeslab",
+    "description": "<nobr>+[bonussize][capacity]</nobr>, +[bonusdamage][attack], +[bonushp][health]."
+  },
+  {
+    "id": "64500555-8a22-4328-bbc8-3220b2d17293",
+    "internalName": "MakeBigger",
+    "name": "Largestone",
+    "description": "<nobr>+[bonussize][capacity]</nobr>, +[bonusdamage][attack], +[bonushp][health]."
+  },
+  {
+    "id": "ae4e622c-9a6c-4498-a5a8-5c187018984b",
+    "internalName": "LazarusLeagueChampGraftBuff1",
+    "name": "Learning Limb",
+    "description": "The attached equipment gains [effect0.upgrade.bonusdamage][attack] permanently."
+  },
+  {
+    "id": "0d0b2e6d-da55-4f4c-bf81-3069b78e982d",
+    "internalName": "LazarusLeagueChampGraftBuff2",
+    "name": "Learning Limb II",
+    "description": "The attached equipment gains [effect0.upgrade.bonusdamage][attack] permanently."
+  },
+  {
+    "id": "35b53ee7-3c23-41c8-9244-fac560a5478d",
+    "internalName": "LazarusLeagueChampGraftBuff3",
+    "name": "Learning Limb III",
+    "description": "The attached equipment gains [effect0.upgrade.bonusdamage][attack] permanently."
+  },
+  {
+    "id": "fb0e2685-851e-4ce8-82c7-01e1e4d745b4",
+    "internalName": "LittleFadeAttackDmgOnDeath",
+    "name": "Light in Darkness",
+    "description": "Deal damage to each enemy unit equal to its [attack]."
+  },
+  {
+    "id": "7d35fa63-4048-4b94-9540-e8fb0dbf6e51",
+    "internalName": "LittleFadeAttackDmgOnDeath2",
+    "name": "Light in Darkness II",
+    "description": "Deal damage to each enemy unit equal to [effect0.power]x its [attack]."
+  },
+  {
+    "id": "0fa013a9-cc45-4954-b510-171cb96e250b",
+    "internalName": "LittleFadeAttackDmgOnDeath3",
+    "name": "Light in Darkness III",
+    "description": "Deal damage to each enemy unit equal to [effect0.power]x its [attack]."
+  },
+  {
+    "id": "08749cab-1cdb-451b-9164-b60be12c4b52",
+    "internalName": "LittleFadePermanentSpikes",
+    "name": "Little Icarus",
+    "description": "Gain +[effect0.upgrade.bonusdamage][attack] and [spikes] [effect0.upgrade.status0.power] permanently."
+  },
+  {
+    "id": "0ccb5d0a-7bb9-4843-9139-8dd0b784d4c2",
+    "internalName": "LittleFadePermanentSpikes2",
+    "name": "Little Icarus II",
+    "description": "Gain +[effect0.upgrade.bonusdamage][attack] and [spikes] [effect0.upgrade.status0.power] permanently."
+  },
+  {
+    "id": "0d8186aa-0906-46d9-a41c-cfee1f997c5c",
+    "internalName": "LittleFadePermanentSpikes3",
+    "name": "Little Icarus III",
+    "description": "Gain +[effect0.upgrade.bonusdamage][attack] and [spikes] [effect0.upgrade.status0.power] permanently."
+  },
+  {
+    "id": "97199a36-afd1-4f1b-9fdc-d7cdacb970a3",
+    "internalName": "LazarusLeagueChampEquipmentBuff1",
+    "name": "Living Armory",
+    "description": "Apply +[effect0.power][attack] to friendly units."
+  },
+  {
+    "id": "1de16831-460d-44ad-95e3-784f09785b07",
+    "internalName": "LazarusLeagueChampEquipmentBuff2",
+    "name": "Living Armory II",
+    "description": "Apply +[effect0.power][attack] to friendly units."
+  },
+  {
+    "id": "c6ecb56b-d757-47c3-89dc-216d86dad95b",
+    "internalName": "LazarusLeagueChampEquipmentBuff3",
+    "name": "Living Armory III",
+    "description": "Apply +[effect0.power][attack] to friendly units."
+  },
+  {
+    "id": "9ce2b9ae-a4ba-4baa-a98a-1ab182b1982c",
+    "internalName": "Loamcoat_Upgrade",
+    "name": "Loamcoat",
+    "description": "Gain [regen] [effect0.status0.power]. [propagate] [effect1.power]."
+  },
+  {
+    "id": "674d8fc6-81b8-4f3a-b0c1-0392df7f0ced",
+    "internalName": "LunaCyclestaff_EquipUpgrade",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "fa9ed15d-d75b-4272-ae9f-d9346090235a",
+    "internalName": "LunaCyclestaff_Upgrade",
+    "name": "",
+    "description": "This equipment gains +[effect0.upgrade.bonusdamage][attack] permanently."
+  },
+  {
+    "id": "a31e7e22-8e59-4f0c-83f8-6a208d5515c5",
+    "internalName": "EkkaMooncycle1",
+    "name": "Lunar Steward",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] to friendly units."
+  },
+  {
+    "id": "cc8c8255-a90b-4b6c-a3fe-9c151c47a556",
+    "internalName": "EkkaMooncycle2",
+    "name": "Lunar Steward II",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] to friendly units."
+  },
+  {
+    "id": "5d29dd75-f8d8-4f85-beef-7ae274a5831b",
+    "internalName": "EkkaMooncycle3",
+    "name": "Lunar Steward III",
+    "description": "Apply +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] to friendly units."
+  },
+  {
+    "id": "a882dec1-68b6-4e10-b6bd-2388b4450468",
+    "internalName": "LazarusLeagueChampIncant1",
+    "name": "Mad Scientist",
+    "description": "Apply [unstable] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "714951f8-dc2f-4032-9591-68b4fd67ff74",
+    "internalName": "LazarusLeagueChampIncant2",
+    "name": "Mad Scientist II",
+    "description": "Apply [unstable] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "e40a9462-fbb1-4d30-851b-41c832c0d065",
+    "internalName": "LazarusLeagueChampIncant3",
+    "name": "Mad Scientist III",
+    "description": "Apply [unstable] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "1898aed4-acb7-4e8e-81a0-7744cb7a77f7",
+    "internalName": "Underlegion2Ability1",
+    "name": "Maneater",
+    "description": ""
+  },
+  {
+    "id": "de684106-43fd-42b4-8c41-cd0e19ace465",
+    "internalName": "Underlegion2Ability2",
+    "name": "Maneater II",
+    "description": ""
+  },
+  {
+    "id": "3630a4b3-4506-40d2-bd71-53b66e088ed4",
+    "internalName": "Underlegion2Ability3",
+    "name": "Maneater III",
+    "description": ""
+  },
+  {
+    "id": "af8b6bc8-3c05-4892-9941-f72b3a2deb67",
+    "internalName": "ManiacT1_Upgrade",
+    "name": "Maniac",
+    "description": "Advance and gain [pyregel] [effect2.status0.power]. Friendly units gain [burst] [effect1.status0.power]."
+  },
+  {
+    "id": "f58855d5-e0f8-4f82-b468-4b249a6d10a2",
+    "internalName": "ManiacT2_Upgrade",
+    "name": "Maniac",
+    "description": "Advance and gain [pyregel] [effect2.status0.power]. Friendly units gain [burst] [effect1.status0.power]."
+  },
+  {
+    "id": "1524aa6c-b853-4bf7-bdee-2b7fa5b96373",
+    "internalName": "ManiacT3_Upgrade",
+    "name": "Maniac",
+    "description": "Advance and gain [pyregel] [effect3.status0.power]. Friendly units gain [burst] [effect1.status0.power] and +[effect2.power][attack]."
+  },
+  {
+    "id": "02b3dfc5-272e-4a4a-bbfc-2ad2077ce165",
+    "internalName": "InscryptionEventManyLives_Upgrade",
+    "name": "Many Lives",
+    "description": "[undying] [status0.power]."
+  },
+  {
+    "id": "c78129e5-81bb-4c50-84d5-c64773752f53",
+    "internalName": "MeanmugT1_Upgrade",
+    "name": "Meanmug",
+    "description": "Gain [avarice] [status0.power]."
+  },
+  {
+    "id": "901cf9c5-1c62-4c09-b7c7-53cdeb6a98ff",
+    "internalName": "MeanmugT2_Upgrade",
+    "name": "Meanmug",
+    "description": "Gain [avarice] [effect0.power] permanently."
+  },
+  {
+    "id": "94356a0d-fcb6-4a38-baf8-804112632b91",
+    "internalName": "MeanmugT3_Upgrade",
+    "name": "Meanmug",
+    "description": "For every [effect0.power][coin] spent, gain +[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "7a4edb1a-15a6-4e7e-b666-854336bc4e32",
+    "internalName": "Railforged2Metalworker",
+    "name": "Metalworker",
+    "description": "Apply [refined] [effect0.upgrade.trait0.power] to <b>Scrap Metal</b> cards in hand."
+  },
+  {
+    "id": "e16764d8-51c2-4cea-8dab-fde85cb2041f",
+    "internalName": "Railforged2Metalworker2",
+    "name": "Metalworker II",
+    "description": "Add [effect0.secondarypower] <b>Scrap Metal</b> cards to your hand."
+  },
+  {
+    "id": "11387c2a-a140-4110-997e-8966c8f3f2c4",
+    "internalName": "Railforged2Metalworker3",
+    "name": "Metalworker III",
+    "description": "[smelt] yields are doubled on this floor."
+  },
+  {
+    "id": "fd690e83-9462-450c-a229-7b5727def8ec",
+    "internalName": "MetamindT1_Upgrade",
+    "name": "Metamind",
+    "description": "Gain [effect0.power] upgrade slot."
+  },
+  {
+    "id": "78868494-e88e-4534-8de9-08ee0ebda39a",
+    "internalName": "MetamindT2_Upgrade",
+    "name": "Metamind",
+    "description": "Gain [effect0.power] upgrade slots."
+  },
+  {
+    "id": "1c381e88-e74e-42ed-a1a1-00f1acf6cf1c",
+    "internalName": "MetamindT3_Upgrade",
+    "name": "Metamind",
+    "description": "Gain [effect0.power] upgrade slots."
+  },
+  {
+    "id": "156fba65-b07b-4661-bcfb-9271fb49dc69",
+    "internalName": "MitosisCapUpgrade",
+    "name": "",
+    "description": "Gain a permanent copy of this unit. Cannot be equipped to Champion or Cardless units."
+  },
+  {
+    "id": "cc3e844d-3875-443a-89d8-c752c7289ab2",
+    "internalName": "MollisT1_Upgrade",
+    "name": "Mollis",
+    "description": "Gain [juice3]."
+  },
+  {
+    "id": "d6e8adc0-6db7-46ce-9984-e53f113fa5e9",
+    "internalName": "MollisT2_Upgrade",
+    "name": "Mollis",
+    "description": "Gain [juice3]. Apply [frostbite] [trigger0.effect0.status0.power] to enemy units hit and [armor] [trigger0.effect1.status0.power] to friendly units hit."
+  },
+  {
+    "id": "a2fbf5f4-ac4f-41d2-bf04-69b251d7dbe8",
+    "internalName": "MollisT3_Upgrade",
+    "name": "Mollis",
+    "description": "Gain [juice4]. Apply [frostbite] [trigger0.effect0.status0.power] to enemy units hit and [armor] [trigger0.effect1.status0.power] to friendly units hit."
+  },
+  {
+    "id": "52fcb0d7-2a46-44ef-8ea6-7cafa44b25df",
+    "internalName": "PenumbraIncreaseStatsCapacity",
+    "name": "Monstrous",
+    "description": ""
+  },
+  {
+    "id": "208f3fb4-72cc-4eda-b970-fb5b5cd7b194",
+    "internalName": "PenumbraIncreaseStatsCapacity2",
+    "name": "Monstrous II",
+    "description": ""
+  },
+  {
+    "id": "6e0b7f50-ed86-4658-bad4-c353421f5444",
+    "internalName": "PenumbraIncreaseStatsCapacity3",
+    "name": "Monstrous III",
+    "description": ""
+  },
+  {
+    "id": "78e13e0a-81b8-418c-86d1-14f525d94877",
+    "internalName": "MoonlitGlaive_upgrade",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "0c41fb6e-6bc5-46ed-8b7d-51aa8a01c51c",
+    "internalName": "SoulSavior_AddRegenUnderlegion",
+    "name": "Mossyslab",
+    "description": "Gain +[bonushp][health] and [regen] [status0.power]."
+  },
+  {
+    "id": "7be7b3c4-731b-4b76-9b97-2bbc69ebd9a7",
+    "internalName": "AddRegenUnderlegion",
+    "name": "Mossystone",
+    "description": "Gain +[bonushp][health] and [regen] [status0.power]."
+  },
+  {
+    "id": "5364e378-3dbb-43c3-8c9b-ff305ef779f5",
+    "internalName": "MushyRoom_Upgrade",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "60196c31-19d6-4c91-a8ad-92455dcc3dc3",
+    "internalName": "ArduhnMoonshade1",
+    "name": "Mystic Hammer",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "8306e564-9370-4b35-9806-36534fc6f582",
+    "internalName": "ArduhnMoonshade2",
+    "name": "Mystic Hammer II",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "1fc9d605-77cf-4430-8d50-463fb8f74469",
+    "internalName": "ArduhnMoonshade3",
+    "name": "Mystic Hammer III",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "a0229e77-8a5d-4326-8308-ae9ae32af1bb",
+    "internalName": "OldGrowth_Upgrade",
+    "name": "",
+    "description": "Gain [effect0.power] max health."
+  },
+  {
+    "id": "e8b29eaa-f8d8-4b1b-aacc-3e03a8337594",
+    "internalName": "Lavamancer",
+    "name": "Overlord",
+    "description": "+[effect0.upgrade.bonusdamage][attack] permanently."
+  },
+  {
+    "id": "2eedeae6-a10c-4352-84a4-f17133cbf19b",
+    "internalName": "Lavamancer2",
+    "name": "Overlord II",
+    "description": "+[effect0.upgrade.bonusdamage][attack] permanently."
+  },
+  {
+    "id": "ffe6b010-cf20-45b0-9925-f8be5eb44830",
+    "internalName": "Lavamancer3",
+    "name": "Overlord III",
+    "description": "+[effect0.upgrade.bonusdamage][attack] permanently."
+  },
+  {
+    "id": "d0e6ffa9-05dd-4056-83f4-f2ba7dc63c23",
+    "internalName": "DragonhoardCombatend1",
+    "name": "Oversized Greed",
+    "description": "Gain [effect0.power][dragonshoardicon]"
+  },
+  {
+    "id": "d221ecd1-3c20-46f4-865c-67ad92264447",
+    "internalName": "DragonhoardCombatend2",
+    "name": "Oversized Greed II",
+    "description": "Gain [effect0.power][dragonshoardicon]"
+  },
+  {
+    "id": "958224a3-3396-4e77-aa8f-39043c7dea53",
+    "internalName": "DragonhoardCombatend3",
+    "name": "Oversized Greed III",
+    "description": "Gain [effect0.power][dragonshoardicon]"
+  },
+  {
+    "id": "30b0715b-f452-4767-a8b5-dcfd69bf2f1f",
+    "internalName": "PenitentShiftGainWeakness",
+    "name": "",
+    "description": "Gain [meleeweakness] [effect0.status0.power]."
+  },
+  {
+    "id": "6e19805d-3286-4d20-a5ad-6f753c94dc55",
+    "internalName": "PenitentShiftTakeDamage",
+    "name": "",
+    "description": "Take [effect0.power] damage."
+  },
+  {
+    "id": "758e36b8-0ac5-4bf8-81c1-4b56b2b04451",
+    "internalName": "SoulSavior_Powerstone",
+    "name": "Powerslab",
+    "description": "+[bonusdamage] [magicpower]."
+  },
+  {
+    "id": "571cd1d6-6959-48ae-831d-86f07de8329e",
+    "internalName": "Powerstone",
+    "name": "Powerstone",
+    "description": "+[bonusdamage] [magicpower]."
+  },
+  {
+    "id": "7f7a9349-f708-45b3-bfe6-202316e9a612",
+    "internalName": "WyldentenQuickAndDamage",
+    "name": "Predator",
+    "description": "Grant [quick]."
+  },
+  {
+    "id": "35030105-93bd-470b-95b8-63cda41a7bb5",
+    "internalName": "WyldentenQuickAndDamage2",
+    "name": "Predator II",
+    "description": "Grant [quick]."
+  },
+  {
+    "id": "6084cb44-6002-4fe1-bcb2-14805ed08725",
+    "internalName": "WyldentenQuickAndDamage3",
+    "name": "Predator III",
+    "description": "Grant [quick]."
+  },
+  {
+    "id": "485aed5b-ae7e-4a81-9980-44f2c782b387",
+    "internalName": "PurifyingFlameUpgrade",
+    "name": "Purified Essence",
+    "description": "+[bonusdamage][attack] and +[bonushp][health]."
+  },
+  {
+    "id": "4f13682e-4612-4754-9c36-e1539daec4f8",
+    "internalName": "Pyremaniac1",
+    "name": "Pyremaniac",
+    "description": "When a unit gains [pyregel], it gains +[status0.power] stacks."
+  },
+  {
+    "id": "558d88f0-52dd-4cae-ba90-da9e1381ff5f",
+    "internalName": "Pyremaniac2",
+    "name": "Pyremaniac II",
+    "description": "When a unit gains [pyregel], it gains +[status0.power] stacks."
+  },
+  {
+    "id": "8558f9db-1ca2-4f3a-8312-c94b4e6de592",
+    "internalName": "Pyremaniac3",
+    "name": "Pyremaniac III",
+    "description": "When a unit gains [pyregel], it gains +[status0.power] stacks."
+  },
+  {
+    "id": "82eb800a-d24f-4810-9e8d-9d7dc38b4281",
+    "internalName": "Railforged1Path2a",
+    "name": "Pyresmith",
+    "description": "Your Pyre permanently gains +[effect0.power][attack] and +[effect1.power][pyrehealth]."
+  },
+  {
+    "id": "22634378-cd0a-4668-85a3-eb2f99c0add6",
+    "internalName": "Railforged1Path2b",
+    "name": "Pyresmith II",
+    "description": "Your Pyre permanently gains +[effect0.power][attack] and +[effect1.power][pyrehealth]."
+  },
+  {
+    "id": "4ee13cfb-78bc-4ff1-94cc-8c06c616a249",
+    "internalName": "Railforged1Path2c",
+    "name": "Pyresmith III",
+    "description": "Your Pyre permanently gains +[effect0.power][attack] and +[effect1.power][pyrehealth]."
+  },
+  {
+    "id": "29645a63-f588-467f-ab02-08bdaec9c68f",
+    "internalName": "EventCard_HephsHammer_Equipment",
+    "name": "Railforge Hammer",
+    "description": "+[effect0.power][capacity]."
+  },
+  {
+    "id": "c9297670-013c-4054-a2a4-888830dd51b3",
+    "internalName": "ReanimationLab_Upgrade",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "dd33a154-3959-4448-9a77-924c39e7504f",
+    "internalName": "LazarusLeagueChampEquipAllyReanimate1",
+    "name": "Reanimator",
+    "description": "Gain [undying] [effect0.status0.power] and [unstable] [effect1.status0.power]."
+  },
+  {
+    "id": "00e86788-fcf3-47c2-b9be-d3c874d77cd4",
+    "internalName": "LazarusLeagueChampEquipAllyReanimate2",
+    "name": "Reanimator II",
+    "description": "Gain [undying] [effect0.status0.power] and [unstable] [effect1.status0.power]."
+  },
+  {
+    "id": "b4437d7a-d70b-43be-a145-83f825d5a8df",
+    "internalName": "LazarusLeagueChampEquipAllyReanimate3",
+    "name": "Reanimator III",
+    "description": "Gain [undying] [effect0.status0.power] and [unstable] [effect1.status0.power]."
+  },
+  {
+    "id": "96f93f28-0d3c-4b62-aabc-f7de6b655995",
+    "internalName": "HornbreakerAttackOnKill",
+    "name": "Reaper",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "86d92229-18f2-4644-8d01-08e195de9253",
+    "internalName": "HornbreakerAttackOnKill2",
+    "name": "Reaper II",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "0bc77389-97b7-4073-b00e-111293e706a4",
+    "internalName": "HornbreakerAttackOnKill3",
+    "name": "Reaper III",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "6bf9552b-c6d8-43b9-ad85-4e596bed591d",
+    "internalName": "CultOfTheLambRedCrownUpgrade",
+    "name": "Red Crown",
+    "description": "Equip a random equipment."
+  },
+  {
+    "id": "296f0582-b107-45cd-9308-eaaea57cd8e2",
+    "internalName": "RedHotT1_Upgrade",
+    "name": "Red Hot",
+    "description": "Gain [explosive] and +[bonusdamage] [magicpower]."
+  },
+  {
+    "id": "0e0a1309-a766-4678-97eb-3eaeb753542c",
+    "internalName": "RedHotT2_Upgrade",
+    "name": "Red Hot",
+    "description": "Apply -[effect0.upgrade.costreduction][ember] to a random card."
+  },
+  {
+    "id": "b96e63c6-2006-4c62-a096-099760f02696",
+    "internalName": "RedHotT3_Upgrade",
+    "name": "Red Hot",
+    "description": "Apply -[effect0.upgrade.costreduction][ember] to a random card."
+  },
+  {
+    "id": "1f0a08f2-ab63-442e-a089-a1063bf7e7aa",
+    "internalName": "EnhanceAttackOnConsume",
+    "name": "Resin Block",
+    "description": "+[bonusdamage][attack]."
+  },
+  {
+    "id": "a38b0a04-ba6f-4cd0-a5d1-b46635027488",
+    "internalName": "ResinBlades",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "44c23e85-cc98-49ca-a54c-92b1aae3a367",
+    "internalName": "ShardtailRallyBuff",
+    "name": "Royalty",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "0ee32709-3e94-4447-98ad-a810c48bbe84",
+    "internalName": "ShardtailRallyBuff2",
+    "name": "Royalty II",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "01b23394-aaa3-4d39-8b1b-b5c279865208",
+    "internalName": "ShardtailRallyBuff3",
+    "name": "Royalty III",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "331a1a33-6b36-4494-8a10-6a47357fdce3",
+    "internalName": "SoulSavior_AddIncantArmor",
+    "name": "Runeslab",
+    "description": "Gain [armor] [effect0.status0.power]."
+  },
+  {
+    "id": "f0def9ab-cd9e-4d7d-a57c-7a7aecbbf3b7",
+    "internalName": "AddIncantArmor",
+    "name": "Runestone",
+    "description": "Gain [armor] [effect0.status0.power]."
+  },
+  {
+    "id": "e3b37138-8f47-4cd0-a52c-44494f65b369",
+    "internalName": "SacrificialChamber",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "124ac126-07f1-4c3c-987a-fed9c8231cee",
+    "internalName": "SalvageMachine_Upgrade",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "876dd27c-6dcb-4643-a660-7ca21aadb7ae",
+    "internalName": "SargeT1_Upgrade",
+    "name": "Sarge",
+    "description": "Gain [effect1.power] upgrade slot and +[effect0.power][health] permanently."
+  },
+  {
+    "id": "03024aa6-b584-4c57-b406-b1e317678587",
+    "internalName": "SargeT2_Upgrade",
+    "name": "Sarge",
+    "description": "Gain [effect1.power] upgrade slots and +[effect0.power][health] permanently."
+  },
+  {
+    "id": "ca191313-eb97-47fa-b85c-61305096fb36",
+    "internalName": "SargeT3_Upgrade",
+    "name": "Sarge",
+    "description": "Gain [effect1.power] upgrade slots and +[effect0.power][health] permanently."
+  },
+  {
+    "id": "e1d5efa3-b3d0-41af-aed7-d3218f364207",
+    "internalName": "RevengeRageAbove50PrecentLifestealBelow50Percent",
+    "name": "Savage Heart",
+    "description": "Permanently gain [rage] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "c87050f8-46f8-453b-99c1-de97d6070922",
+    "internalName": "TitanSkin5",
+    "name": "Savage Skin",
+    "description": "[titanskin] [status0.power]."
+  },
+  {
+    "id": "ea3192c8-1973-4f0c-b25a-9793b2a64c82",
+    "internalName": "UnitUpgradeTitanSavageryAtkPerHP",
+    "name": "Savage Spirit",
+    "description": "Gain [roommodifier0.power][attack] for every missing [roommodifier0.secondarypower][health]."
+  },
+  {
+    "id": "11d1a95f-37b4-49f6-ad40-f6d974df8ac6",
+    "internalName": "SavantaT1_Upgrade",
+    "name": "Savanta",
+    "description": "Apply 0[ember]. Take [pyrehealth] damage equal to the base cost."
+  },
+  {
+    "id": "c111da90-6772-4566-b60e-78ab860acb70",
+    "internalName": "SavantaT2_Upgrade",
+    "name": "Savanta",
+    "description": "Apply 0[ember]. Take [pyrehealth] damage equal to the base cost -[trigger0.effect0.power][ember]."
+  },
+  {
+    "id": "73dcf82b-e43d-4fd8-a18a-59b43fba1ba8",
+    "internalName": "SavantaT3_Upgrade",
+    "name": "Savanta",
+    "description": "Apply 0[ember]. Take [pyrehealth] damage equal to the base cost -[trigger0.effect0.power][ember]. Spellchain."
+  },
+  {
+    "id": "f6418fc7-08cf-410c-b593-ccf1b512820d",
+    "internalName": "FelSummonBuff1",
+    "name": "Savior",
+    "description": ""
+  },
+  {
+    "id": "76fc3780-7b3d-408c-ab87-1044da08dba3",
+    "internalName": "FelSummonBuff2",
+    "name": "Savior II",
+    "description": ""
+  },
+  {
+    "id": "f51716cd-6e42-4bf5-aee1-a73219d1cf60",
+    "internalName": "FelSummonBuff3",
+    "name": "Savior III",
+    "description": ""
+  },
+  {
+    "id": "91fb7836-5e14-49c8-ac59-ea953342403f",
+    "internalName": "SoulSavior_TraitInherentSpellReduceCost",
+    "name": "Seekslab",
+    "description": "-[costreduction][ember] and gain [inherent]."
+  },
+  {
+    "id": "62ea77cc-4f97-476f-9ccc-a23e28bc788d",
+    "internalName": "TraitInherentSpellReduceCost",
+    "name": "Seekstone",
+    "description": "-[costreduction][ember] and gain [inherent]."
+  },
+  {
+    "id": "f27befed-61a4-4c83-af66-698e5d0a076c",
+    "internalName": "ShieldofWyngh",
+    "name": "Shield of Wyngh",
+    "description": "Deal damage to the attacker equal to this unit's [health]."
+  },
+  {
+    "id": "318c95c2-80a5-43aa-9d22-c89549b2dd3e",
+    "internalName": "SoulSavior_AddDamageShield",
+    "name": "Shieldslab",
+    "description": "Gain [damageshield] [status0.power]."
+  },
+  {
+    "id": "6abbc48c-daba-4292-a1c1-38d98d8b86ad",
+    "internalName": "AddDamageShield3",
+    "name": "Shieldstone",
+    "description": "Gain [damageshield] [status0.power]."
+  },
+  {
+    "id": "3904f750-aff2-4a58-9b7f-8c1eed1eb755",
+    "internalName": "EkkaMagicPowerMoonAbility1",
+    "name": "Silver Empress",
+    "description": "+[effect0.upgrade.status0.power] [conduit]."
+  },
+  {
+    "id": "3af916f7-d2c1-436f-a404-e9bd35fa8dbc",
+    "internalName": "EkkaMagicPowerMoonAbility2",
+    "name": "Silver Empress II",
+    "description": "+[effect0.upgrade.status0.power] [conduit]."
+  },
+  {
+    "id": "736d05f7-5984-4a2b-bd6e-675ebdd04e80",
+    "internalName": "EkkaMagicPowerMoonAbility3",
+    "name": "Silver Empress III",
+    "description": "+[effect0.upgrade.status0.power] [conduit]."
+  },
+  {
+    "id": "0c025567-26a8-4dae-8dca-5d49cef0e291",
+    "internalName": "SilverStrike_Moonlit_Upgrade",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "2442caa3-3612-414e-b481-18f50f776f55",
+    "internalName": "SlaycyT1_OnEquip_Upgrade",
+    "name": "Slacy",
+    "description": ""
+  },
+  {
+    "id": "1aa9d101-ab6a-42f3-9bb1-cb98106adcf8",
+    "internalName": "SlaycyT1_Upgrade",
+    "name": "Slacy",
+    "description": "The attached equipment gains +[effect0.power][attack] permanently."
+  },
+  {
+    "id": "104aa00a-7013-4d41-b042-fdcd6c6153ed",
+    "internalName": "SlaycyT2_OnEquip_Upgrade",
+    "name": "Slacy",
+    "description": ""
+  },
+  {
+    "id": "5b0d108d-5ccb-48f8-be53-2a823eef46d1",
+    "internalName": "SlaycyT3_OnEquip_Upgrade",
+    "name": "Slacy",
+    "description": ""
+  },
+  {
+    "id": "3518df15-237e-42da-a2fb-642f3b873040",
+    "internalName": "SlaycyT2_Upgrade",
+    "name": "Slacy II",
+    "description": "The attached equipment gains +[effect0.upgrade.bonusdamage][attack] and [armor] [effect0.upgrade.status0.power] permanently."
+  },
+  {
+    "id": "3f66f559-12e2-4198-9dc0-26eed0eade8d",
+    "internalName": "SlaycyT3_Upgrade",
+    "name": "Slacy III",
+    "description": "The attached equipment gains +[effect0.upgrade.bonusdamage][attack] and [armor] [effect0.upgrade.status0.power] permanently."
+  },
+  {
+    "id": "3bc81fb0-3729-47cc-bfff-0c38f7a2b0aa",
+    "internalName": "SoulSavior_MakeOneCapacity",
+    "name": "Smidgeslab",
+    "description": "1[capacity] and [armor] [status0.power]."
+  },
+  {
+    "id": "7127098b-96cb-445b-a15a-1293bcd8125c",
+    "internalName": "MakeOneCapacity",
+    "name": "Smidgestone",
+    "description": "1[capacity]."
+  },
+  {
+    "id": "65463ef3-aad1-4121-8b87-adfc13868c16",
+    "internalName": "SoulSavior_ReduceCostAddConsume",
+    "name": "Smolderslab",
+    "description": "-[costreduction][ember] and gain [consume]."
+  },
+  {
+    "id": "fb416958-813a-435b-b7ea-e428127ece20",
+    "internalName": "ReduceCostAddConsume",
+    "name": "Smolderstone",
+    "description": "-[costreduction][ember] and gain [consume]."
+  },
+  {
+    "id": "2f62f163-b830-45e8-a9ad-c15af3a56f93",
+    "internalName": "Soulsmelter",
+    "name": "Soulsmelter",
+    "description": "Gain [effect0.power][dragonshoardicon] for every 4 [soul]."
+  },
+  {
+    "id": "35f63b8d-f64b-413d-a15d-1c98a934dde4",
+    "internalName": "SoulSavior_AddQuick",
+    "name": "Speedslab",
+    "description": "Gain [quick] and +[bonusdamage][attack]."
+  },
+  {
+    "id": "0246348a-ac42-43fb-879f-13aa3348adb3",
+    "internalName": "AddQuick",
+    "name": "Speedstone",
+    "description": "Gain [quick] and +[bonusdamage][attack]."
+  },
+  {
+    "id": "35178e4a-0880-440b-a929-de29de6e88f8",
+    "internalName": "SpellSanctum_Upgrade",
+    "name": "Spell Sanctum",
+    "description": "Spells cost [roommodifier0.power][ember]."
+  },
+  {
+    "id": "5828a25c-aa51-4bbc-9c8d-ce0d2316e756",
+    "internalName": "Spike_Armor",
+    "name": "",
+    "description": "Apply [armor] [effect0.status0.power] to the front friendly unit."
+  },
+  {
+    "id": "9f21b155-6d10-4be7-a546-de2918520c99",
+    "internalName": "Underlegion2ApplyMoreDecay",
+    "name": "Sporesinger",
+    "description": "When a unit gains [decay], it gains +[power] stacks."
+  },
+  {
+    "id": "6159ddcc-1214-49cf-83fe-1ce28a191eb7",
+    "internalName": "Underlegion2ApplyMoreDecay2",
+    "name": "Sporesinger II",
+    "description": "When a unit gains [decay], it gains +[power] stacks."
+  },
+  {
+    "id": "566f5b6c-1434-4129-a5d7-68d36f343356",
+    "internalName": "Underlegion2ApplyMoreDecay3",
+    "name": "Sporesinger III",
+    "description": "Apply [decay] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "7bdad45c-2981-452c-ac06-3aa5137f8ce4",
+    "internalName": "SproutT1_Upgrade",
+    "name": "Sprout",
+    "description": "Gain [attack] equal to all [infested] stacks."
+  },
+  {
+    "id": "581706b5-1402-4f66-8324-9b76601ce360",
+    "internalName": "SproutT2_Upgrade",
+    "name": "Sprout",
+    "description": "Gain +[effect0.upgrade.bonusdamage][attack] permanently when an [infested] unit dies."
+  },
+  {
+    "id": "52c9e5c1-afc3-4096-94bc-a784ebd905da",
+    "internalName": "SproutT3_Upgrade",
+    "name": "Sprout",
+    "description": "Gain +[effect0.upgrade.bonusdamage][attack] permanently when an [infested] unit dies."
+  },
+  {
+    "id": "0fc9f6e7-df71-4045-9867-67453769adf8",
+    "internalName": "TraitJuice",
+    "name": "Stackstone",
+    "description": "Gain [juice]."
+  },
+  {
+    "id": "68104e88-aa37-4818-bdd8-78e097150672",
+    "internalName": "Hunter",
+    "name": "Stalker",
+    "description": "Apply [sweep]."
+  },
+  {
+    "id": "05a69f55-1e8b-49ad-927d-88d41a6fffa6",
+    "internalName": "PrimordiumEatMany",
+    "name": "Stalwart Snack",
+    "description": ""
+  },
+  {
+    "id": "f41b5501-8e6c-429b-a0f6-b0fe737d7927",
+    "internalName": "PrimordiumEatMany2",
+    "name": "Stalwart Snack II",
+    "description": ""
+  },
+  {
+    "id": "a4c5f903-3a18-41ad-a8a1-c61d705a8a89",
+    "internalName": "PrimordiumEatMany3",
+    "name": "Stalwart Snack III",
+    "description": ""
+  },
+  {
+    "id": "b2a0908e-13bd-4dff-959f-c7b5ec7b1ecd",
+    "internalName": "StewardsQuarters",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "23179c5e-62aa-4a86-b861-c5aa6c594708",
+    "internalName": "WyldentenRootOnStrike",
+    "name": "Strangler",
+    "description": "Apply [rooted]."
+  },
+  {
+    "id": "f539c91f-0877-4122-a4ff-07c8bf905dc2",
+    "internalName": "WyldentenRootOnStrike2",
+    "name": "Strangler II",
+    "description": "Apply [rooted]."
+  },
+  {
+    "id": "3309b5b7-24fc-4bf7-919b-a22b6c4832cd",
+    "internalName": "WyldentenRootOnStrike3",
+    "name": "Strangler III",
+    "description": "Apply [rooted]."
+  },
+  {
+    "id": "6496b374-4f4e-47a6-82e1-0f21965235d6",
+    "internalName": "SoulSavior_BlessingBonusDamage",
+    "name": "Strengthslab",
+    "description": "+[bonusdamage][attack]."
+  },
+  {
+    "id": "840ea307-781f-49f5-a341-2007e5bb3c7d",
+    "internalName": "BlessingBonusDamage",
+    "name": "Strengthstone",
+    "description": "+[bonusdamage][attack]."
+  },
+  {
+    "id": "001f38cc-8ec6-4fdf-a24b-31c6d688b889",
+    "internalName": "PrimordiumStatusEffects",
+    "name": "Superfood",
+    "description": "Add this unit's [attack], [health], and status effects to the eater."
+  },
+  {
+    "id": "46bf51a2-e00b-4c9f-8ecb-980c8cc07415",
+    "internalName": "PrimordiumStatusEffects2",
+    "name": "Superfood II",
+    "description": "Add this unit's [attack], [health], and status effects to the eater."
+  },
+  {
+    "id": "6676d9a1-3261-4122-8a5a-0ab0924650eb",
+    "internalName": "PrimordiumStatusEffects3",
+    "name": "Superfood III",
+    "description": "Add this unit's [attack], [health], and status effects to the eater."
+  },
+  {
+    "id": "3563a806-8dc5-45f8-a83f-47c3ddc7cd2f",
+    "internalName": "SoulSavior_ChaosScepter",
+    "name": "Surgeslab",
+    "description": "+[bonusdamage] [magicpower] and gain [consume]."
+  },
+  {
+    "id": "83e2c6c5-8ebf-4160-8818-fdae82d2abfe",
+    "internalName": "ChaosScepter",
+    "name": "Surgestone",
+    "description": "+[bonusdamage] [magicpower] and gain [consume]."
+  },
+  {
+    "id": "5cba4923-9a03-470a-8a56-8feac96f8c2b",
+    "internalName": "TalosEquipmentPermanentUpgrade1",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "401f4e60-5879-4183-b204-53f391489c44",
+    "internalName": "Wurm1DamagePerCorruption",
+    "name": "The Corruptor",
+    "description": "Friendly units have +[paramint][attack] per [corrupt]."
+  },
+  {
+    "id": "05ec6f6f-5a52-4bb9-967f-3a47b21426f9",
+    "internalName": "Wurm1DamagePerCorruption2",
+    "name": "The Corruptor II",
+    "description": "Friendly units have +[paramint][attack] per [corrupt]."
+  },
+  {
+    "id": "783817cc-10fb-4950-af7b-b42e12b07064",
+    "internalName": "Wurm1DamagePerCorruption3",
+    "name": "The Corruptor III",
+    "description": "Friendly units have +[paramint][attack] per [corrupt]."
+  },
+  {
+    "id": "2940cb92-d4da-4f0b-a88f-ecbd454c4f36",
+    "internalName": "Wurm1ShardbiteOnCorruption",
+    "name": "The Decayer",
+    "description": "Apply [corruptpoison] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "a168d788-7b47-4cd5-bce2-0e59aff36d5a",
+    "internalName": "Wurm1ShardbiteOnCorruption2",
+    "name": "The Decayer II",
+    "description": "Apply [corruptpoison] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "f63ebb48-26c3-47b7-926d-e8972d997c44",
+    "internalName": "Wurm1ShardbiteOnCorruption3",
+    "name": "The Decayer III",
+    "description": "Apply [corruptpoison] [effect0.status0.power] to enemy units."
+  },
+  {
+    "id": "5d70a79f-1c26-4ad7-a549-f4bb1a7b9121",
+    "internalName": "Wurm1StrikeAddCorruption",
+    "name": "The Infector",
+    "description": "Gain [effect0.power][corrupt]."
+  },
+  {
+    "id": "e53c2bb3-f09c-46e1-b2b5-f115bad35b40",
+    "internalName": "Wurm1StrikeAddCorruption2",
+    "name": "The Infector II",
+    "description": "Gain [effect0.power][corrupt]."
+  },
+  {
+    "id": "2e3164cc-59a2-4966-a1d0-412b2e45b463",
+    "internalName": "Wurm1StrikeAddCorruption3",
+    "name": "The Infector III",
+    "description": "Gain [effect0.power][corrupt]."
+  },
+  {
+    "id": "194d0632-41ce-470d-a6a1-fadd845e5628",
+    "internalName": "Wurm2Summoner",
+    "name": "The Marshlord",
+    "description": "Summon <b>Bog Chrysalis</b>."
+  },
+  {
+    "id": "f2ba172d-faef-4539-9a39-f0eb1af33723",
+    "internalName": "Wurm2Summoner2",
+    "name": "The Marshlord II",
+    "description": "Summon <b>Kinhost Vessel</b>."
+  },
+  {
+    "id": "cf48bcc3-248e-4e10-ba1b-637afd9af28c",
+    "internalName": "Wurm2Summoner3",
+    "name": "The Marshlord III",
+    "description": "Summon <b>Bogdeep Cocoon</b>."
+  },
+  {
+    "id": "9871c640-ba99-426a-9fca-31ba5124f79e",
+    "internalName": "Wurm2ReturnConsumedSlay",
+    "name": "The Repeater",
+    "description": "Return a random consumed spell to your hand."
+  },
+  {
+    "id": "882d6764-a8f9-4cda-98e5-a313ea5378ec",
+    "internalName": "Wurm2ReturnConsumedSlay2",
+    "name": "The Repeater II",
+    "description": "Return a random consumed spell to your hand. Apply -[effect0.upgrade0.costreduction] [ember]."
+  },
+  {
+    "id": "51244a47-e709-48d6-9e6e-bbe0e5ba8e2c",
+    "internalName": "Wurm2ReturnConsumedSlay3",
+    "name": "The Repeater III",
+    "description": "Return [effect0.power] random consumed spells to your hand. Apply -[effect0.upgrade0.costreduction][ember]."
+  },
+  {
+    "id": "0ae4c1de-dfc0-4753-8d02-025ea8cfd445",
+    "internalName": "Wurm2ArmorOnResolve",
+    "name": "The Shellsmith",
+    "description": "Apply [armor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "ee65baf1-dc09-4b46-b75d-849f499db428",
+    "internalName": "Wurm2ArmorOnResolve2",
+    "name": "The Shellsmith II",
+    "description": "Apply [armor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "86e73cf7-63df-4a22-85bb-29f0de135f59",
+    "internalName": "Wurm2ArmorOnResolve3",
+    "name": "The Shellsmith III",
+    "description": "Apply [armor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "410a0c39-4d2a-4c62-a9ce-c1401e9259de",
+    "internalName": "WyldentenSlayForSting",
+    "name": "Thornlord",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "beceeab5-0940-4f08-946e-d8c8ea14a81c",
+    "internalName": "WyldentenSlayForSting2",
+    "name": "Thornlord II",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "c13711f6-cdad-4951-ae72-d847048df6f1",
+    "internalName": "WyldentenSlayForSting3",
+    "name": "Thornlord III",
+    "description": "+[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "e8922e78-5935-4c3b-a3f2-631a70a89a59",
+    "internalName": "SoulSavior_AddSpikes",
+    "name": "Thornslab",
+    "description": "+[bonushp][health] and gain [spikes] [status0.power]."
+  },
+  {
+    "id": "f6d8dc2b-1873-4828-90fa-7c3a70bfd98d",
+    "internalName": "AddSpikes",
+    "name": "Thornstone",
+    "description": "+[bonushp][health] and gain [spikes] [status0.power]."
+  },
+  {
+    "id": "9fad706b-4364-4674-81a0-7f699b82801d",
+    "internalName": "PyreHeartTime_Freeze_TempUpgrade",
+    "name": "Time Stop",
+    "description": "Gain [freeze]."
+  },
+  {
+    "id": "462e09b7-886b-4d7c-8875-26cbca27c0c8",
+    "internalName": "SolgardStasisGoodStats",
+    "name": "Titanchannel",
+    "description": "Gain <nobr>[stygianblessing] [effect0.status0.power].</nobr>"
+  },
+  {
+    "id": "bf30a732-abd2-4e51-ad50-cebfa387425a",
+    "internalName": "SolgardStasisGoodStats2",
+    "name": "Titanchannel II",
+    "description": "Gain <nobr>[stygianblessing] [effect0.status0.power].</nobr>"
+  },
+  {
+    "id": "67d682a3-00b6-4ad1-bb5d-6838c21621bd",
+    "internalName": "SolgardStasisGoodStats3",
+    "name": "Titanchannel III",
+    "description": "Gain <nobr>[stygianblessing] [effect0.status0.power].</nobr>"
+  },
+  {
+    "id": "ab5be01e-ffc8-47ca-99d3-0b0e50efc00a",
+    "internalName": "SoulSavior_AddTitanite",
+    "name": "Titanslab",
+    "description": "Gain [titanite] and [titanskin] [status1.power]."
+  },
+  {
+    "id": "0dfd0831-a2c3-4652-b99e-41a35abb8d17",
+    "internalName": "AddTitanite",
+    "name": "Titanstone",
+    "description": "Gain [titanite]."
+  },
+  {
+    "id": "83a6c9ec-0e40-48e6-8a4c-695a68b7e990",
+    "internalName": "TraitCorrupt",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "a75fc092-ca72-476b-b518-01e9ecb8d6a3",
+    "internalName": "CreateSpellCopyWithPurge",
+    "name": "Twinstone",
+    "description": "Gain <b>Spellchain</b>."
+  },
+  {
+    "id": "6e7b2a43-701c-4a47-80f6-51fd00f4ce89",
+    "internalName": "FelAttackShift1",
+    "name": "Unchained",
+    "description": "Gain [valor] [effect0.upgrade.status0.power] permanently."
+  },
+  {
+    "id": "963210e1-cfd6-401f-b7f2-f818074f848b",
+    "internalName": "FelAttackShift2",
+    "name": "Unchained II",
+    "description": "Gain [valor] [effect0.upgrade.status0.power] permanently."
+  },
+  {
+    "id": "ee759461-d0dd-419c-9a73-614a8851eb1e",
+    "internalName": "FelAttackShift3",
+    "name": "Unchained III",
+    "description": "Gain [valor] [effect0.upgrade.status0.power] permanently."
+  },
+  {
+    "id": "c1c3ab5f-5833-4c8e-87c6-939749fffe8a",
+    "internalName": "TitanEntropyUpgradeMagicPower",
+    "name": "Upgrade Magic Power",
+    "description": "Permanently gain +[bonusdamage] [magicpower]"
+  },
+  {
+    "id": "40b59748-ff63-4269-9b85-bedf0ec9545c",
+    "internalName": "FelDefenseShift1",
+    "name": "Vanguardian",
+    "description": "Apply [valor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "51d8112b-5607-42ad-bd61-8864aae68435",
+    "internalName": "FelDefenseShift2",
+    "name": "Vanguardian II",
+    "description": "Apply [valor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "ea868f77-3370-4369-9a2a-5b594bc14549",
+    "internalName": "FelDefenseShift3",
+    "name": "Vanguardian III",
+    "description": "Apply [valor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "db8a69e6-bf8e-4241-9868-8b6be55a67dc",
+    "internalName": "Railforged2Weaponsmith",
+    "name": "Weaponsmith",
+    "description": "Apply +[effect0.upgrade.bonusdamage] [attack] and [armor] [effect1.status0.power] to the equipped friendly unit."
+  },
+  {
+    "id": "5a5a34d2-0672-42ee-a26e-6121a35cdf4d",
+    "internalName": "Railforged2Weaponsmith2",
+    "name": "Weaponsmith II",
+    "description": "Apply +[effect0.upgrade.bonusdamage] [attack] and [armor] [effect1.status0.power] to the equipped friendly unit."
+  },
+  {
+    "id": "a4d43499-c70c-402b-a8c2-7ec0d9702e2e",
+    "internalName": "Railforged2Weaponsmith3",
+    "name": "Weaponsmith III",
+    "description": "Apply +[effect0.upgrade.bonusdamage] [attack] and [armor] [effect1.status0.power] to the equipped friendly unit."
+  },
+  {
+    "id": "f42b69b6-c6b9-4622-822d-b87fed03d238",
+    "internalName": "SoulSavior_AddBurnout",
+    "name": "Wickslab",
+    "description": "+[bonusdamage][attack], +[bonushp][health], and gain [burnout] [status0.power]."
+  },
+  {
+    "id": "713808a9-4120-4007-bc1d-5ccd545970ce",
+    "internalName": "AddBurnout",
+    "name": "Wickstone",
+    "description": "+[bonusdamage][attack], +[bonushp][health], and gain [burnout] [status0.power]."
+  },
+  {
+    "id": "279903fe-d04a-4958-b5a7-d7cafd9acb8d",
+    "internalName": "Windblade",
+    "name": "Windblade",
+    "description": "Gain [valor] [effect0.status0.power]."
+  },
+  {
+    "id": "b0eb85d5-27ad-4267-87ab-28b0fec975b1",
+    "internalName": "ClippedWingsWing3RewardUpgrade",
+    "name": "Wings of Light",
+    "description": "[titanite]. +[bonusdamage][attack]. +[bonushp][health]. [ability]: Flying Strike."
+  },
+  {
+    "id": "2d613041-f688-45fc-922e-7a64a1ff7b32",
+    "internalName": "WizlordT1_Upgrade",
+    "name": "Wizlord",
+    "description": "[consume]: Double the effect."
+  },
+  {
+    "id": "3164bcb0-ef8f-4f02-b3d4-7dd210b28628",
+    "internalName": "WizlordT2_Upgrade",
+    "name": "Wizlord II",
+    "description": "[consume]: Double the effect."
+  },
+  {
+    "id": "f547375d-1681-477a-834c-a39a0dac1e50",
+    "internalName": "WizlordT3_Upgrade",
+    "name": "Wizlord III",
+    "description": "Apply +[effect0.upgrade.bonusdamage] [magicpower] to spells in hand permanently."
+  },
+  {
+    "id": "57e74221-087b-42c1-8357-5a73e713ebae",
+    "internalName": "InscryptionEventWorthySacrifice_Upgrade",
+    "name": "Worthy Sacrifice",
+    "description": "[ability]: Worthy Sacrifice."
+  },
+  {
+    "id": "51c15cbc-aa02-4920-aaad-7e6e8e16dbd8",
+    "internalName": "WrathUnitAbility",
+    "name": "Wrath",
+    "description": "Gain <b>Wrath</b> Ability."
+  },
+  {
+    "id": "bbedbbd7-cf93-4b27-920a-36815e404a9a",
+    "internalName": "HornbreakerRageful",
+    "name": "Wrathful",
+    "description": "Gain [armor] [effect0.status0.power]."
+  },
+  {
+    "id": "71ca2e13-c5de-426d-997a-45d0f9e21a34",
+    "internalName": "HornbreakerRageful2",
+    "name": "Wrathful II",
+    "description": "Gain [armor] [effect0.status0.power]."
+  },
+  {
+    "id": "93e65477-e418-4da8-b456-e3e3d9d269fa",
+    "internalName": "HornbreakerRageful3",
+    "name": "Wrathful III",
+    "description": "Gain [armor] [effect0.status0.power]."
+  },
+  {
+    "id": "5c47b876-dad4-4b81-9169-bfcb8ab62ca6",
+    "internalName": "ZoneOfSilence",
+    "name": "",
+    "description": ""
+  }
+]

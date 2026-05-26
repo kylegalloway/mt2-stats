@@ -39,7 +39,7 @@ export default function Overview() {
     .sort((a, b) => b.win_rate_pct - a.win_rate_pct)
     .slice(0, 20)
     .map((c) => ({
-      label: fmtCombo(c.main_class_name, c.sub_class_name),
+      label: fmtCombo(c.main_class_name, null, c.sub_class_name, null),
       value: Math.round(c.win_rate_pct),
       color: classColor(c.main_class_name),
     }));
@@ -77,7 +77,7 @@ export default function Overview() {
       key: 'main_class_name', label: 'Main / Sub',
       render: (_v, row) => (
         <span style={{ color: classColor(row.main_class_name) }}>
-          {fmtCombo(row.main_class_name, row.sub_class_name)}
+          {fmtCombo(row.main_class_name, null, row.sub_class_name, null)}
         </span>
       ),
     },

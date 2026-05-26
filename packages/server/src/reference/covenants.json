@@ -1,0 +1,68 @@
+[
+  {
+    "id": "92c18b99-e4c0-4953-ba2c-4815f570a66e",
+    "internalName": "Covenant02_BattlesNewEnemies",
+    "name": "Battles New Enemies",
+    "description": ""
+  },
+  {
+    "id": "871bec39-7863-4fdd-9919-929d05c92697",
+    "internalName": "Covenant10_ChosenEnemiesDuringFlyingBosses",
+    "name": "Chosen Enemies During Flying Bosses",
+    "description": ""
+  },
+  {
+    "id": "3cc0272d-c0d7-46dc-9c7a-be9633572f70",
+    "internalName": "Covenant00_FTUE",
+    "name": "FTUE",
+    "description": ""
+  },
+  {
+    "id": "dcb31cd7-4293-4b07-b396-5456a0ce0b6e",
+    "internalName": "Covenant03_MerchantCostsIncrease",
+    "name": "Merchant Costs Increase",
+    "description": ""
+  },
+  {
+    "id": "06101ac8-9afb-401c-aaa7-7ef2745ce6a9",
+    "internalName": "Covenant07_NoRespite",
+    "name": "No Respite",
+    "description": ""
+  },
+  {
+    "id": "222e1727-2480-475c-85e8-d833a1db6e2d",
+    "internalName": "Covenant09_PyreDamage",
+    "name": "Pyre Damage",
+    "description": ""
+  },
+  {
+    "id": "2cd816ea-fc0d-4129-ae64-24aa99ef0594",
+    "internalName": "Covenant06_RandomDudUpgradeOnDraft",
+    "name": "Random Dud Upgrade On Draft",
+    "description": ""
+  },
+  {
+    "id": "80cfbaca-da9a-4aa8-ac0d-a6563f26fcb8",
+    "internalName": "Covenant04_StrongerBosses",
+    "name": "Stronger Bosses",
+    "description": ""
+  },
+  {
+    "id": "ad5c826a-e716-43cc-9c13-df0dd138de71",
+    "internalName": "Covenant08_StrongerEnemies",
+    "name": "Stronger Enemies",
+    "description": ""
+  },
+  {
+    "id": "d3b53481-f26b-4344-ae8e-ec80b28d6004",
+    "internalName": "Covenant01_StrongerEnemiesMoreCards",
+    "name": "Stronger Enemies More Cards",
+    "description": ""
+  },
+  {
+    "id": "0310c0f2-f970-4656-9cc6-6d3c457303dd",
+    "internalName": "Covenant05_VengefulShards",
+    "name": "Vengeful Shards",
+    "description": ""
+  }
+]

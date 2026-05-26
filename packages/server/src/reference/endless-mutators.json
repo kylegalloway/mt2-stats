@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ab88d230-b9ed-4191-b85f-a9dd4fe873cb",
+    "internalName": "MoreCommons_Artifact_EndlessMutatorData",
+    "name": "Commonizer",
+    "description": "Common cards are more frequent in drafts"
+  },
+  {
+    "id": "4a502fe4-6496-4448-aee5-d91edf2001df",
+    "internalName": "MoreExpensiveChampions_Artifact_EndlessMutatorData",
+    "name": "Curse of Arrogance",
+    "description": "Champions cost 3 more [ember]."
+  },
+  {
+    "id": "baace5d0-88df-4342-9816-b44c6541f7f7",
+    "internalName": "EntropyCurse_Artifact_EndlessMutatorData",
+    "name": "Curse of Fading Light",
+    "description": "Each summoned unit gains [emberdrain] 1."
+  },
+  {
+    "id": "a06e389c-73bd-4658-a70a-39eb19f41742",
+    "internalName": "MoreExpensiveSpells_Artifact_EndlessMutatorData",
+    "name": "Curse of Forgetfulness",
+    "description": "After casting a spell increase the cost of a random spell in hand by 1[ember] for the rest of the battle."
+  },
+  {
+    "id": "a6dcabda-83c6-494c-b3c8-0957283d1f27",
+    "internalName": "DominionCurse_Artifact_EndlessMutatorData",
+    "name": "Curse of Friendly Fire",
+    "description": "All Friendly units take 3 damage when a unit is summoned."
+  },
+  {
+    "id": "f06a9375-12e6-45ef-a7d0-44aca468093c",
+    "internalName": "SavageCurse_Artifact_EndlessMutatorData",
+    "name": "Curse of Pacifism",
+    "description": "-6[attack] to all friendly units."
+  },
+  {
+    "id": "8e9444da-bd9b-4f00-b348-bb3e21ad1d1d",
+    "internalName": "DamagePerCardUnderX_Artifact_EndlessMutatorData",
+    "name": "Curse of the Empty Mind",
+    "description": "At the start of battle, take 1 Pyre damage per card fewer than [effect0.power] in your deck."
+  },
+  {
+    "id": "f1d05507-8124-4bc5-be10-8a9853dbfeeb",
+    "internalName": "MoreExpensiveUnits_Artifact_EndlessMutatorData",
+    "name": "Curse of the Laden Soul",
+    "description": "Units cost 1 more [ember]."
+  },
+  {
+    "id": "965ee2a3-fca6-4ff9-a183-1c87e7a333ae",
+    "internalName": "MoreRares_EndlessMutatorData",
+    "name": "Rarify",
+    "description": "Rare cards are more frequent in drafts"
+  },
+  {
+    "id": "2fd1f357-9e96-409a-8979-2f3d1f5e776c",
+    "internalName": "DamageFromCardsUnderEndlessMutatorData",
+    "name": "Too Few Cards",
+    "description": "At start of battle take damage for each card under [effect0.power] in your deck."
+  }
+]

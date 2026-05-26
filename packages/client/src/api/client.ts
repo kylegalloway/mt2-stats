@@ -27,8 +27,12 @@ export interface OverviewKpis {
 export interface ClassStat {
   main_class_id: string | null;
   main_class_name: string | null;
+  main_champion_index: number | null;
+  main_champion_name: string | null;
   sub_class_id: string | null;
   sub_class_name: string | null;
+  sub_champion_index: number | null;
+  sub_champion_name: string | null;
   total: number;
   wins: number;
   win_rate_pct: number;
@@ -47,18 +51,29 @@ export interface AscensionStat {
 
 export interface CardStat {
   card_data_id: string;
+  name: string;
   appearances: number;
   wins: number;
   win_rate_pct: number;
   avg_score: number;
+  score_delta: number;
 }
 
 export interface BlessingStat {
   relic_data_id: string;
+  name: string;
   appearances: number;
   wins: number;
   win_rate_pct: number;
   avg_score: number;
+  score_delta: number;
+}
+
+export interface Champion {
+  id: string;
+  name: string;
+  champion_index: number;
+  class_name: string;
 }
 
 export interface Run {
@@ -108,8 +123,20 @@ export const api = {
   getOverview: () => get<OverviewKpis>('/stats/overview'),
   getClasses:  () => get<ClassStat[]>('/stats/classes'),
   getAscension:() => get<AscensionStat[]>('/stats/ascension'),
-  getCards:    (limit = 200) => get<CardStat[]>('/stats/cards', { limit: String(limit) }),
-  getBlessings:(limit = 200) => get<BlessingStat[]>('/stats/blessings', { limit: String(limit) }),
+  getChampions: () => get<Champion[]>('/stats/champions'),
+  getCards:    (limit = 200, includeStarters = false, mainChampion?: string | null, subChampion?: string | null) =>
+    get<CardStat[]>('/stats/cards', {
+      limit: String(limit),
+      ...(includeStarters && { include_starters: '1' }),
+      ...(mainChampion  && { main_champion: mainChampion }),
+      ...(subChampion   && { sub_champion:  subChampion  }),
+    }),
+  getBlessings:(limit = 200, mainChampion?: string | null, subChampion?: string | null) =>
+    get<BlessingStat[]>('/stats/blessings', {
+      limit: String(limit),
+      ...(mainChampion && { main_champion: mainChampion }),
+      ...(subChampion  && { sub_champion:  subChampion  }),
+    }),
   getRuns:     (params?: Record<string, string>) => get<RunsResponse>('/runs', params),
   getRun:      (id: string) => get<RunDetail>(`/runs/${id}`),
 };

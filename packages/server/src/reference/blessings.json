@@ -1,0 +1,1340 @@
+[
+  {
+    "id": "76166da7-d9aa-4c68-9a78-64914ec49f81",
+    "internalName": "IncreaseMagicPowerOnSpellsPlayed",
+    "name": "A Forgotten Name",
+    "description": "When you play your third spell of the turn, all cards gain +[effect0.power] [magicpower] for the rest of this battle."
+  },
+  {
+    "id": "81958958-6481-4847-afe1-cb651a041f6c",
+    "internalName": "AddSnackToHand",
+    "name": "Abandoned Antumbra",
+    "description": "At start of turn, add a common or uncommon [snack] unit to hand."
+  },
+  {
+    "id": "070c87f3-a48f-49d6-a288-04854ab3b0cf",
+    "internalName": "SingleToTeamMonsterSpellTargeting",
+    "name": "Abyssal Prism",
+    "description": "The first time each turn you target a friendly unit with a spell, non-move effects also hit all other friendly units on the floor."
+  },
+  {
+    "id": "449f6464-8164-48ad-bf66-6107b10f7f5c",
+    "internalName": "AdvancedGrowth",
+    "name": "Advanced Growth",
+    "description": "When an equipped unit dies, permanently add +[effect0.trigger0.effect0.upgrade.bonusdamage][attack] to their Equipment."
+  },
+  {
+    "id": "3d4705ec-ee6b-433b-88c8-1b4ce0ed7cc9",
+    "internalName": "AngelsSpawnWithShiftyValor",
+    "name": "Ancient Pinion",
+    "description": "Apply [valor] [effect0.status0.power]."
+  },
+  {
+    "id": "7f4c8a90-2518-4a41-8c8c-0f5ca0b0a475",
+    "internalName": "PyreHealthForEmberCardCost",
+    "name": "Ancient Pyretap",
+    "description": "When you are out of [ember], cards can be played for their cost in Pyre Health."
+  },
+  {
+    "id": "64d9943e-02e7-469d-b516-c483a3ad8ccf",
+    "internalName": "ReduceFirstSpellCostPerDeckSize",
+    "name": "Ancient Roots",
+    "description": "The first spell played each turn has -1[ember] for every [effect0.power] cards in your Deck."
+  },
+  {
+    "id": "83116c76-f5cc-4912-8a56-872731393975",
+    "internalName": "MoreDeploymentPhaseEmber",
+    "name": "Artificial Pyrestone",
+    "description": "+[effect0.power][deploymentember]."
+  },
+  {
+    "id": "9e0deb69-6196-44a6-8220-85bd0df25f77",
+    "internalName": "ExtraSpawnTrigger",
+    "name": "Ashes of the Fallen",
+    "description": "[summon] triggers an additional time."
+  },
+  {
+    "id": "70096a91-220a-4ab3-b8d0-b8fe8f3a819c",
+    "internalName": "MoonPhaseModifyEmber",
+    "name": "Astrologer’s Orrery",
+    "description": "The first time each turn it becomes [full] gain [effect0.power][ember]."
+  },
+  {
+    "id": "17ee5d9c-4b87-4250-ad3b-dbe49d118e01",
+    "internalName": "IncantTriggeredByUnitAbilities",
+    "name": "Attuned Manacles",
+    "description": "The first time you summon a Whelp each turn, reduce the [cooldown] of friendly units on all floors by [effect0.power]."
+  },
+  {
+    "id": "7a1d5b5d-cd08-4935-b629-d3d441905100",
+    "internalName": "RandomEquipmentCardFirstTurn",
+    "name": "Attuned Whetstone",
+    "description": "On [deployphase], draw an Equipment card from your deck. Reduce its cost to 0[ember]."
+  },
+  {
+    "id": "a528a1b2-0d14-4fc5-9b8f-4b1f23722422",
+    "internalName": "CorruptionBattleStart",
+    "name": "Base Charge",
+    "description": "At the start of battle, add [effect0.power][corrupt] to each floor."
+  },
+  {
+    "id": "6bb39014-9b03-4620-b088-f618a7e680b7",
+    "internalName": "FinalEndingArtifact",
+    "name": "Blank Pages",
+    "description": "At start of turn, if you do not have a Champion in your hand, add a random one to your hand."
+  },
+  {
+    "id": "b3e7888f-8f5e-4082-89b0-078d80ce4a9b",
+    "internalName": "UpgradeEquipmentOnDeath",
+    "name": "Blood of the Apex",
+    "description": "Permanently add +[effect0.trigger0.effect0.upgrade.bonusdamage][attack] to a unit's Equipment on [slay]."
+  },
+  {
+    "id": "217d553b-cddf-4a8c-a4c9-cfdb3c99389c",
+    "internalName": "2ChargesOnCardConsumed",
+    "name": "Bog Slime",
+    "description": "When a spell with [consume] is played, gain [effect0.power][corrupt]."
+  },
+  {
+    "id": "2c97e1b3-d4bb-4133-9572-e582805c106f",
+    "internalName": "TrainRoomInstallFloor1AtStartOfCombat",
+    "name": "Boiler Room Mod",
+    "description": "At the start of battle, apply <b>Boiler Room</b> on the first floor."
+  },
+  {
+    "id": "d7264164-b519-43e2-bcf3-055afee3d8dd",
+    "internalName": "BoneDogTitanPyreLife",
+    "name": "Bone Dog’s Pendant",
+    "description": "The first time the Pyre reaches [effect0.secondarypower] health, restore the Pyre to [effect0.power]% health. This can only trigger once."
+  },
+  {
+    "id": "f7b3141b-e803-4128-86cd-d1bf4827d943",
+    "internalName": "ChanceRetreatEnemiesOnSpawn",
+    "name": "Breath of Heaven",
+    "description": "[advance] the back enemy unit when it enters your train."
+  },
+  {
+    "id": "1699b5c7-8c34-471c-8e5a-c9830e2bc482",
+    "internalName": "BrokenRail",
+    "name": "Broken Rail",
+    "description": "When you [forge] a unit or equipment, apply +[effect0.power][health] for each [forgepoint] spent."
+  },
+  {
+    "id": "ec46f782-87ad-4cbd-aacb-023701417283",
+    "internalName": "RageOnHymnistDeath",
+    "name": "Burning Feather",
+    "description": "Apply [rage] [effect0.power]."
+  },
+  {
+    "id": "d8d1e069-938e-4141-b6ac-e20f4578163a",
+    "internalName": "BalatroEventCanio",
+    "name": "Canio",
+    "description": "When you [annihilate] a card outside of combat, gain [effect0.power][coin]."
+  },
+  {
+    "id": "9e0e5d4e-6d16-43f1-8cd4-cc4c2b431afd",
+    "internalName": "UpgradedDrafts",
+    "name": "Capricious Reflection",
+    "description": "Cards in reward packs and unit banners come with a random upgrade."
+  },
+  {
+    "id": "19f0d8e3-a3f8-4cac-b73d-46dc189a70ac",
+    "internalName": "FriendlyUnitsGainDeathwishValor",
+    "name": "Captain's Halo",
+    "description": "Apply [valor] [effect0.upgrade.charactertrigger0.effect0.status0.power] on turn start."
+  },
+  {
+    "id": "19e15240-37ca-460d-8230-693626fc7f7e",
+    "internalName": "CarriageJack",
+    "name": "Carriage Jack",
+    "description": "When you play a Room card, apply +[effect0.power][capacity] on the floor."
+  },
+  {
+    "id": "4d237444-5beb-43df-a545-c68a7ae86ba6",
+    "internalName": "ExtractForEmberAndEchos",
+    "name": "Carving Corusca",
+    "description": "When <b>Extract</b> is used, gain [effect0.power][ember] and [effect1.power][corrupt]."
+  },
+  {
+    "id": "4c737e1e-7e5c-40ee-87a3-944859784283",
+    "internalName": "UncontrolledGroup",
+    "name": "Catalyzing Agent",
+    "description": "At end of turn, [unstable] increases by [effect1.power]."
+  },
+  {
+    "id": "24c4ad26-f2b3-4a95-bddc-caab94bd4767",
+    "internalName": "BalatroEventCavendish",
+    "name": "Cavendish",
+    "description": "Non-champion friendly units gain [effect0.secondarypower]x base [attack]. At the end of combat on all floors, [effect1.power]% chance for this artifact to be destroyed."
+  },
+  {
+    "id": "74c025fa-ddcb-494b-a790-dcadc5b5772b",
+    "internalName": "ExtraValorOnValor",
+    "name": "Celestial Cascade",
+    "description": "When a friendly unit gains [valor], it gains +[effect0.status0.power] stacks."
+  },
+  {
+    "id": "69d88251-cfed-4fd0-a355-cba2e10e09d4",
+    "internalName": "DrawSpellOnDeployment",
+    "name": "Celestial Sails",
+    "description": "On [deployphase], draw a non-damage spell from your deck. It costs -[effect0.upgrade.costreduction][ember]. "
+  },
+  {
+    "id": "60a2a8a3-5f7a-4a9d-b427-5f261145fa1f",
+    "internalName": "FirstUnitGainDamageShield",
+    "name": "Chain of Gems",
+    "description": "Apply [damageshield] [effect0.status0.power] to the first friendly unit summoned each turn."
+  },
+  {
+    "id": "c97500a9-b0a4-4c18-b203-b9f4447c84c3",
+    "internalName": "ManyBuffonAngelEquip",
+    "name": "Chain of the Valkyrie",
+    "description": "When you equip an Angel, apply [valor] [effect0.trigger0.effect0.status0.power], [rage] [effect0.trigger0.effect1.status0.power], and [regen] [effect0.trigger0.effect2.status0.power]."
+  },
+  {
+    "id": "0f6d3edc-d212-4e3a-877f-e9eb2ac78339",
+    "internalName": "StingBuffPower",
+    "name": "Channelheart",
+    "description": "<b>Sting</b> spells get +[effect0.upgrade.bonusdamage] [magicpower]."
+  },
+  {
+    "id": "92d66578-b148-49f8-9880-edb67f8b18de",
+    "internalName": "BalatroEventChicot",
+    "name": "Chicot",
+    "description": "Bosses start with [mute] [effect0.status0.power]."
+  },
+  {
+    "id": "6d977136-5aac-44fd-9843-54cf2a0bd01d",
+    "internalName": "MooncycleRestoreFriendlyHealth",
+    "name": "Circle of Cycles",
+    "description": "Restore [effect0.power] health to the lowest health friendly unit on [mooncycle]."
+  },
+  {
+    "id": "1e972d81-fc2f-4d4a-ade9-46edeb246dbd",
+    "internalName": "ChanceToCleanse",
+    "name": "Cleansing Water",
+    "description": "[effect0.power]% chance to remove all [buff] effects on an enemy unit when it enters your train."
+  },
+  {
+    "id": "b7822614-96ec-4ace-9029-6efc8adef374",
+    "internalName": "RagePreservedOnFriendlies",
+    "name": "Collection of Tails",
+    "description": "[rage] does not decay on friendly units."
+  },
+  {
+    "id": "dc32326b-0952-4b3b-8bc8-cec909476c5f",
+    "internalName": "IncreaseBurnoutStacks",
+    "name": "Combustible Wax",
+    "description": "When a friendly unit gains [burnout], it gains +[effect0.status0.power] stacks."
+  },
+  {
+    "id": "80a1b361-ee3a-43ae-86bd-da1ddac33a0a",
+    "internalName": "SpawnRandomMorsels",
+    "name": "Commemorative Spike",
+    "description": "On the turn after [deployphase], summon a <b>Morsel Miner</b> on each floor."
+  },
+  {
+    "id": "4190af4b-a32f-42ab-acda-8f0d4f50c3a5",
+    "internalName": "AddAttackOnKill",
+    "name": "Consumed Crown",
+    "description": "Friendly units gain +[effect0.power][attack] on [slay]."
+  },
+  {
+    "id": "0278309e-d15c-4041-a8dc-b76f360f306b",
+    "internalName": "ContingencyPlans",
+    "name": "Contingency Plans",
+    "description": "Monstrosities enter with [spikes] [effect0.status0.power]."
+  },
+  {
+    "id": "bbe03be9-dae9-40bb-bb46-ab7553a17bd9",
+    "internalName": "ShroomsGainRegen",
+    "name": "Cortical Connector",
+    "description": "[shroom] units gain [regen] [effect0.power] on [harvest]."
+  },
+  {
+    "id": "dbd5aec6-5046-4df2-ae61-4b646b8d1702",
+    "internalName": "ChampsHealBeginningOfTurn",
+    "name": "Crown of the Eternal",
+    "description": "At start of turn, fully heal Champions."
+  },
+  {
+    "id": "4df794d8-3dd3-4ca0-8690-727a85414968",
+    "internalName": "ApplyDazedOnAscendOrDescend",
+    "name": "Crystallized Wing",
+    "description": "[x] <b>Cost</b> cards and cards that cost [effect0.power][ember] or more have [permafrost]."
+  },
+  {
+    "id": "00063533-9277-485c-b100-13637a228f9a",
+    "internalName": "ChanceToVineGrasp",
+    "name": "Cursed Vines",
+    "description": "At start of turn, add a <b>Vine Grasp</b> spell with [ephemeral] to your hand."
+  },
+  {
+    "id": "9cb2b9b2-0308-4f71-92e8-e96a30b87416",
+    "internalName": "IncreaseFrostbiteStacks",
+    "name": "Cuttlebeard",
+    "description": "When a unit gains [frostbite], it gains +[effect0.status0.power] stacks. [frostbite] does not decay."
+  },
+  {
+    "id": "a3dde0d6-0aa3-44e5-a6a4-0e993a5d9a15",
+    "internalName": "DantesCandelabra",
+    "name": "Dante's Candelabra",
+    "description": "The Pyre gains [titanskin] [effect0.status0.power]."
+  },
+  {
+    "id": "d245f9d5-e966-4a8e-a125-4aa5b48f1e7c",
+    "internalName": "RandomTrainRoomCardFirstTurn",
+    "name": "Dante's Footstool",
+    "description": "On [deployphase], draw a Room card from your deck. Reduce its cost to 0[ember]."
+  },
+  {
+    "id": "55c06c99-7cee-4d7e-ad17-f893722d8071",
+    "internalName": "IncreaseDecaySlimeStacks",
+    "name": "Decayed Decoy",
+    "description": "Grant +[effect0.status0.power] stack of [corruptpoison] each time it is applied."
+  },
+  {
+    "id": "9af0364b-8e05-45d9-be46-7b7dd1e721e7",
+    "internalName": "EquippedUnitsGainArmor",
+    "name": "Deepwood Oil",
+    "description": "When you equip a friendly unit, apply [armor] [effect0.trigger0.effect0.status0.power]."
+  },
+  {
+    "id": "fb6332bb-3e1c-44ba-951b-39fbc8d43601",
+    "internalName": "NonBannerUnitsHaveDeployable",
+    "name": "Departure Manifest",
+    "description": "Non-banner units have [deployable]."
+  },
+  {
+    "id": "fe768ab5-3f58-4f96-9afc-48f0f30c7b21",
+    "internalName": "PyreHeartFather",
+    "name": "Divine Shard",
+    "description": "Your Pyre gets [effect0.power][health]."
+  },
+  {
+    "id": "9427e610-0c7b-4430-ab1f-c84049097168",
+    "internalName": "DrawOnCorruption",
+    "name": "Dun Echo",
+    "description": "One additional card in each draft pack will be [infused]."
+  },
+  {
+    "id": "51368ce4-b037-49ef-801c-545405b78800",
+    "internalName": "CopyConsumedCard",
+    "name": "Echo Seedling",
+    "description": "The first time each battle a card with [consume] is played, add [effect0.power] copies to hand."
+  },
+  {
+    "id": "c5a68f6d-671d-4db3-999f-120b5febf41b",
+    "internalName": "OneEmberFirstTurn_DH",
+    "name": "Ember Charge",
+    "description": "On your first turn, +[effect0.power][ember]."
+  },
+  {
+    "id": "a034e00f-3a12-4c19-b626-4b8fd17c412a",
+    "internalName": "EmberFoundryCrucible",
+    "name": "Ember Foundry Crucible",
+    "description": "[smelt] grants an additional +[effect0.power][ember]."
+  },
+  {
+    "id": "cb2c9d18-9a05-4523-acdc-6e4af73152aa",
+    "internalName": "UpgradeMaxHpFrontUnit",
+    "name": "Emblem of the Exiles",
+    "description": "At start of turn, the front friendly unit on each floor gains +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "0f4a9e72-cd34-4667-95f6-6a0ca69832f8",
+    "internalName": "CopyFirstSpellPlayed",
+    "name": "Emot Tome",
+    "description": "Create an [ephemeral] copy of the first spell you play each turn."
+  },
+  {
+    "id": "a66188b9-845d-475e-b6e6-7ea5335ec00b",
+    "internalName": "UnremovableCorruptionTop",
+    "name": "Encased Divinity",
+    "description": "At the start of battle, the top floor gains [effect0.power][corrupt] that cannot be removed."
+  },
+  {
+    "id": "4a5b1613-568c-4bf6-8bf7-15f8bf013345",
+    "internalName": "EmberOnTombDeath",
+    "name": "Encased Ember",
+    "description": "Gain [effect0.power][ember] when a [tomb] unit dies."
+  },
+  {
+    "id": "ef08bc24-6016-4d30-8ba7-c42534e3e1f7",
+    "internalName": "DrawCardPerDeckSize",
+    "name": "Everchurning Soil",
+    "description": "Draw +1 each turn per [effect0.power] cards in your Deck."
+  },
+  {
+    "id": "274bc27a-9be2-4908-aa84-641944188c08",
+    "internalName": "PropagateOnStatusEffectApplied",
+    "name": "Evolutionary Instinct",
+    "description": "When a unit has a third unique status effect applied to it, [propagate] [effect0.effect0.power]."
+  },
+  {
+    "id": "00a8f443-cdea-437a-98bf-0ebe0ead00b0",
+    "internalName": "ModifyDragonsHoardCap",
+    "name": "Expanded Coffers",
+    "description": "Increase max [dragonshoardicon] by [effect0.power]."
+  },
+  {
+    "id": "cb54fe76-9b3c-47f9-972c-424ec3ee39f7",
+    "internalName": "DamageOnBurnoutDeath",
+    "name": "Exploding Candle",
+    "description": "Deal [effect0.power] damage to enemy units when a [burnout] unit dies."
+  },
+  {
+    "id": "85667d60-8053-4204-8c02-ba101dab7945",
+    "internalName": "RageOnBurnoutStackLoss",
+    "name": "Fade’s First Blade",
+    "description": "Friendly units gain [rage] [effect0.status0.power] whenever they lose a stack of [burnout]."
+  },
+  {
+    "id": "8b20402a-100b-4f26-8cb5-47bed13cde3d",
+    "internalName": "MooncycleFaeAddMagicPower",
+    "name": "Fae’s Nook",
+    "description": "Fae gain [conduit] [effect0.effect1.status0.power] and +[effect0.effect0.upgrade.bonusdamage][attack] on [mooncycle]."
+  },
+  {
+    "id": "588825ab-8517-48db-8447-31b48e931aaa",
+    "internalName": "WhelpStrikeAddPyregel_DH",
+    "name": "Fhyra’s Breath",
+    "description": "Whelps apply [pyregel] [effect0.power] on [strike]."
+  },
+  {
+    "id": "1fdf2fde-a5e7-4eae-86eb-d432145c4621",
+    "internalName": "DragonsGainStrikeAddPyregel",
+    "name": "Fhyra’s Inferno",
+    "description": "Dragons apply [pyregel] [effect0.power] on [strike]."
+  },
+  {
+    "id": "c474dd00-3725-46d6-b074-0be7f7687cdd",
+    "internalName": "TrainRoomInstallFloor3AtStartOfCombat",
+    "name": "Fight Club Mod",
+    "description": "At the start of battle, apply <b>Fight Club</b> on the third floor."
+  },
+  {
+    "id": "394fb724-046f-448f-9531-f9d6caadae77",
+    "internalName": "PyregelOnAscend_DH",
+    "name": "Flaming Talons",
+    "description": "When an enemy unit ascends, they gain [pyregel] [effect0.status0.power]."
+  },
+  {
+    "id": "128dd519-611c-4999-b7ac-e63ea027b1fa",
+    "internalName": "ReduceRandomCardCostOnUnitPlay",
+    "name": "Flicker’s Liquor",
+    "description": "After [deployphase], when you play a unit a random card in hand is reduced to 0[ember] until played or discarded."
+  },
+  {
+    "id": "b6613fe4-13c6-4462-8a0b-9af42850a851",
+    "internalName": "ExtraFeedTrigger",
+    "name": "Fossilized Fangs",
+    "description": "[feed] triggers an additional time."
+  },
+  {
+    "id": "410ba540-7c4f-4dc5-a84f-b1d8af508891",
+    "internalName": "ExtraSpellCastTrigger",
+    "name": "Founding Seal",
+    "description": "[incant] triggers an additional time."
+  },
+  {
+    "id": "56316fc2-b41a-41ae-aba8-e83fb668e8e1",
+    "internalName": "Frenzystesia",
+    "name": "Frenzystesia",
+    "description": "The first time each turn a friendly unit is equipped, gain [effect0.power][ember]."
+  },
+  {
+    "id": "eae7f78f-fe81-4418-a491-d75413dbb55d",
+    "internalName": "FusedPyreshard",
+    "name": "Fused Pyreshard",
+    "description": "When your Pyre defeats an enemy, it permanently gains +[effect0.power] [attack]."
+  },
+  {
+    "id": "9142aaa7-072e-43ca-bc5e-2c9995061174",
+    "internalName": "ExtinguishSpreadPyregel",
+    "name": "Gel Transfusor",
+    "description": "When any unit dies, their [pyregel] is spread among enemy units."
+  },
+  {
+    "id": "a6c957cc-e9f5-49b7-a6a3-cd7e95393289",
+    "internalName": "MoreSpikes",
+    "name": "Gnarled Root",
+    "description": "Friendly units get +[effect0.power][attack] per stack of [spikes]."
+  },
+  {
+    "id": "a9670728-2ad2-4776-be80-e1a08864f18c",
+    "internalName": "SummonWithAvarice",
+    "name": "Golden Gloves",
+    "description": "Friendly units gain [avarice] [effect0.status0.power]."
+  },
+  {
+    "id": "07bdefdb-03b8-4159-b74b-be85f68c4c56",
+    "internalName": "ApplyUnitUpgradeWhenRich",
+    "name": "Golden Idol",
+    "description": "Trial [coin] rewards are increased by [effect0.power]%."
+  },
+  {
+    "id": "75abded0-b922-4413-84ca-f0095642c600",
+    "internalName": "BalatroEventGrosMichel",
+    "name": "Gros Michel",
+    "description": "Non-champion friendly units gain +[effect0.power][attack]. At the end of combat on all floors, [effect1.power]% chance for this artifact to be destroyed."
+  },
+  {
+    "id": "94595f3a-4624-4408-977d-b166a98f23d2",
+    "internalName": "ImpDamageBuff",
+    "name": "Grrrg’s Goad",
+    "description": "[demon] units get [multistrike] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "ffcb6931-e45e-4e27-bacf-4c649779c2be",
+    "internalName": "CheaperMerchants",
+    "name": "Guild Marker",
+    "description": "Merchant costs are reduced by [effect0.power]%."
+  },
+  {
+    "id": "ac208c49-610a-43e7-80cc-e9680cf84fcd",
+    "internalName": "HairOfTheHybrid",
+    "name": "Hair of the Hybrid",
+    "description": "Equipping a friendly unit under half health applies [armor] [effect0.trigger0.effect0.status0.power], otherwise it applies [rage] [effect0.trigger0.effect0.status1.power]."
+  },
+  {
+    "id": "8c8a2a2c-500c-4b77-90fd-0d309b94bb2c",
+    "internalName": "EggHatchRemoval",
+    "name": "Hardened Hull",
+    "description": "When an Egg unit is summoned, remove [effect0.status0.power] [hatch] and apply [armor] [effect1.status0.power]."
+  },
+  {
+    "id": "9291142a-dc6f-4834-89f1-ceda778e06ec",
+    "internalName": "BossCapacity",
+    "name": "Heaven’s Light",
+    "description": "+[effect0.power][capacity] on each floor. [halfbreak]Your Pyre gets +[effect2.pyreattackpower][attack] and +[effect1.pyrehealthpower][pyrehealth]."
+  },
+  {
+    "id": "2d313e11-aa80-4116-b359-7560d3307544",
+    "internalName": "BossCapacity2",
+    "name": "Heaven’s Light",
+    "description": "+[effect0.power][capacity] on each floor. [halfbreak]Your Pyre gets +[effect2.pyreattackpower][attack] and +[effect1.pyrehealthpower][pyrehealth]."
+  },
+  {
+    "id": "f3e1c306-964c-4373-96c3-61e606379f43",
+    "internalName": "ApplyExtraPyregel_DH",
+    "name": "Hellfire Bellows",
+    "description": "When a unit gains [pyregel], it gains +[effect0.status0.power] stacks."
+  },
+  {
+    "id": "e4be072c-e389-4ae7-acc6-0c8aa4cf0078",
+    "internalName": "PyregelOnEnterTopFloor",
+    "name": "Hellheart",
+    "description": "Apply [pyregel] [effect0.status0.power] to Non-Flying Boss enemy units that enter the floor below the Pyre Room."
+  },
+  {
+    "id": "780f977e-4007-45ae-900f-c8929b2bf000",
+    "internalName": "BossEmber",
+    "name": "Hell’s Flame",
+    "description": "+[effect0.power][ember] per turn. +[effect3.power][deploymentember]. [halfbreak]Your Pyre gets +[effect2.pyreattackpower][attack] and +[effect1.pyrehealthpower][pyrehealth]."
+  },
+  {
+    "id": "6eef1e2d-3bd5-4f04-bd88-d0c24d5eb691",
+    "internalName": "BossEmber2",
+    "name": "Hell’s Flame",
+    "description": "+[effect0.power][ember] per turn. +[effect3.power][deploymentember]. [halfbreak]Your Pyre gets +[effect2.pyreattackpower][attack] and +[effect1.pyrehealthpower][pyrehealth]."
+  },
+  {
+    "id": "5152b7d0-4f8a-4b7b-8871-06c25bb1a5af",
+    "internalName": "HephsBlueprints",
+    "name": "Heph's Blueprints",
+    "description": "When you [forge] an equipment, apply +[effect0.upgrade.bonusdamage][attack] and [armor] [effect0.upgrade.status0.power] for each [forgepoint] spent."
+  },
+  {
+    "id": "4e0f1e86-f122-4b20-82cf-7c997e4ee84a",
+    "internalName": "HerzalsAnvil",
+    "name": "Herzal's Anvil",
+    "description": "When you [forge], gain +[effect0.power] [forgepoint]."
+  },
+  {
+    "id": "c3f91e0e-629f-4d3f-b422-ce1653147293",
+    "internalName": "ModifyDragonsHoardCap_DH",
+    "name": "Hidden Coffers",
+    "description": "Increase max [dragonshoardicon] by [effect0.power]."
+  },
+  {
+    "id": "79122f7a-6895-443a-830c-2db23027776c",
+    "internalName": "MoreOrLessArtifactsRelic",
+    "name": "Historian's Razor",
+    "description": "Friendly units get +[effect1.power][attack] but [effect0.power][attack] for every non-boss and non-starter Artifact you own."
+  },
+  {
+    "id": "10648aee-8577-49b6-8659-318a7f922d5a",
+    "internalName": "PurgeToExhaust",
+    "name": "Hope for Peace",
+    "description": "Spells and Equipment with [annihilate] have [consume] instead."
+  },
+  {
+    "id": "c07618e6-b679-4e2c-87a2-9203f52989cf",
+    "internalName": "FreezeRandomEndOfTurn",
+    "name": "Icicle Fracture",
+    "description": "At end of turn, apply [freeze] to a random card in your hand."
+  },
+  {
+    "id": "91211832-747e-4995-b4cb-7ca23c000f10",
+    "internalName": "AddImpToHand",
+    "name": "Imp-cicle",
+    "description": "At start of turn, add a random [imp] unit to hand."
+  },
+  {
+    "id": "db2193eb-a476-4cc4-9a26-2d0e35f46b74",
+    "internalName": "TinkermasterTools",
+    "name": "Inga’s Beaker",
+    "description": "Increase the number of choices when using [mix] by [effect0.power]."
+  },
+  {
+    "id": "269a6f43-9982-4683-ac39-1a862e481898",
+    "internalName": "DamageOnFloorTransition",
+    "name": "Jackstrips",
+    "description": "Deal [effect0.power] [piercing] damage whenever an enemy unit moves between floors."
+  },
+  {
+    "id": "3511a804-42be-465c-9d40-56b988c8a940",
+    "internalName": "JudgesScales",
+    "name": "Judge's Scales",
+    "description": "On [deployphase], discard any number of cards, then draw that many."
+  },
+  {
+    "id": "8c493cd7-8048-4598-bdd5-6cc2801cd842",
+    "internalName": "ValorTransferOnAngelDeath",
+    "name": "Karmic Censer",
+    "description": "[shift] triggers an additional time."
+  },
+  {
+    "id": "03613302-e55a-4e6c-99a1-c198c8d3175c",
+    "internalName": "IncreaseSpellHealing",
+    "name": "Kingdom's Tears",
+    "description": "Increases healing from spells by [effect0.power]."
+  },
+  {
+    "id": "44149a09-df55-4864-b5d9-f30c4e659999",
+    "internalName": "EmberOnEarlyDiscard",
+    "name": "Kinstone Totem",
+    "description": "When a card is discarded before the end of your turn, gain [effect0.power][ember]."
+  },
+  {
+    "id": "28772b0a-6f5c-44a7-98dd-260a851dd391",
+    "internalName": "Inkbound_KwillingCatcher",
+    "name": "Kwilling Catcher",
+    "description": "At the end of battle, gain [effect0.trigger0.effect0.power][coin]."
+  },
+  {
+    "id": "d537c198-899f-4385-9552-f35f58826be4",
+    "internalName": "GarfieldBoxRandomCardPerTurn",
+    "name": "Large Mystery Box",
+    "description": "Add a random card to your hand each turn."
+  },
+  {
+    "id": "19c5ec66-4dde-4161-8fcf-68caf38a293c",
+    "internalName": "Inkbound_LeakyPen",
+    "name": "Leaky Pen",
+    "description": "[effect0.power][ember] per turn. Draw +[effect1.power] each turn."
+  },
+  {
+    "id": "c1ae061c-5f95-4f1d-a8f0-6e027636a81e",
+    "internalName": "LifeInsurer",
+    "name": "Life Insurer",
+    "description": "Friendly units gain [armor] [effect0.power] on reviving with [undying]."
+  },
+  {
+    "id": "202a7153-bfe9-4da9-be3e-ddcf8c195354",
+    "internalName": "MothersRemnant2Relic",
+    "name": "Lifemother's Bloom",
+    "description": "At the end of combat, create a permanent copy of a non-champion card in your deck."
+  },
+  {
+    "id": "6b5ccd78-056a-4599-b05a-368bb9e1d6bc",
+    "internalName": "MothersRemnant3Relic",
+    "name": "Lifemother's Remnant",
+    "description": "Create a permanent copy of the first non-champion card played each turn."
+  },
+  {
+    "id": "8ee399d2-4ee4-409d-af95-319bcd6accc4",
+    "internalName": "MothersRemnant1Relic",
+    "name": "Lifemother's Seed",
+    "description": "At the end of combat, create a permanent copy of a random non-champion card in your deck."
+  },
+  {
+    "id": "60a7f580-0788-42f2-8896-cb8d22e849a5",
+    "internalName": "ExtraSpellUpgrades",
+    "name": "Lightstone Casing",
+    "description": "Spells get an extra upgrade slot."
+  },
+  {
+    "id": "f9cc17ee-b7e5-45de-a02f-bd271e2dcd1a",
+    "internalName": "BossIncreaseTurnDraw",
+    "name": "Limbo’s Solace",
+    "description": "Draw +[effect0.power] each turn. [halfbreak]Your Pyre gets +[effect2.pyreattackpower][attack] and +[effect1.pyrehealthpower][pyrehealth]."
+  },
+  {
+    "id": "341001b3-3fa9-47a5-9d88-eb04390b82fa",
+    "internalName": "BossIncreaseTurnDraw2",
+    "name": "Limbo’s Solace",
+    "description": "Draw +[effect0.power] each turn. [halfbreak]Your Pyre gets +[effect2.pyreattackpower][attack] and +[effect1.pyrehealthpower][pyrehealth]."
+  },
+  {
+    "id": "3b0913dd-03e9-46d3-a3ff-b86cfc12d224",
+    "internalName": "CorruptedAngelsArtifact",
+    "name": "Looming Darkshard",
+    "description": "When you draw a Blight or Scourge, gain 1[ember] and draw a non-Blight or non-Scourge card."
+  },
+  {
+    "id": "2058bafa-a15c-4787-9b9e-4dc7fdf09b74",
+    "internalName": "DrawToMaxStartOfCombat",
+    "name": "Lost Luggage",
+    "description": "On the turn after [deployphase], draw until you have [effect0.power] cards."
+  },
+  {
+    "id": "e54e6cb7-f424-44be-a7d2-869c6fb7bb15",
+    "internalName": "SeleneandSilentBuff",
+    "name": "Lunar Lantern",
+    "description": "<b>Selene</b> units get +[effect1.upgrade.bonusdamage][attack] during [fullmoon]. <b>Silent</b> units get +[effect0.upgrade.bonusdamage][attack] during [newmoon]."
+  },
+  {
+    "id": "82b22203-9da1-4f83-9e84-826fb8d1d280",
+    "internalName": "PyreRevengeAddPyregel",
+    "name": "Magma Core",
+    "description": "Apply [pyregel] [effect0.power] to all enemy units."
+  },
+  {
+    "id": "e55235f7-1d84-43f0-b8f5-037b64b8f582",
+    "internalName": "FirstRoomCardOnAllFloors",
+    "name": "Manifold Mirror",
+    "description": "The first Room card played each battle is applied to all floors."
+  },
+  {
+    "id": "cec4a632-fc04-48ba-b982-ffcd16a0710e",
+    "internalName": "FriendlyUnitsGainDeathwishPermanentHealth",
+    "name": "Martyr's Signet",
+    "description": "Gain [effect0.upgrade.charactertrigger0.effect0.upgrade.bonushp] [health] permanently at the end of combat."
+  },
+  {
+    "id": "8b00c46d-374e-4afb-aa27-526873e242d1",
+    "internalName": "DrawOnSnackPlayed",
+    "name": "Mask of Penumbra",
+    "description": "When you play your first [snack] unit each turn, draw [effect0.power]."
+  },
+  {
+    "id": "fc1f6104-b3c1-4714-ac0f-9c76a6fb1a77",
+    "internalName": "GiveUnitStatsForUpgrades_DH",
+    "name": "Medallion of Superiority",
+    "description": "Units gain +[effect0.power][health] and +[effect1.power][attack] for each upgrade on their card."
+  },
+  {
+    "id": "61fdeafd-21c5-4009-a448-a5c286ac3fc0",
+    "internalName": "ExtraToughTombs",
+    "name": "Melting Spout",
+    "description": "[tomb] units get +[effect0.power][health] and [burnout] [effect1.upgrade.status0.power]."
+  },
+  {
+    "id": "265d9fb6-934f-4b7d-ba12-d3a06c48b610",
+    "internalName": "GoldOnDeath",
+    "name": "Memorial Fund",
+    "description": "Gain [effect0.power][coin] when a friendly unit dies."
+  },
+  {
+    "id": "3a28026e-e44b-4456-b535-7134e7525240",
+    "internalName": "IncreaseMaxCorruption",
+    "name": "Mind Hoard",
+    "description": "Increase [emptycorrupt] by [effect0.power] on each floor."
+  },
+  {
+    "id": "775d24d8-98eb-4f22-ae50-d7069bf05757",
+    "internalName": "MoreCapacity",
+    "name": "Mine Jacks",
+    "description": "+[effect0.power][capacity] on the middle floor."
+  },
+  {
+    "id": "19147050-9859-4cf1-b826-f258f6c48c42",
+    "internalName": "DamageOnGoingDownFloor",
+    "name": "Mold Braces",
+    "description": "Friendly units apply [armor] [effect0.trigger0.effect0.status0.power] to the front friendly unit on [extinguish]."
+  },
+  {
+    "id": "f141d334-b503-48ff-ac21-5f2ad27105dd",
+    "internalName": "MoltenManifold",
+    "name": "Molten Manifold",
+    "description": "<b>[x] Cost</b> cards get +[effect0.power] to their X value when played."
+  },
+  {
+    "id": "e96497a1-3c1e-4adf-b897-8ef09b931d1d",
+    "internalName": "MoonPhaseRoomsGainMagicPower",
+    "name": "Moonstone",
+    "description": "At end of turn, if it is [full], spells in hand gain +[effect0.upgrade.bonusdamage] [magicpower]."
+  },
+  {
+    "id": "b0575799-1511-489d-a05d-b5b2e6bf84c2",
+    "internalName": "NefariousOverflow",
+    "name": "Nefarious Overflow",
+    "description": "[unstable] explosions deal twice as much damage."
+  },
+  {
+    "id": "727e69a6-3a8c-4029-895c-99e9dac0bc0a",
+    "internalName": "Inkbound_NimsOath",
+    "name": "Nim's Oath",
+    "description": "At start of turn, apply [dazed] [effect0.effect0.status0.power] to the front enemy unit on a random floor."
+  },
+  {
+    "id": "a4c87eb7-1c4e-4f63-af08-79f910e5a2e8",
+    "internalName": "MagicPowerWhenCardConsumed",
+    "name": "Notice Stone",
+    "description": "When a card with [consume] is played, all cards gain +[effect0.power] [magicpower] for the rest of this battle."
+  },
+  {
+    "id": "7bc61ac1-f295-4bf5-a978-1c538c8f2e51",
+    "internalName": "LessDeployEmberMoreOtherEmber",
+    "name": "Odi's Totem",
+    "description": "+[effect1.power][ember] per turn. [effect0.power][deploymentember]."
+  },
+  {
+    "id": "656861c9-a96d-4c99-988c-390b75e5d8d4",
+    "internalName": "AlliedClassRelic",
+    "name": "Pact of the First Armageddon",
+    "description": "Drafts only offer selections from your allied clan."
+  },
+  {
+    "id": "623ce968-aae5-4b07-b0c8-071f315031b7",
+    "internalName": "PartFactory",
+    "name": "Part Factory",
+    "description": "On [deployphase], add a random [graft] unit to your hand."
+  },
+  {
+    "id": "94f7f915-2a2d-4b56-afe6-76ce875ba54d",
+    "internalName": "BalatroEventPerkeo",
+    "name": "Perkeo",
+    "description": "At the start of battle, gain a <b>Calcified Ember</b> that converts to <b>Excavated Ember</b> after not playing it once."
+  },
+  {
+    "id": "aa94ad34-ee09-464e-89ff-2a2c2867c097",
+    "internalName": "StrongerSpikes",
+    "name": "Petrified Crucible",
+    "description": "[spikes] deal +[effect0.power] damage per stack."
+  },
+  {
+    "id": "fda361aa-fecc-4adf-b19c-f92af04e0e19",
+    "internalName": "PressurizedBoiler",
+    "name": "Pressurized Boiler",
+    "description": "The Pyre gains [burst] [effect0.status0.power]."
+  },
+  {
+    "id": "ae618996-fea4-431e-8911-f9715f96c898",
+    "internalName": "HealToDamage",
+    "name": "Priory’s Cloak",
+    "description": "When a friendly unit is healed, deal damage to the front enemy unit equal to the amount healed."
+  },
+  {
+    "id": "26c9bc93-f5a6-439d-8239-14c22cbeb02e",
+    "internalName": "ModifyDragonsHoardBattleEnd",
+    "name": "Prismatic Dragonscale",
+    "description": "At the end of battle, gain [effect0.power][dragonshoardicon] if your Pyre took no damage."
+  },
+  {
+    "id": "4446fd0c-f7c3-4a9d-96c3-bd12e4426a76",
+    "internalName": "ProgressPacemaker",
+    "name": "Progress Pacemaker",
+    "description": "The first time you [mix] each turn, [mix] again."
+  },
+  {
+    "id": "f03c7664-0485-4bcf-8bb9-f76321e090c3",
+    "internalName": "ReduceCostUnitIfNoUpgrade",
+    "name": "Purified Soul Shard",
+    "description": "Unit cards without upgrades cost [effect0.power][ember]."
+  },
+  {
+    "id": "44aae53e-ee70-4b2c-8d25-a02f977349ee",
+    "internalName": "PyrePiping",
+    "name": "Pyre Piping",
+    "description": "While the Pyre is at full health, draw +[effect0.power] each turn."
+  },
+  {
+    "id": "394a559b-0c45-4bac-880a-522b04f1780c",
+    "internalName": "EquipmentBoon_DH",
+    "name": "Pyreborne’s Insignia",
+    "description": "When you equip a friendly unit, apply [conduit] [effect0.power]."
+  },
+  {
+    "id": "50e516a6-f27a-4878-9586-c0efce046206",
+    "internalName": "BossEmberDH",
+    "name": "Pyreforged Flame",
+    "description": "+[effect0.power][ember] per turn. +[effect3.power][deploymentember]. [halfbreak]Your Pyre gets +[effect2.pyreattackpower][attack] and +[effect1.pyrehealthpower][pyrehealth]."
+  },
+  {
+    "id": "f7b0c251-7f96-4115-897a-d5b4a40a36ef",
+    "internalName": "BossCapacityDH",
+    "name": "Pyreforged Light",
+    "description": "+[effect0.power][capacity] on each floor. [halfbreak]Your Pyre gets +[effect2.pyreattackpower][attack] and +[effect1.pyrehealthpower][pyrehealth]."
+  },
+  {
+    "id": "401f30f6-6206-4c1c-b014-a8047c01597e",
+    "internalName": "BossIncreaseTurnDrawDH",
+    "name": "Pyreforged Solace",
+    "description": "Draw +[effect0.power] each turn. [halfbreak]Your Pyre gets +[effect2.pyreattackpower][attack] and +[effect1.pyrehealthpower][pyrehealth]."
+  },
+  {
+    "id": "3203c2d3-58f3-4f38-888e-886d8faae758",
+    "internalName": "ExtraUnitUpgrades",
+    "name": "Pyrestone Housing",
+    "description": "Units get an extra upgrade slot."
+  },
+  {
+    "id": "0a6cff92-aefa-4d7f-ae71-615c8e30739b",
+    "internalName": "FirstImpBonus",
+    "name": "Queen’s Tail",
+    "description": "When you summon your first [imp] unit each turn, gain [effect0.power][ember] and draw [effect0.power]."
+  },
+  {
+    "id": "0c50313f-1f07-40c4-8a3e-54748b57981f",
+    "internalName": "DamageShieldOnEquip",
+    "name": "Radiant Arms",
+    "description": "When you equip a friendly unit, apply [damageshield] [effect0.trigger0.effect0.status0.power]."
+  },
+  {
+    "id": "ba26070b-4f6b-4af0-a1ec-2af024b6af87",
+    "internalName": "IncreaseArmorStacks",
+    "name": "Railhammer",
+    "description": "When a friendly unit gains [armor], it gains +[effect0.status0.power] stacks."
+  },
+  {
+    "id": "622860d3-b2ca-45b0-991a-b7745e1dcd5c",
+    "internalName": "DoubleMagebladeDamage",
+    "name": "Razorthin Crescent",
+    "description": "[mageblade] adds an additional <nobr>+[effect0.power][attack]</nobr> per stack."
+  },
+  {
+    "id": "a6b0b657-8893-4cc8-bc62-ec09544c4306",
+    "internalName": "UnitsGainLifesteal",
+    "name": "Refined Void",
+    "description": "Friendly units enter with [lifesteal] [effect0.status0.power]."
+  },
+  {
+    "id": "52c41ba0-f720-4b7e-9dd0-bd318be6acae",
+    "internalName": "EnhanceAttackOnConsume",
+    "name": "Resin Block",
+    "description": "When a friendly unit dies, apply +[effect0.upgrade.bonusdamage][attack] to that unit."
+  },
+  {
+    "id": "b9bddf11-acaa-40fb-bc40-eee83e478424",
+    "internalName": "IncreaseRageDamage",
+    "name": "Resonant Shard",
+    "description": "[rage] adds an additional <nobr>+[effect0.power][attack]</nobr> per stack."
+  },
+  {
+    "id": "4778bb46-27e4-49ae-aa5d-750813ceb6d0",
+    "internalName": "RootBeforePyre",
+    "name": "Rootsplit Mask",
+    "description": "Apply [rooted] to enemy units when they enter the floor below the Pyre Room."
+  },
+  {
+    "id": "270356af-16bd-4433-a0b2-3e5bb94ef890",
+    "internalName": "FrostbiteOnEnemies",
+    "name": "Rules of Containment",
+    "description": "Enemy units enter with [frostbite] [effect0.status0.power]."
+  },
+  {
+    "id": "e6a167d5-f57e-4a02-a0f0-b8cf9373c838",
+    "internalName": "WhelpsGainExtinguishHealPyre",
+    "name": "Sacrificial Kris",
+    "description": "Apply [pyregel] [effect0.trigger0.effect0.status0.power] to enemy units when a Whelp dies."
+  },
+  {
+    "id": "9a38370b-150c-45bd-9e3e-93a688a04850",
+    "internalName": "CardDrawOnHeal",
+    "name": "Sap Tap",
+    "description": "The first time each turn a friendly unit is healed, draw [effect0.power]."
+  },
+  {
+    "id": "3accd42e-3f82-4bf1-9026-29a624d3dde5",
+    "internalName": "ShroomsGainSapDecay",
+    "name": "Sapsuckling Spring",
+    "description": "[shroom] units apply [decay] [effect0.trigger0.effect0.status0.power] to enemy units on [summon]."
+  },
+  {
+    "id": "68ef2523-5c2e-4660-b96d-00b1c0485f54",
+    "internalName": "SpawnWithArmor",
+    "name": "Scorched Steel",
+    "description": "Friendly units enter with [armor] [effect0.status0.power]."
+  },
+  {
+    "id": "55ca34e9-047b-4b93-b390-d8d228a43261",
+    "internalName": "SpawnWithRage",
+    "name": "Scorching Restraints",
+    "description": "Friendly units enter with [rage] [effect0.status0.power]."
+  },
+  {
+    "id": "b1d918d8-1fa6-4e6d-b523-5f7f339e5af8",
+    "internalName": "ExtraSpellWeakness",
+    "name": "Seer Orb",
+    "description": "When applying [spellweakness], apply [effect0.status0.power] more."
+  },
+  {
+    "id": "f302d4a1-13ba-4907-a26d-f0d8eead6f2e",
+    "internalName": "DamageOnCorruptPlay",
+    "name": "Serrated Mandibles",
+    "description": "When one or more [corrupt] are added to a floor on your turn, apply [corruptpoison] [effect0.status0.power] to a random enemy unit, twice."
+  },
+  {
+    "id": "b6548209-3ccf-4deb-9896-f07d5df3dab9",
+    "internalName": "AddSnackOnKill",
+    "name": "Shadelamp",
+    "description": "The first time each turn an enemy unit dies, add [effect0.power] [snack] units to hand."
+  },
+  {
+    "id": "4687feca-a053-48ed-b208-81dc6dfc6e72",
+    "internalName": "UnitsGainStealthOnSlayPlusAttack",
+    "name": "Shadow's Sheath",
+    "description": "Gain [stealth] [effect0.status0.power]"
+  },
+  {
+    "id": "15f3c641-14ba-4305-8c9f-cdb2ebb4e572",
+    "internalName": "BigDamageFromManyMorsels",
+    "name": "Shadowbox",
+    "description": "When you play your 20th [snack] unit of the battle, deal [effect0.power] damage to enemy units on all floors."
+  },
+  {
+    "id": "c9b18f6f-20d1-4228-bfab-b740609db8dc",
+    "internalName": "IncreaseArmorStacks_DH",
+    "name": "Shaleshell",
+    "description": "After using an ability, friendly units gain [armor] [effect0.power]."
+  },
+  {
+    "id": "be25af24-9516-4ed2-9cf1-c756a381a928",
+    "internalName": "PurgeChampionReward",
+    "name": "Shardsoul",
+    "description": "+[effect0.power][ember] per turn. +[effect1.power][deploymentember]. +[effect2.power][capacity] on each floor. Draw +[effect3.power] each turn. "
+  },
+  {
+    "id": "72706202-526e-4377-9745-7df40a26ba7d",
+    "internalName": "WhelpDragonAttack_DH",
+    "name": "Sharpened Teeth",
+    "description": "Dragons and Whelps gain +[effect0.power][attack]."
+  },
+  {
+    "id": "8f46fde9-0c75-49ba-9f58-3063864f81bf",
+    "internalName": "FutureDraftsAreRares",
+    "name": "Shattered Halo",
+    "description": "Clan card drafts only offer rares."
+  },
+  {
+    "id": "a42d2f85-7b53-4d2b-9979-5e6269b4e01c",
+    "internalName": "StartOfTurnPropagate",
+    "name": "Shroomponics",
+    "description": "At start of turn, friendly units [propagate] [effect0.power]."
+  },
+  {
+    "id": "be9b4dd1-c0ba-41bd-a276-108ca7dad0fa",
+    "internalName": "ChanceToSilence",
+    "name": "Sigiled Seaweed",
+    "description": "Apply [mute] [effect0.effect0.status0.power] when an enemy unit enters your train."
+  },
+  {
+    "id": "e013b17d-753b-47b8-a837-02af85addb4b",
+    "internalName": "MoonPhaseAddArmorToSilent",
+    "name": "Silent Sigil",
+    "description": "When it becomes [new], apply [armor] [effect0.status0.power] to friendly Silent units."
+  },
+  {
+    "id": "aab4971f-05c6-430a-8a6a-dfb654a41b0c",
+    "internalName": "SilverIncreasedCapacity",
+    "name": "Silver Capacity",
+    "description": "+[effect0.power][capacity]."
+  },
+  {
+    "id": "4a51a457-9c50-4623-b8f5-e1bd9aac561a",
+    "internalName": "SilverIncreasedDraw",
+    "name": "Silver Draw",
+    "description": "Draw +[effect0.power] each turn."
+  },
+  {
+    "id": "1a69fbff-9f1d-4c98-92ff-a63e0ac520c5",
+    "internalName": "SilverIncreasedEmber",
+    "name": "Silver Ember",
+    "description": "+[effect0.power][ember] and +[effect1.power][deploymentember]."
+  },
+  {
+    "id": "a19cac7c-b2e0-42bd-bc1e-d180e17a1c15",
+    "internalName": "CheaperBlightScourge",
+    "name": "Sinner's Salve",
+    "description": "Blights and Scourges cost 0[ember]."
+  },
+  {
+    "id": "4200307a-616d-4cbb-a54e-527c5dc0f492",
+    "internalName": "GiveSpellStatsForUpgrades_DH",
+    "name": "Sizzling Firecracker",
+    "description": "Spells gain +[effect0.power] damage for each upgrade on their card."
+  },
+  {
+    "id": "297c5b7b-efb1-4834-96e0-de4a7e42ccbc",
+    "internalName": "RandomUnitEveryFloor",
+    "name": "Sketches of Salvation",
+    "description": "On the turn after [deployphase], summon a random unit from your deck on each floor."
+  },
+  {
+    "id": "55cf29f3-bc0d-4b5f-929e-07d4629141b3",
+    "internalName": "HymnistsApplyValorOnSummon",
+    "name": "Skysong Trumpet",
+    "description": "Summoning a Hymnist applies [valor] [effect0.status0.power] to friendly units."
+  },
+  {
+    "id": "f4c76f11-37d9-4bb5-867a-4d99b7cfa270",
+    "internalName": "IncreasePyregelStacks",
+    "name": "Sparkflint Catalyst",
+    "description": "When a unit without [pyregel] gains [pyregel], it gains +[effect0.status0.power] stacks."
+  },
+  {
+    "id": "b037ec04-6164-4cd8-8b9d-3bc420c29351",
+    "internalName": "TrainRoomInstallFloor2AtStartOfCombat",
+    "name": "Spell Sanctum Mod",
+    "description": "At the start of battle, apply <b>Spell Sanctum</b> on the second floor."
+  },
+  {
+    "id": "644749c2-6ee3-4ce6-91ed-420077ee0193",
+    "internalName": "AvariceOnSummon",
+    "name": "Spiritbreaker’s Charge",
+    "description": "After using an ability, friendly units gain +[effect0.power][attack]."
+  },
+  {
+    "id": "9cc85dbb-d0ae-409b-8f26-41d2202eb1e0",
+    "internalName": "ReduceSpellCostOfCheaper",
+    "name": "Split Anvil",
+    "description": "When you play a spell, spells in hand that cost less are reduced to 0[ember] for the turn."
+  },
+  {
+    "id": "25166141-810b-46ae-ac48-b5560083355a",
+    "internalName": "AddAttackToFunguy",
+    "name": "Spotted Spore",
+    "description": "[funguy] gain +[effect0.power][attack] per [troop] stack."
+  },
+  {
+    "id": "357c7265-74d0-4567-b793-d2fbac464d82",
+    "internalName": "AddConduitOnSpawn",
+    "name": "Stardust Treat",
+    "description": "The first unit you summon each turn gains [conduit] [effect0.status0.power]."
+  },
+  {
+    "id": "b2868935-103c-4d27-ae48-a96d947c05ed",
+    "internalName": "SteelStockpile",
+    "name": "Steel Stockpile",
+    "description": "Conserve up to [effect0.power] [forgepoints] between battles."
+  },
+  {
+    "id": "8f22145d-5c41-45da-8abf-95bc5f369648",
+    "internalName": "SurgeonsStitcher",
+    "name": "Surgeon's Suture",
+    "description": "When you equip a friendly unit, restore them to full health."
+  },
+  {
+    "id": "7cf3a2a3-afae-48fc-8721-365a5b056b8b",
+    "internalName": "CooldownOnDamage_DH",
+    "name": "Taskmaster’s Lash",
+    "description": "When you damage your own unit, reduce [cooldown] by [effect0.powerabs]."
+  },
+  {
+    "id": "38990528-6639-4cb2-b310-4e14193256a0",
+    "internalName": "DamageOnEaten",
+    "name": "Teeth of Gold",
+    "description": "Deal [effect0.power] [piercing] damage to the lowest health enemy unit when a unit is [eaten]."
+  },
+  {
+    "id": "98989cbb-c729-4f87-8240-08f448db96d8",
+    "internalName": "ChanceForSpellWeakness",
+    "name": "Tethys’ Scales",
+    "description": "[effect0.power]% chance to apply [spellweakness] [effect0.effect0.status0.power] when an enemy unit enters your train."
+  },
+  {
+    "id": "1fd244de-7d7b-4345-974b-4e5bf287a3df",
+    "internalName": "AwokenRegen",
+    "name": "The Bloating Fungus",
+    "description": "[regen] restores +[effect0.power] health per stack."
+  },
+  {
+    "id": "b0972732-ea21-42d0-844d-05fb5ff028e6",
+    "internalName": "Inkbound_Clepsydranium",
+    "name": "The Clepsydranium",
+    "description": "Gain [conduit] [effect0.status0.power]."
+  },
+  {
+    "id": "3b6780ab-a1e8-443d-9ddb-5caedbd87775",
+    "internalName": "ModifyDragonsHoardBattleStart",
+    "name": "The Dragonstone",
+    "description": "Gain [effect0.power][dragonshoardicon] on the first turn of battle."
+  },
+  {
+    "id": "3e200d1f-7ba9-4a6e-a09d-5625f25b01ac",
+    "internalName": "ConserveEmber",
+    "name": "The Unbroken Horn",
+    "description": "Conserve [ember] between turns and [deployphase]."
+  },
+  {
+    "id": "2d367bde-7616-4804-a6c9-910060ae5fd7",
+    "internalName": "StingBuffPiercing",
+    "name": "Thorn Casing",
+    "description": "<b>Sting</b> spells get +[effect0.upgrade.bonusdamage] [magicpower] and [piercing]."
+  },
+  {
+    "id": "5e5d863b-514c-4026-a9b0-ffe56af2a3eb",
+    "internalName": "AddStingToHand",
+    "name": "Thornfruit",
+    "description": "At start of turn, add a <b>Sting</b> spell to your hand."
+  },
+  {
+    "id": "76511782-d2c1-43d1-9878-e465758017d8",
+    "internalName": "RebalanceValor",
+    "name": "Titan's Edict",
+    "description": "[valor] grants an additional +[effect0.power] [armor] per stack."
+  },
+  {
+    "id": "d2de397e-6fce-442f-a9e4-c3f3ee7bdbcf",
+    "internalName": "FreezeReduceCost",
+    "name": "Titan’s Claws",
+    "description": "At end of turn, [freeze] cards are reduced to [effect0.power][ember] until played or discarded."
+  },
+  {
+    "id": "b6e80269-efdd-4e28-97b3-8b19e8236b2e",
+    "internalName": "DamageOnCardPlayed",
+    "name": "Token of a Traitor",
+    "description": "Playing a spell deals [effect0.power] damage to a random enemy unit on that floor."
+  },
+  {
+    "id": "5a96d89f-d7c0-49fa-88d1-8ec75a8f3140",
+    "internalName": "SpellWeaknessBelowPyre",
+    "name": "Totem Fragment",
+    "description": "Apply [spellweakness] [effect0.status0.power] to enemy units when they enter the floor below the Pyre Room."
+  },
+  {
+    "id": "2d2450a5-4ed5-4d9a-bba2-15c9eb0eee6d",
+    "internalName": "DamageOnConsume",
+    "name": "Traitor’s Quill",
+    "description": "When a card with [consume] is played, deal [effect0.power] damage to the front enemy unit."
+  },
+  {
+    "id": "dfe0d28c-ff6a-4a8b-8290-aefb32d0c1d6",
+    "internalName": "BalatroEventTriboulet",
+    "name": "Triboulet",
+    "description": "Friendly units gain +[effect0.power][health] for each rare card in your deck."
+  },
+  {
+    "id": "f12924bc-0600-4de0-ae2a-93534f251eb1",
+    "internalName": "TunedGear",
+    "name": "Tuning Gear",
+    "description": "Friendly units enter with [burst] [effect0.status0.power]."
+  },
+  {
+    "id": "b7207406-3c55-4771-b9c9-ed99dd9e1f9b",
+    "internalName": "CopyFirstConsumePlayed",
+    "name": "Twin Minds",
+    "description": "Create a permanent copy of the first [consume] card played each battle."
+  },
+  {
+    "id": "e5d7c9d0-c0a3-4b0c-97cf-6def6ad287e9",
+    "internalName": "StartOfTurnAddFunguysPerDeckSize",
+    "name": "Twisting Mycelium",
+    "description": "On turn start [spawn] [effect0.effect0.status0.power] on each floor per [effect0.power] cards in your Deck."
+  },
+  {
+    "id": "f6a4e405-98b9-4eeb-bae1-50cb204d12ed",
+    "internalName": "StewardSacrificeDamage",
+    "name": "Unstable Pyresparks",
+    "description": "<b>Shield Steward</b> and <b>Spear Steward</b> units gain the <b>Boom</b> Ability."
+  },
+  {
+    "id": "8503360a-26b2-4b71-9334-4c6014ad397f",
+    "internalName": "PyreHeartSon",
+    "name": "Unstable Shard",
+    "description": "Friendly units get +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "4fbb0cca-26cd-4510-af02-66694c7edfd3",
+    "internalName": "DrawCardWhenConsumePlayed",
+    "name": "Verdant Cycle",
+    "description": "The first time each turn a spell card with [consume] is played, draw [effect0.power]."
+  },
+  {
+    "id": "a67438aa-e1d7-45d6-bf62-fceddd2a723f",
+    "internalName": "GainBonusOnThreeCardsPlayed",
+    "name": "Versatile Emberstaff",
+    "description": "When you play three different kinds of cards in a turn, draw [effect0.power] and gain [effect0.secondarypower][ember]."
+  },
+  {
+    "id": "5cad6ad0-769b-46d3-9464-514b8e74190a",
+    "internalName": "VoidPortal",
+    "name": "Void Fragment",
+    "description": "At the end of the entire battle, purge a card."
+  },
+  {
+    "id": "d892106c-dbbc-40ac-bf0b-902882cdc69d",
+    "internalName": "ReduceStarterCost",
+    "name": "Vola's Tuning Fork",
+    "description": "Starter cards cost -[effect0.upgrade.costreduction][ember]."
+  },
+  {
+    "id": "834f4c02-2987-469c-8634-eac97f2f67c8",
+    "internalName": "RandomCardCostOnDraw",
+    "name": "Volatile Gauge",
+    "description": "When you draw any non-Champion card, its cost is randomized between 0[ember] and 3[ember]. Draw +[effect1.power] each turn."
+  },
+  {
+    "id": "22f5ff29-69be-4043-9fe1-245392ea3c95",
+    "internalName": "StealthWaxers",
+    "name": "Votive Key",
+    "description": "Apply [endless] to the first friendly unit played each turn."
+  },
+  {
+    "id": "724a1c19-192f-48c1-8099-8ae3ecb9c1e5",
+    "internalName": "AddStatsToSoloUnits",
+    "name": "Wanderer's Talisman",
+    "description": "At start of turn, friendly units gain +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] if they are the only friendly unit on the floor."
+  },
+  {
+    "id": "a5d67620-a9ec-4257-91b5-305336e11987",
+    "internalName": "ExtraDeathTrigger",
+    "name": "Waxer Snuffer",
+    "description": "[extinguish] triggers an additional time."
+  },
+  {
+    "id": "51d95691-d59e-42f1-84ba-8c530743df69",
+    "internalName": "ChanceToNotConsume",
+    "name": "Wing Clippings",
+    "description": "Spell cards with [consume] have a [effect0.power]% chance to be discarded instead."
+  },
+  {
+    "id": "f3f07b9b-1349-41d0-abab-bd5ec04d81e4",
+    "internalName": "CardDrawOnCardPlay",
+    "name": "Winged Steel",
+    "description": "After [deployphase], when you play your third card of the turn, draw [effect0.power]."
+  },
+  {
+    "id": "d1daea7e-3346-47df-a756-c839b044e5f3",
+    "internalName": "MorselsGetDamageShield",
+    "name": "Winged Technology",
+    "description": "[snack] units enter with [damageshield] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "99814a66-c170-4b45-a466-6e164a125c59",
+    "internalName": "Inkbound_WolosBloodletter",
+    "name": "Wolo's Bloodletter",
+    "description": "Friendly units get +[effect1.power][attack]. At end of combat, deal [effect0.power] damage to friendly units."
+  },
+  {
+    "id": "d916bcc3-85ff-49ee-937d-32d7253a4e4d",
+    "internalName": "OnDecayDeathApplyStatusEffects",
+    "name": "World-ending Strain",
+    "description": "When a unit dies to [decay], their [decay] is spread among enemy units."
+  },
+  {
+    "id": "815a25e7-2fed-4cb2-a568-79af12cd7116",
+    "internalName": "StarterWurmRelic",
+    "name": "Wurmtooth",
+    "description": "Clan starter cards are [infused].<br>One card in each draft pack will be [infused]."
+  },
+  {
+    "id": "2bd14ebc-1589-4652-a002-54013f0eace4",
+    "internalName": "BalatroEventYorick",
+    "name": "Yorick",
+    "description": "When a card with [consume] is played, gain [effect0.power][coin]."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "22bd833d-df05-4771-bfe2-85c1b335e2aa",
+    "internalName": "TfbUnlockRelicDataB",
+    "name": "Dominion's Essence",
+    "description": "A mote of the Titan of Dominion's essence. It was used to corrupt angels, but now it can be used to reach the Titan."
+  },
+  {
+    "id": "8ac8d3b0-cb1d-4d91-8e19-3de6e5ede689",
+    "internalName": "TfbUnlockRelicDataC",
+    "name": "Entropy's Essence",
+    "description": "A mote of the Titan of Entropy's essence. It was used to corrupt angels, but now it can be used to reach the Titan."
+  },
+  {
+    "id": "653c9f58-e8bf-4a21-a5d4-52921d0b6893",
+    "internalName": "TfbUnlockRelicDataA",
+    "name": "Savagery's Essence",
+    "description": "A mote of the Titan of Savagery's essence. It was used to corrupt angels, but now it can be used to reach the Titan."
+  }
+]

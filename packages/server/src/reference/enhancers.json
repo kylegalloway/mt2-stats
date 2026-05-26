@@ -1,0 +1,536 @@
+[
+  {
+    "id": "e9e8dd0e-e0f6-405c-94fa-21fcaf1c1a64",
+    "internalName": "ClippedWingsWing2RewardEnhancer",
+    "name": "Archus' Wing",
+    "description": "+[effect0.upgrade.bonusdamage][attack]. +[effect0.upgrade.bonushp][health]. [ability]: Flight."
+  },
+  {
+    "id": "0b1e55e1-1f87-4285-a6db-8ec6370d115f",
+    "internalName": "MajorAbsolutionCardUpgrade",
+    "name": "Ascetic Absolution",
+    "description": "<b>Summon</b>: Gain [effect0.upgrade.charactertrigger0.effect0.power][ember]."
+  },
+  {
+    "id": "e0f285ae-41cb-45cb-931a-9827d1f79cb1",
+    "internalName": "MajorPenanceCardUpgrade",
+    "name": "Ascetic Penance",
+    "description": "[emberdrain] [effect0.upgrade.status0.power]. <b>Summon</b>: Gain [effect0.upgrade.charactertrigger0.effect0.power][ember]."
+  },
+  {
+    "id": "47f4bbd1-cf67-4fa6-b1d9-7cd7912e9cb7",
+    "internalName": "PathAngelUnitAbilityBenevolence",
+    "name": "Benevolence",
+    "description": "Gain <b>Benevolence</b> Ability."
+  },
+  {
+    "id": "4787851e-3669-4d34-96b2-1c61be585310",
+    "internalName": "SoulSavior_UnitUpgradeClanBanishedAddValor",
+    "name": "Braveslab",
+    "description": "Upgrade a unit with [valor] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "f9a886e5-5dd5-4833-aac7-d034b609a0d0",
+    "internalName": "UnitUpgradeClanBanishedAddValor",
+    "name": "Bravestone",
+    "description": "Upgrade a unit with [valor] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "1fc20a57-e06a-41f7-abbb-808291844492",
+    "internalName": "SoulSavior_UnitUpgradeClanRailforgedForge",
+    "name": "Burstslab",
+    "description": "Upgrade a unit with [burst] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "e3ff053a-0c57-49fa-a679-3de7ea6cd848",
+    "internalName": "UnitUpgradeClanRailforgedForge",
+    "name": "Burststone",
+    "description": "Upgrade a unit with [burst] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "81be1dda-5523-4e26-af12-03ae8c9ce262",
+    "internalName": "GenericDuplicator",
+    "name": "Card Duplicator",
+    "description": "Duplicate any card except your Champion."
+  },
+  {
+    "id": "88a1c4c8-b3e6-4e1e-8b3f-f65fe5c09882",
+    "internalName": "CardDuplicator",
+    "name": "Card Replicator",
+    "description": "Duplicate any card except your Champion."
+  },
+  {
+    "id": "15b51631-7f09-42a7-8041-341f676fa491",
+    "internalName": "CardDuplicator0CostAnnihilate",
+    "name": "Card Replicator",
+    "description": "Create [effect0.power] copies of any non-Champion card."
+  },
+  {
+    "id": "bcba7da6-5f71-4d75-a288-9ecefa003489",
+    "internalName": "PathAngelUnitAbilityCourage",
+    "name": "Courage",
+    "description": "Gain <b>Courage</b> Ability."
+  },
+  {
+    "id": "513c9a78-fd4c-432c-9e21-7a66171cf7df",
+    "internalName": "ClippedWingsWing1RewardEnhancer",
+    "name": "Discarded Wings",
+    "description": "+[effect0.upgrade.bonusdamage][attack]. +[effect0.upgrade.bonushp][health]. [ability]: Flight."
+  },
+  {
+    "id": "9bb19bc9-d1dd-43db-82f6-62bb676eecff",
+    "internalName": "UnitUpgradeDominionSummonAlly",
+    "name": "Dominating Authority",
+    "description": "<b>Summon</b>: Spawn a random friendly unit from your deck."
+  },
+  {
+    "id": "cc3b1bc1-89fd-455d-a3d6-b86e3e161335",
+    "internalName": "UnitUpgradeDominionStrike",
+    "name": "Dominating Control",
+    "description": "Add [meleeweakness] [effect0.upgrade.charactertrigger0.effect0.status0.power] and [spellweakness] [effect0.upgrade.charactertrigger0.effect1.status0.power] on [strike]."
+  },
+  {
+    "id": "19ff816f-5540-4242-8f93-19fa32907b10",
+    "internalName": "UnitUpgradeDominionCorrupt",
+    "name": "Dominating Power",
+    "description": "+[effect0.upgrade.bonusdamage][attack]. <b>Strike</b>: Apply [corruption] [effect0.upgrade.charactertrigger0.effect0.status0.power]."
+  },
+  {
+    "id": "b378ae0d-2bfe-44ea-b8c6-f3457a080bf0",
+    "internalName": "SoulSavior_UnitUpgradeDuality",
+    "name": "Dualslab",
+    "description": "Upgrade a unit to gain [duality], [rage] [effect0.upgrade.status1.power], [regen] [effect0.upgrade.status2.power], and [spikes] [effect0.upgrade.status3.power]."
+  },
+  {
+    "id": "7cf6c150-ebb5-4c7b-b58e-bb61277e8799",
+    "internalName": "UnitUpgradeDuality",
+    "name": "Dualstone",
+    "description": "Upgrade a unit to gain [duality]."
+  },
+  {
+    "id": "584ed916-e6b5-4483-b9b7-be25f730b45e",
+    "internalName": "SpellDuplicator",
+    "name": "Duplicate Spell",
+    "description": ""
+  },
+  {
+    "id": "3e53b16d-86e9-43c5-b678-408dcfdd3105",
+    "internalName": "SoulSavior_UnitUpgradeClanWurmBuffCorruptcost",
+    "name": "Echoslab",
+    "description": "Upgrade a unit with +[effect0.upgrade.roommodifier0.power][attack] per [corrupt]."
+  },
+  {
+    "id": "9e2d80ca-4035-4610-bfa4-ccd22732dc5a",
+    "internalName": "UnitUpgradeClanWurmBuffCorruptcost",
+    "name": "Echostone",
+    "description": "Upgrade a unit with +[effect0.upgrade.roommodifier0.power][attack] per [corrupt]."
+  },
+  {
+    "id": "7301ebb3-4d99-46b9-b4bd-aeabf530fd0a",
+    "internalName": "SpellUpgradeReduceCost",
+    "name": "Emberstone",
+    "description": "Upgrade a spell to cost <nobr>-[effect0.upgrade.costreduction][ember].</nobr>"
+  },
+  {
+    "id": "aa091f01-0547-43a2-b34f-bd4800825423",
+    "internalName": "SoulSavior_SpellUpgradeReduceCost",
+    "name": "Emberstone+",
+    "description": "Upgrade a spell to cost <nobr>-[effect0.upgrade.costreduction][ember].</nobr>"
+  },
+  {
+    "id": "7c80533f-bdcd-439c-b4cf-5dfa182d0e2b",
+    "internalName": "SpellUpgradeTitanEntropyReduceCost3",
+    "name": "Entropic Energy",
+    "description": "Upgrade a spell to cost <nobr>-[effect0.upgrade.costreduction][ember].</nobr>"
+  },
+  {
+    "id": "c7d2499a-9cc8-4a1d-bfe1-af4df31ede70",
+    "internalName": "SpellUpgradeTitanEntropyMagicPowerIfUnplayed",
+    "name": "Entropic Growth",
+    "description": "[permafrost]. [reserve]: Permanently gain +[effect0.upgrade.trigger0.effect0.upgrade.bonusdamage] [magicpower]."
+  },
+  {
+    "id": "0c320860-8da0-4c16-9f2a-9e9f7bad9292",
+    "internalName": "SpellUpgradeTitanEntropyAddJuice3",
+    "name": "Entropic Stone",
+    "description": "Upgrade a spell to gain [juice3]."
+  },
+  {
+    "id": "4cd37328-eb6e-4c4e-aa61-53492dfe8035",
+    "internalName": "SpellUpgradeTraitRemoveConsume",
+    "name": "Eternalstone",
+    "description": "Upgrade a spell to permanently remove [consume]."
+  },
+  {
+    "id": "d968e210-0d44-47c9-b783-f0c90dfe757b",
+    "internalName": "InscryptionEventFecundityCardUpgrade",
+    "name": "Fecundity",
+    "description": "When played, add a copy of this unit to your hand. The copy loses <b>Fecundity</b> and costs +[effect0.upgrade.trigger0.effect0.upgrade.costreductionabs][ember]."
+  },
+  {
+    "id": "0d4db485-50e8-41ca-8c51-4708152c8aa7",
+    "internalName": "MinorAbsolutionCardUpgrade",
+    "name": "Frailty Absolution",
+    "description": "<b>Celebrate</b>: Permanently gain [effect0.upgrade.charactertrigger0.effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "aa576c97-46fa-4ee8-92d8-05be499916ca",
+    "internalName": "MinorPenanceCardUpgrade",
+    "name": "Frailty Penance",
+    "description": "[fragile]. <b>Celebrate</b>: Permanently gain [effect0.upgrade.charactertrigger0.effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "c6fedf2a-9e1a-45fc-b1e5-6452cdc65d30",
+    "internalName": "SoulSavior_UnitUpgradeClanLazarusLeagueAddReanimate",
+    "name": "Frankenslab",
+    "description": "Upgrade a unit with [undying] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "f8077d04-2fb2-4b96-9ff8-379ff5cff01d",
+    "internalName": "UnitUpgradeClanLazarusLeagueAddReanimate",
+    "name": "Frankenstone",
+    "description": "Upgrade a unit with [undying] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "a13a7545-0bc8-4c30-aa0e-da651894cebb",
+    "internalName": "SpellUpgradeTraitAddPermafrost",
+    "name": "Freezestone",
+    "description": "Upgrade a spell to to cost <nobr>-[effect0.upgrade.costreduction][ember]</nobr> and gain [permafrost]."
+  },
+  {
+    "id": "bdb51164-fef6-4c90-8ee2-ed3d27b79fcf",
+    "internalName": "SoulSavior_SpellUpgradeTraitAddPermafrost",
+    "name": "Freezestone+",
+    "description": "Upgrade a spell to to cost <nobr>-[effect0.upgrade.costreduction][ember]</nobr> and gain [permafrost]."
+  },
+  {
+    "id": "5436a0ad-7380-49e4-b888-e5a7c2e3f557",
+    "internalName": "SoulSavior_UnitUpgradeMultistrike",
+    "name": "Frenzyslab",
+    "description": "Upgrade a unit with [multistrike] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "0016b165-11a9-4a26-8837-3b2895bc39f8",
+    "internalName": "UnitUpgradeMultistrike",
+    "name": "Frenzystone",
+    "description": "Upgrade a unit with [multistrike] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "6ca05540-2287-4afd-9126-cd950d00e91f",
+    "internalName": "SoulSavior_UnitUpgradeClanHellhornedAddRage",
+    "name": "Furyslab",
+    "description": "Upgrade a unit with [rage] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "d00f4776-f11a-4c9c-a62f-bf9a95eaa52a",
+    "internalName": "UnitUpgradeClanHellhornedAddRage",
+    "name": "Furystone",
+    "description": "Upgrade a unit with [rage] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "55698758-21e8-4e9a-b48d-f6a6569ba531",
+    "internalName": "SoulSavior_UnitUpgradeClanLunaCovenAddConduit",
+    "name": "Glimmerslab",
+    "description": "Upgrade a unit with [conduit] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "9d4d6543-05b9-418e-9989-8e052afa8726",
+    "internalName": "UnitUpgradeClanLunaCovenAddConduit",
+    "name": "Glimmerstone",
+    "description": "Upgrade a unit with [conduit] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "ad3cb493-47bb-42e4-9e89-4178717f537d",
+    "internalName": "SoulSavior_UnitUpgradeClanPyreborneAddAvarice",
+    "name": "Greedslab",
+    "description": "Upgrade a unit with [avarice] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "4f08fe45-138e-4fbc-afdf-56bc83c2b4d0",
+    "internalName": "UnitUpgradeClanPyreborneAddAvarice",
+    "name": "Greedstone",
+    "description": "Upgrade a unit with [avarice] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "d5f8302f-4222-4223-827a-66c8318eb227",
+    "internalName": "SoulSavior_UnitUpgradeStatsHealth",
+    "name": "Heartslab",
+    "description": "Upgrade a unit with +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "f0c610cd-0b6b-48af-8c61-9d23dbdfea34",
+    "internalName": "UnitUpgradeStatsHealth",
+    "name": "Heartstone",
+    "description": "Upgrade a unit with +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "3e513634-3a17-4db0-9756-55f35cc81d53",
+    "internalName": "SpellUpgradeTraitAddPyreHealing",
+    "name": "Holystone",
+    "description": "Heal your Pyre equal to the spell's base [ember] cost."
+  },
+  {
+    "id": "b0c6529e-40f3-4d0a-86dc-4d2f98e0680b",
+    "internalName": "SoulSavior_UnitUpgradeEndless",
+    "name": "Immortalslab",
+    "description": "Gain [endless] and -[effect0.upgrade.costreduction][ember]."
+  },
+  {
+    "id": "2ce018b5-2b43-4ecf-8567-696d4fd8c119",
+    "internalName": "UnitUpgradeEndless",
+    "name": "Immortalstone",
+    "description": "Upgrade a unit with [endless]."
+  },
+  {
+    "id": "0454db73-87f1-4767-ae96-053928acc008",
+    "internalName": "SpellUpgradeTraitAddRetain",
+    "name": "Keepstone",
+    "description": "Upgrade a spell to gain [retain]."
+  },
+  {
+    "id": "0aad43a6-2504-4bbd-8c2a-d2413badfee9",
+    "internalName": "SoulSavior_UnitUpgradeBigger",
+    "name": "Largeslab",
+    "description": "Upgrade a unit with <nobr>+[effect0.upgrade.bonussize][capacity]</nobr>, +[effect0.upgrade.bonusdamage][attack], and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "e1646fd5-9245-431a-a07f-580c3a033347",
+    "internalName": "UnitUpgradeBigger",
+    "name": "Largestone",
+    "description": "Upgrade a unit with <nobr>+[effect0.upgrade.bonussize][capacity]</nobr>, +[effect0.upgrade.bonusdamage][attack], and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "ae6a4497-ee40-4c10-9147-0cb6531d6d87",
+    "internalName": "InscryptionEventManyLivesCardUpgrade",
+    "name": "Many Lives",
+    "description": "[undying] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "5e712157-0e7e-47e3-a1f4-f9bfcb0d5086",
+    "internalName": "SoulSavior_UnitUpgradeClanUnderlegionAddRegen",
+    "name": "Mossyslab",
+    "description": "Upgrade a unit with +[effect0.upgrade.bonushp][health] and [regen] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "fc20f10e-27d7-4c3c-bd7b-7bf80b901655",
+    "internalName": "UnitUpgradeClanUnderlegionAddRegen",
+    "name": "Mossystone",
+    "description": "Upgrade a unit with +[effect0.upgrade.bonushp][health] and [regen] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "015f4d9d-3a87-4053-8e30-45a80fdf78ee",
+    "internalName": "SpellMagicPower",
+    "name": "Powerstone",
+    "description": "Upgrade a spell with +[effect0.upgrade.bonusdamage] [magicpower]."
+  },
+  {
+    "id": "9277f6a2-6bd5-433b-8630-3cfa4192dd29",
+    "internalName": "SoulSavior_SpellMagicPower",
+    "name": "Powerstone+",
+    "description": "Upgrade a spell with +[effect0.upgrade.bonusdamage] [magicpower]."
+  },
+  {
+    "id": "558792b8-ffb9-454e-b63e-b68e5cd4474d",
+    "internalName": "PurifyingFlameEnhancer",
+    "name": "Purified Essence",
+    "description": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health]."
+  },
+  {
+    "id": "64dcbb35-d025-412b-aab4-0ac92be06097",
+    "internalName": "CultOfTheLambRedCrown",
+    "name": "Red Crown",
+    "description": "<b>Endless</b>. <b>Summon</b>: Equip a random equipment."
+  },
+  {
+    "id": "057e51ca-8a7c-46f4-8fef-92adabf71c37",
+    "internalName": "SoulSavior_UnitUpgradeClanStygianIncantArmor",
+    "name": "Runeslab",
+    "description": "Upgrade a unit with [incant]: Gain [armor] [effect0.upgrade.charactertrigger0.effect0.status0.power]."
+  },
+  {
+    "id": "70dbb13a-a4f0-44bd-bcd5-9c5b94860cf5",
+    "internalName": "UnitUpgradeClanStygianIncantArmor",
+    "name": "Runestone",
+    "description": "Upgrade a unit with [incant]: Gain [armor] [effect0.upgrade.charactertrigger0.effect0.status0.power]."
+  },
+  {
+    "id": "5399193e-e835-424f-8cbf-8021df1bd9c4",
+    "internalName": "UnitUpgradeTitanSavageryRevenge",
+    "name": "Savage Heart",
+    "description": "[rage] [effect0.upgrade.status0.power]. [revenge]: Permanently gain [rage] [effect0.upgrade.charactertrigger0.effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "0fdc9b41-3510-48f1-b269-8233479632e6",
+    "internalName": "UnitUpgradeTitanSavageryTitanskin",
+    "name": "Savage Skin",
+    "description": "[titanskin] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "022ef148-507a-452f-9901-f3e75767c8e2",
+    "internalName": "UnitUpgradeTitanSavageryMultistrike",
+    "name": "Savage Spirit",
+    "description": "+[effect0.upgrade.bonushp][health]. Gain [effect0.upgrade.roommodifier0.power][attack] for every missing [effect0.upgrade.roommodifier0.secondarypower][health]."
+  },
+  {
+    "id": "4b0b9a81-0234-4152-9ef3-9ce0f90f267c",
+    "internalName": "SpellUpgradeReduceCostTraitAddIntrinsic",
+    "name": "Seekstone",
+    "description": "Upgrade a spell to cost <nobr>-[effect0.upgrade.costreduction][ember]</nobr> and gain [inherent]."
+  },
+  {
+    "id": "cc417cd6-2a2e-4827-879c-a6c5858b2ecd",
+    "internalName": "SoulSavior_SpellUpgradeReduceCostTraitAddIntrinsic",
+    "name": "Seekstone+",
+    "description": "Upgrade a spell to cost <nobr>-[effect0.upgrade.costreduction][ember]</nobr> and gain [inherent]."
+  },
+  {
+    "id": "7fcb4044-8dd9-4e50-b8e2-487aada92935",
+    "internalName": "SoulSavior_UnitUpgradeClanUmbraDamageShield",
+    "name": "Shieldslab",
+    "description": "Upgrade a unit with [damageshield] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "3ec7e45c-0820-45b7-910c-e50e817bcf23",
+    "internalName": "UnitUpgradeClanUmbraDamageShield",
+    "name": "Shieldstone",
+    "description": "Upgrade a unit with [damageshield] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "ebff1bdd-cf20-447d-873d-456f332fd038",
+    "internalName": "SoulSavior_UnitUpgradeMakeTiny",
+    "name": "Smidgeslab",
+    "description": "Reduce [capacity] to 1 and gain [armor] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "1a629876-b068-4f06-b551-49aa89d0c993",
+    "internalName": "UnitUpgradeMakeTiny",
+    "name": "Smidgestone",
+    "description": "Reduce [capacity] to 1."
+  },
+  {
+    "id": "7087557c-8858-4e2e-a68d-69c2f6bb4cfc",
+    "internalName": "SpellUpgradeReduceCostAddConsume",
+    "name": "Smolderstone",
+    "description": "Upgrade a spell to cost <nobr>-[effect0.upgrade.costreduction][ember]</nobr> and gain [consume]."
+  },
+  {
+    "id": "d89241b0-b1ef-4869-a90a-61e885f131fd",
+    "internalName": "SoulSavior_SpellUpgradeReduceCostAddConsume",
+    "name": "Smolderstone+",
+    "description": "Upgrade a spell to cost <nobr>-[effect0.upgrade.costreduction][ember]</nobr> and gain [consume]."
+  },
+  {
+    "id": "130d25cc-2159-4496-ba20-d2ec97336b45",
+    "internalName": "SoulSavior_UnitUpgradeQuick",
+    "name": "Speedslab",
+    "description": "Upgrade a unit with [quick] and +[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "74d5a105-cc4a-4de4-8189-d346e2a6de53",
+    "internalName": "UnitUpgradeQuick",
+    "name": "Speedstone",
+    "description": "Upgrade a unit with [quick] and +[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "c172bdb3-bbb2-4332-9248-8f0eb023dcc1",
+    "internalName": "SpellUpgradeTraitAddCorrupt",
+    "name": "",
+    "description": ""
+  },
+  {
+    "id": "72f61ae8-7e0f-4066-a3fb-a1273f3aa273",
+    "internalName": "SpellUpgradeTraitAddJuice",
+    "name": "Stackstone",
+    "description": "Upgrade a spell to gain [juice]."
+  },
+  {
+    "id": "6ad242f1-8cad-4bdf-ab41-3d96d714b01b",
+    "internalName": "SoulSavior_UnitUpgradeStatsAttack",
+    "name": "Strengthslab",
+    "description": "Upgrade a unit with +[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "e8095d27-518c-4dd8-9f19-4306b42940f9",
+    "internalName": "UnitUpgradeStatsAttack",
+    "name": "Strengthstone",
+    "description": "Upgrade a unit with +[effect0.upgrade.bonusdamage][attack]."
+  },
+  {
+    "id": "07de18ca-a585-4200-b139-63c5d4661140",
+    "internalName": "SpellMagicPowerBigExtraCost",
+    "name": "Surgestone",
+    "description": "Upgrade a spell with +[effect0.upgrade.bonusdamage] [magicpower] and [consume]."
+  },
+  {
+    "id": "663e3677-8820-411e-98c4-89c7ec8671fe",
+    "internalName": "SoulSavior_SpellMagicPowerBigExtraCost",
+    "name": "Surgestone+",
+    "description": "Upgrade a spell with +[effect0.upgrade.bonusdamage] [magicpower] and [consume]."
+  },
+  {
+    "id": "cddf391b-af9f-43ae-afeb-ad3b11b4e646",
+    "internalName": "SoulSavior_UnitUpgradeClanAwokenAddSpikes",
+    "name": "Thornslab",
+    "description": "Upgrade a unit with +[effect0.upgrade.bonushp][health] and [spikes] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "16beb502-1f53-42c0-b4fb-61da62401475",
+    "internalName": "UnitUpgradeClanAwokenAddSpikes",
+    "name": "Thornstone",
+    "description": "Upgrade a unit with +[effect0.upgrade.bonushp][health] and [spikes] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "7aee430d-bff0-4cc6-a869-48ede2e5bb3c",
+    "internalName": "SoulSavior_UnitUpgradeTitanite",
+    "name": "Titanslab",
+    "description": "Gain [titanite] and [titanskin] [effect0.upgrade.status1.power]."
+  },
+  {
+    "id": "57df3528-9731-4bf1-b50d-0400a91b47d2",
+    "internalName": "UnitUpgradeTitanite",
+    "name": "Titanstone",
+    "description": "Upgrade a unit with [titanite]."
+  },
+  {
+    "id": "5328c6bf-b1ba-4192-b775-40568d4232d3",
+    "internalName": "SpellUpgradeCreateCopyWithPurge",
+    "name": "Twinstone",
+    "description": "Upgrade a spell to gain <b>Spellchain</b>."
+  },
+  {
+    "id": "1f97beaf-81ab-40ad-819f-108ea86780bd",
+    "internalName": "UnitDuplicator",
+    "name": "Unit Replicator",
+    "description": "Copy a unit."
+  },
+  {
+    "id": "f66b13aa-5d5f-4ba3-8c8e-a2c59e7c4415",
+    "internalName": "SoulSavior_UnitUpgradeClanRemnantAddBurnout",
+    "name": "Wickslab",
+    "description": "Upgrade a unit with +[effect0.upgrade.bonusdamage][attack], +[effect0.upgrade.bonushp][health], and [burnout] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "ba976851-189e-4499-8e22-3fd76914c382",
+    "internalName": "UnitUpgradeClanRemnantAddBurnout",
+    "name": "Wickstone",
+    "description": "Upgrade a unit with +[effect0.upgrade.bonusdamage][attack], +[effect0.upgrade.bonushp][health], and [burnout] [effect0.upgrade.status0.power]."
+  },
+  {
+    "id": "84cb123a-014c-4d11-b721-85f58c723310",
+    "internalName": "ClippedWingsWing3RewardEnhancer",
+    "name": "Wings of Light",
+    "description": "[titanite]. +[effect0.upgrade.bonusdamage][attack]. +[effect0.upgrade.bonushp][health]. [ability]: Flying Strike."
+  },
+  {
+    "id": "129bc4c7-21e7-48e2-ba82-6a2db6d9b738",
+    "internalName": "InscryptionEventWorthySacrificeCardUpgrade",
+    "name": "Worthy Sacrifice",
+    "description": "[ability]: Worthy Sacrifice."
+  },
+  {
+    "id": "8c414bb6-0c33-45de-b4fe-49c60ba30c9d",
+    "internalName": "PathAngelUnitAbilityWrath",
+    "name": "Wrath",
+    "description": "Gain <b>Wrath</b> Ability."
+  }
+]

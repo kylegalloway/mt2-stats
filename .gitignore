@@ -156,3 +156,6 @@ vite.config.ts.timestamp-*
 # Claude Code project instructions (personal, not shared)
 CLAUDE.md
 CLAUDE.local.md
+
+# Agent skill configuration (local to this machine)
+docs/agents/
